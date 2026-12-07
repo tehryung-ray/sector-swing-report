@@ -1,8 +1,83 @@
 {
  "schema_version": 1,
- "generated_at_kst": "2026-12-04T06:12:35+09:00",
+ "generated_at_kst": "2026-12-07T11:54:42+09:00",
  "live": {
   "trades": [
+   {
+    "code": "463250",
+    "name": "TIGER K방산&우주",
+    "report_date": "2026-12-07",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "ITA",
+    "us_name": "방산·우주",
+    "entry": 23285,
+    "stop": 22475,
+    "tp1": 25735,
+    "tp2": 26960,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/463250/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
+     "toss": "https://tossinvest.com/stocks/A463250"
+    },
+    "fill": "waiting",
+    "fill_label": "대기 중 (아직 장이 열리지 않음)",
+    "status": null,
+    "ret_pct": null,
+    "days": 0,
+    "pending": true,
+    "source": "live"
+   },
+   {
+    "code": "244580",
+    "name": "KODEX 바이오",
+    "report_date": "2026-12-07",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "XBI",
+    "us_name": "바이오",
+    "entry": 7730,
+    "stop": 7460,
+    "tp1": 8430,
+    "tp2": 8780,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/244580/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
+     "toss": "https://tossinvest.com/stocks/A244580"
+    },
+    "fill": "waiting",
+    "fill_label": "대기 중 (아직 장이 열리지 않음)",
+    "status": null,
+    "ret_pct": null,
+    "days": 0,
+    "pending": true,
+    "source": "live"
+   },
+   {
+    "code": "117700",
+    "name": "KODEX 건설",
+    "report_date": "2026-12-07",
+    "setup_label": "얕은눌림형",
+    "signal_label": "상승 전환",
+    "us_ticker": "XLI",
+    "us_name": "산업재",
+    "entry": 5875,
+    "stop": 5675,
+    "tp1": 6460,
+    "tp2": 6755,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/117700/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=117700",
+     "toss": "https://tossinvest.com/stocks/A117700"
+    },
+    "fill": "waiting",
+    "fill_label": "대기 중 (아직 장이 열리지 않음)",
+    "status": null,
+    "ret_pct": null,
+    "days": 0,
+    "pending": true,
+    "source": "live"
+   },
    {
     "code": "244580",
     "name": "KODEX 바이오",
@@ -20,12 +95,26 @@
      "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
      "toss": "https://tossinvest.com/stocks/A244580"
     },
-    "fill": "waiting",
-    "fill_label": "대기 중 (아직 장이 열리지 않음)",
-    "status": null,
-    "ret_pct": null,
-    "days": 0,
-    "pending": true,
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 7840,
+    "last_px": 7800,
+    "status": "stopped",
+    "status_label": "손절",
+    "ret_pct": -1.4,
+    "realized_pct": -1.4,
+    "remain": 0.0,
+    "days": 1,
+    "legs": [
+     {
+      "day": 1,
+      "what": "손절",
+      "qty": 1.0,
+      "px": 7730
+     }
+    ],
+    "exit_date": "2026-12-07",
+    "pending": false,
     "source": "live"
    },
    {
@@ -45,11 +134,18 @@
      "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
      "toss": "https://tossinvest.com/stocks/A244580"
     },
-    "fill": "waiting",
-    "fill_label": "대기 중 (아직 장이 열리지 않음)",
-    "status": null,
-    "ret_pct": null,
-    "days": 0,
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 7770,
+    "last_px": 7800,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": 0.39,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 2,
+    "legs": [],
+    "exit_date": null,
     "pending": true,
     "source": "live"
    },
@@ -1290,49 +1386,23 @@
    }
   ],
   "stats": {
-   "n": 41,
-   "waiting": 2,
-   "tested": 39,
-   "filled": 17,
-   "fill_rate": 43.6,
+   "n": 44,
+   "waiting": 3,
+   "tested": 41,
+   "filled": 19,
+   "fill_rate": 46.3,
    "cancelled": 6,
-   "open": 0,
-   "closed": 17,
-   "win_rate": 23.5,
-   "avg_ret": -0.561,
+   "open": 1,
+   "closed": 18,
+   "win_rate": 22.2,
+   "avg_ret": -0.608,
    "avg_win": 4.86,
-   "avg_loss": -2.23,
+   "avg_loss": -2.17,
    "best": 6.24,
    "worst": -3.81,
-   "stopped": 13
+   "stopped": 14
   },
-  "open": [],
-  "waiting": [
-   {
-    "code": "244580",
-    "name": "KODEX 바이오",
-    "report_date": "2026-12-04",
-    "setup_label": "얕은눌림형",
-    "signal_label": "중립",
-    "us_ticker": "XBI",
-    "us_name": "바이오",
-    "entry": 8005,
-    "stop": 7730,
-    "tp1": 8680,
-    "tp2": 9020,
-    "links": {
-     "naver_m": "https://m.stock.naver.com/domestic/stock/244580/total",
-     "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
-     "toss": "https://tossinvest.com/stocks/A244580"
-    },
-    "fill": "waiting",
-    "fill_label": "대기 중 (아직 장이 열리지 않음)",
-    "status": null,
-    "ret_pct": null,
-    "days": 0,
-    "pending": true,
-    "source": "live"
-   },
+  "open": [
    {
     "code": "244580",
     "name": "KODEX 바이오",
@@ -1350,6 +1420,90 @@
      "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
      "toss": "https://tossinvest.com/stocks/A244580"
     },
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 7770,
+    "last_px": 7800,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": 0.39,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 2,
+    "legs": [],
+    "exit_date": null,
+    "pending": true,
+    "source": "live"
+   }
+  ],
+  "waiting": [
+   {
+    "code": "463250",
+    "name": "TIGER K방산&우주",
+    "report_date": "2026-12-07",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "ITA",
+    "us_name": "방산·우주",
+    "entry": 23285,
+    "stop": 22475,
+    "tp1": 25735,
+    "tp2": 26960,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/463250/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
+     "toss": "https://tossinvest.com/stocks/A463250"
+    },
+    "fill": "waiting",
+    "fill_label": "대기 중 (아직 장이 열리지 않음)",
+    "status": null,
+    "ret_pct": null,
+    "days": 0,
+    "pending": true,
+    "source": "live"
+   },
+   {
+    "code": "244580",
+    "name": "KODEX 바이오",
+    "report_date": "2026-12-07",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "XBI",
+    "us_name": "바이오",
+    "entry": 7730,
+    "stop": 7460,
+    "tp1": 8430,
+    "tp2": 8780,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/244580/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
+     "toss": "https://tossinvest.com/stocks/A244580"
+    },
+    "fill": "waiting",
+    "fill_label": "대기 중 (아직 장이 열리지 않음)",
+    "status": null,
+    "ret_pct": null,
+    "days": 0,
+    "pending": true,
+    "source": "live"
+   },
+   {
+    "code": "117700",
+    "name": "KODEX 건설",
+    "report_date": "2026-12-07",
+    "setup_label": "얕은눌림형",
+    "signal_label": "상승 전환",
+    "us_ticker": "XLI",
+    "us_name": "산업재",
+    "entry": 5875,
+    "stop": 5675,
+    "tp1": 6460,
+    "tp2": 6755,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/117700/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=117700",
+     "toss": "https://tossinvest.com/stocks/A117700"
+    },
     "fill": "waiting",
     "fill_label": "대기 중 (아직 장이 열리지 않음)",
     "status": null,
@@ -1359,103 +1513,11 @@
     "source": "live"
    }
   ],
-  "reports": 59,
+  "reports": 60,
   "since": "2026-09-08"
  },
  "backtest": {
   "trades": [
-   {
-    "code": "117700",
-    "name": "KODEX 건설",
-    "report_date": "2026-03-03 00:00:00",
-    "setup_label": "얕은눌림형",
-    "signal_label": "강한 상승",
-    "us_ticker": "XLI",
-    "us_name": null,
-    "entry": 6325,
-    "stop": 6110,
-    "tp1": 6890,
-    "tp2": 7170,
-    "links": {},
-    "fill": "cancelled",
-    "fill_label": "주문 취소 (시가가 손절가 아래)",
-    "status": null,
-    "ret_pct": null,
-    "days": 0,
-    "open_px": 6052.0,
-    "pending": false,
-    "source": "backtest"
-   },
-   {
-    "code": "421320",
-    "name": "PLUS 우주항공",
-    "report_date": "2026-03-03 00:00:00",
-    "setup_label": "얕은눌림형",
-    "signal_label": "강한 상승",
-    "us_ticker": "ITA",
-    "us_name": null,
-    "entry": 43925,
-    "stop": 42395,
-    "tp1": 48890,
-    "tp2": 51375,
-    "links": {},
-    "fill": "filled",
-    "fill_label": "체결",
-    "fill_px": 43925,
-    "last_px": 38190,
-    "status": "stopped",
-    "status_label": "손절",
-    "ret_pct": -3.48,
-    "realized_pct": -3.48,
-    "remain": 0.0,
-    "days": 1,
-    "legs": [
-     {
-      "day": 1,
-      "what": "손절",
-      "qty": 1.0,
-      "px": 42395
-     }
-    ],
-    "exit_date": "2026-03-04",
-    "pending": false,
-    "source": "backtest"
-   },
-   {
-    "code": "365000",
-    "name": "TIGER 인터넷TOP10",
-    "report_date": "2026-03-03 00:00:00",
-    "setup_label": "깊은눌림형",
-    "signal_label": "상승 전환",
-    "us_ticker": "XLC",
-    "us_name": null,
-    "entry": 5135,
-    "stop": 4985,
-    "tp1": 5500,
-    "tp2": 5720,
-    "links": {},
-    "fill": "filled",
-    "fill_label": "체결",
-    "fill_px": 5030,
-    "last_px": 4710,
-    "status": "stopped",
-    "status_label": "손절",
-    "ret_pct": -0.89,
-    "realized_pct": -0.89,
-    "remain": 0.0,
-    "days": 1,
-    "legs": [
-     {
-      "day": 1,
-      "what": "손절",
-      "qty": 1.0,
-      "px": 4985
-     }
-    ],
-    "exit_date": "2026-03-04",
-    "pending": false,
-    "source": "backtest"
-   },
    {
     "code": "449450",
     "name": "PLUS K방산",
@@ -7824,26 +7886,145 @@
     "low_px": 6580.0,
     "pending": false,
     "source": "backtest"
+   },
+   {
+    "code": "244580",
+    "name": "KODEX 바이오",
+    "report_date": "2026-12-03 00:00:00",
+    "setup_label": "얕은눌림형",
+    "signal_label": "중립",
+    "us_ticker": "XBI",
+    "us_name": null,
+    "entry": 8005,
+    "stop": 7730,
+    "tp1": 8680,
+    "tp2": 9020,
+    "links": {},
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 8005,
+    "last_px": 7800,
+    "status": "stopped",
+    "status_label": "손절",
+    "ret_pct": -3.44,
+    "realized_pct": -3.44,
+    "remain": 0.0,
+    "days": 2,
+    "legs": [
+     {
+      "day": 2,
+      "what": "손절",
+      "qty": 1.0,
+      "px": 7730
+     }
+    ],
+    "exit_date": "2026-12-07",
+    "pending": false,
+    "source": "backtest"
+   },
+   {
+    "code": "364970",
+    "name": "TIGER 바이오TOP10",
+    "report_date": "2026-12-03 00:00:00",
+    "setup_label": "깊은눌림형",
+    "signal_label": "중립",
+    "us_ticker": "XBI",
+    "us_name": null,
+    "entry": 6545,
+    "stop": 6350,
+    "tp1": 6850,
+    "tp2": 6885,
+    "links": {},
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 6545,
+    "last_px": 6545,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": 0.0,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 2,
+    "legs": [],
+    "exit_date": null,
+    "pending": true,
+    "source": "backtest"
+   },
+   {
+    "code": "449450",
+    "name": "PLUS K방산",
+    "report_date": "2026-12-04 00:00:00",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "ITA",
+    "us_name": null,
+    "entry": 34210,
+    "stop": 33015,
+    "tp1": 37765,
+    "tp2": 39540,
+    "links": {},
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 34210,
+    "last_px": 35235,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": 3.0,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 1,
+    "legs": [],
+    "exit_date": null,
+    "pending": true,
+    "source": "backtest"
+   },
+   {
+    "code": "463250",
+    "name": "TIGER K방산&우주",
+    "report_date": "2026-12-04 00:00:00",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "ITA",
+    "us_name": null,
+    "entry": 23335,
+    "stop": 22525,
+    "tp1": 25760,
+    "tp2": 26975,
+    "links": {},
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 23335,
+    "last_px": 23900,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": 2.42,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 1,
+    "legs": [],
+    "exit_date": null,
+    "pending": true,
+    "source": "backtest"
    }
   ],
   "stats": {
-   "n": 236,
+   "n": 237,
    "waiting": 0,
-   "tested": 236,
-   "filled": 93,
-   "fill_rate": 39.4,
-   "cancelled": 3,
-   "open": 0,
-   "closed": 93,
-   "win_rate": 29.0,
-   "avg_ret": -0.234,
+   "tested": 237,
+   "filled": 95,
+   "fill_rate": 40.1,
+   "cancelled": 2,
+   "open": 3,
+   "closed": 92,
+   "win_rate": 29.3,
+   "avg_ret": -0.226,
    "avg_win": 5.79,
-   "avg_loss": -2.7,
+   "avg_loss": -2.73,
    "best": 19.3,
    "worst": -5.12,
-   "stopped": 60
+   "stopped": 59
   },
-  "since": "2025-12-04",
+  "since": "2025-12-07",
   "note": "실제 추천 기록이 아니라 같은 로직으로 과거를 재현한 결과입니다."
  },
  "premise": {
@@ -7852,37 +8033,37 @@
    {
     "signal": "strong",
     "label": "강한 상승",
-    "n": 667,
-    "avg": 0.114,
-    "win_rate": 49.6,
-    "t": 0.41
+    "n": 670,
+    "avg": 0.108,
+    "win_rate": 49.7,
+    "t": 0.39
    },
    {
     "signal": "turning",
     "label": "상승 전환",
-    "n": 565,
-    "avg": 0.856,
-    "win_rate": 51.7,
-    "t": 3.3
+    "n": 582,
+    "avg": 0.824,
+    "win_rate": 51.2,
+    "t": 3.25
    },
    {
     "signal": "neutral",
     "label": "중립",
-    "n": 472,
-    "avg": -0.062,
-    "win_rate": 46.4,
-    "t": -0.23
+    "n": 475,
+    "avg": -0.075,
+    "win_rate": 46.1,
+    "t": -0.28
    },
    {
     "signal": "weak",
     "label": "하락세",
-    "n": 1996,
-    "avg": -0.575,
-    "win_rate": 43.1,
-    "t": -3.56
+    "n": 1993,
+    "avg": -0.573,
+    "win_rate": 43.2,
+    "t": -3.55
    }
   ],
-  "strong_minus_weak": 0.689,
+  "strong_minus_weak": 0.681,
   "holds": true
  },
  "watch": {
@@ -7890,61 +8071,61 @@
   "by_reason": [
    {
     "reason": "미국 섹터가 하락세",
-    "n": 2839,
-    "avg": -0.65,
-    "up_rate": 41.5
+    "n": 2861,
+    "avg": -0.61,
+    "up_rate": 41.7
    },
    {
     "reason": "국내 20일선 아래",
-    "n": 863,
-    "avg": -0.31,
-    "up_rate": 45.3
+    "n": 868,
+    "avg": -0.26,
+    "up_rate": 45.6
    },
    {
     "reason": "중기 추세 미회복",
-    "n": 204,
-    "avg": -0.32,
-    "up_rate": 48.0
+    "n": 226,
+    "avg": -0.23,
+    "up_rate": 48.2
    },
    {
     "reason": "20일선 이격 과열",
-    "n": 181,
-    "avg": 2.29,
-    "up_rate": 63.0
+    "n": 187,
+    "avg": 2.27,
+    "up_rate": 62.0
    },
    {
     "reason": "손익비 미달",
-    "n": 17,
+    "n": 18,
     "avg": 0.79,
-    "up_rate": 70.6
+    "up_rate": 72.2
    },
    {
     "reason": "같은 섹터 중복",
-    "n": 11,
-    "avg": -2.49,
-    "up_rate": 36.4
+    "n": 12,
+    "avg": -2.48,
+    "up_rate": 33.3
    },
    {
     "reason": "거래대금 부족",
-    "n": 1,
-    "avg": 0.88,
-    "up_rate": 100.0
+    "n": 5,
+    "avg": -2.4,
+    "up_rate": 40.0
    }
   ]
  },
  "milestone": {
-  "report_days": 59,
+  "report_days": 60,
   "closed": {
-   "current": 17,
+   "current": 18,
    "target": 100,
-   "pct": 17.0,
-   "eta_trading_days": 288
+   "pct": 18.0,
+   "eta_trading_days": 273
   },
   "overheat_watch": {
-   "current": 21,
+   "current": 24,
    "target": 100,
-   "pct": 21.0,
-   "eta_trading_days": 222
+   "pct": 24.0,
+   "eta_trading_days": 190
   },
   "reached": false,
   "note": "표본이 모이기 전에는 백테스트 결과를 근거로 파라미터를 바꾸지 않습니다."
