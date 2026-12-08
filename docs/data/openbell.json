@@ -1,10 +1,11 @@
 {
- "date": "2026-12-07",
- "digest": "59efa28d637d7123",
+ "date": "2026-12-08",
+ "digest": "03370204485863e5",
  "sent": true,
  "states": {
-  "463250": "waiting",
+  "463250": "filled",
   "244580": "filled",
+  "143860": "filled",
   "117700": "filled"
  }
 }
