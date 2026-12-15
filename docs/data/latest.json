@@ -1,9 +1,9 @@
 {
  "schema_version": 1,
- "report_date": "2026-12-14",
- "generated_at_kst": "2026-12-14T18:43:01+09:00",
- "us_asof": "2026-12-11",
- "kr_asof": "2026-12-14",
+ "report_date": "2026-12-16",
+ "generated_at_kst": "2026-12-16T00:46:47+09:00",
+ "us_asof": "2026-12-15",
+ "kr_asof": "2026-12-15",
  "freshness": {
   "status": "ok",
   "message": "",
@@ -12,354 +12,217 @@
   "failed_codes": []
  },
  "market_regime": {
-  "spy_close": 705.29,
-  "spy_ma200": 735.34,
+  "spy_close": 694.77,
+  "spy_ma200": 735.44,
   "risk_on": false,
   "label": "위험회피",
   "note": "S&P500이 200일선 아래입니다. 약세 국면이므로 비중을 줄이고 손절을 더 엄격히 지키세요."
  },
- "headline": "미국 시장에서 커뮤니케이션(XLC) 섹터가 20일 +3.2%로 가장 강했습니다. 다만 S&P500이 200일선 아래라 약세 국면이므로 비중을 줄이세요. 연결 종목 중에서는 KODEX 바이오 7,935원 지정가 예약을 우선 검토하세요 (얕은눌림형).",
+ "headline": "미국 시장에서 방산·우주(ITA) 섹터가 20일 +4.1%로 가장 강했습니다. 다만 S&P500이 200일선 아래라 약세 국면이므로 비중을 줄이세요. 연결 종목 중에서는 TIGER K방산&우주 22,600원 지정가 예약을 우선 검토하세요 (깊은눌림형).",
  "us_sectors": [
-  {
-   "ticker": "XLC",
-   "name": "커뮤니케이션",
-   "close": 110.98,
-   "r1": 1.32,
-   "r5": 2.73,
-   "r20": 3.18,
-   "rs": 10.03,
-   "mom": 2.58,
-   "rank": 1,
-   "signal": "neutral",
-   "signal_label": "중립",
-   "issues": [
-    {
-     "title": "Piper Sandler, 인터넷주 투자의견 재편…2027년 에어비앤비·로블록스 주목",
-     "source": "Investing.com 한국어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaRkdSLUcycHZYQ0JSazU4b1dKMWJlelMtTTVJZmp6WjZodW53UnBQa0hIWG95Y0FLTUYtcG5VQkE3QWlnNVNQRThuZTlfU2VmODdsNFNmcEk0RWpPMHIwZUVldW84aTFjTW1ub3pGMGk?oc=5",
-     "published_kst": "12-11 22:30",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "인터넷주 투자의견 상향, 미래 성장 주목"
-     ]
-    },
-    {
-     "title": "Piper Sandler, 인터넷주 재편…에어비앤비 상향",
-     "source": "데일리바이트",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlMwM0pCVmwtZkwzSnIwbUM3RG1tOWl2ZmRHd1ZtaWRPQmFiVWdFbnVIdnZHZFM1SThiT2dOZnpaQXExZnFuZjhNcTJyRi1vZGNMQ0VKN2g3NzBoTDMtQmtXNTluTjFPVjNCcm9OOWZ2V2wtWVpEb24zSmFNM1BjeGdsUHp6VkluelRWUDlDTmcyLVU?oc=5",
-     "published_kst": "12-12 04:41",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "인터넷주 재편, 성장주 주목"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 2,
-    "positive": 2,
-    "negative": 0,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   }
-  },
   {
    "ticker": "ITA",
    "name": "방산·우주",
-   "close": 73.34,
-   "r1": 1.27,
-   "r5": 0.23,
-   "r20": 2.24,
-   "rs": 9.09,
-   "mom": 1.04,
-   "rank": 2,
+   "close": 72.62,
+   "r1": -0.18,
+   "r5": 0.17,
+   "r20": 4.11,
+   "rs": 10.22,
+   "mom": 1.28,
+   "rank": 1,
    "signal": "strong",
    "signal_label": "강한 상승",
    "issues": [
     {
-     "title": "한국항공우주, Link-K 계약 종료일 2026년 12월 14일로 정정…지급내역서 수령일 기준",
-     "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTWt4d3JtZW5YUGRCMjhCSjNtMUxGRWtJbHA3dmprc1Y1MGs5b1FITEtFUTdncFQyQXB1Ul9Vd3JOM29DWXEyYVg0Qzg1TGJ1b1ZOM2gxZFdheVZ5S2hvZ0hJQThMQkVSR3RzTA?oc=5",
-     "published_kst": "12-14 16:20",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "방산주 랠리 숨 고르기… 수주 잔고보다 실적 확인할 때",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qTGw3WEdSTUVBRlRrbjlvZWx1TjBGbzA0M09lNl9sSHVUMG9Fb213UVN1TnhJLXgwek5QSnBTMm1SdWJDNDZvbWRIR0dVTkprd0gxNUowNEJGQ3RsTTlBMUpOQ01tRlZDTy1nM3g2bEROZVHSAXdBVV95cUxPTXZULV9YaHlCRGI5QWttRFlHMlNpSUlad0ctTHdyNnVDWTZxd0RKZWdFbEFQYVR3VFpJa1dsaVZhdXE4MnpjMkRSejJXbnV0R1JsckxJRG1hMWFOaFVIX1hUa1RuRE1RYmRLbWx2SzRTUnpfVVhDOA?oc=5",
+     "published_kst": "12-15 15:38",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "계약"
+      "실적 기대감 반영"
      ]
     },
     {
-     "title": "中, 주하이 에어쇼서 59조원 규모 협력 계약…\"역대 최대\"",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wbWRJWlJGU01EX2hBTEJJd0NPYnhPRzVYaXgteW5IUXQ0ZmZOcXN1R3dJVk13T2wyWlJySElPRHN1eHVLVGNVU1pIWUlEYnhENGx0SEhkSWxaWWPSAWBBVV95cUxPTzdDamxEVU0xa1c1VE9xOEs4NUJsVElhS3NteWZxengtdTZuTkllbnlwcGVHdV9HdXRQUUNhamk0RDJWeFU4b2lwMTFUSnlaX2NIT2w3cnVweGtORC11MkU?oc=5",
-     "published_kst": "12-14 09:54",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "계약"
-     ]
-    },
-    {
-     "title": "한국항공우주 주가 상승 중",
+     "title": "한국항공우주 주가 1,900원 하락 후 마감",
      "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41U3lSMUk2dnhYNlFVNll1bDU2TXp0YWQ0VTVvVml1RU5zNDVDSk8xNlZEZHpFV19wV1VsUTRmeGRSZ2NZaFdjWlFpQlcwRW1mQmpYcjRQSjFsZjB5UlRMY09HWTg0MmZtNDBhTko3SksySTM4?oc=5",
-     "published_kst": "12-14 09:29",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "상승"
-     ]
-    },
-    {
-     "title": "스페이스X 충격에 각성한 유럽, 항공우주 빅3 뭉쳤다",
-     "source": "얼리어답터뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE56SVJIMENIUXd2dTRja1ZiZWI3b1RYbUxWbW5MTEJMR3o5NmY2eWVXUnkzemw2VkFacDl0ck0xdHNvZC16c1FlZXdn?oc=5",
-     "published_kst": "12-12 04:03",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMHlQWEFJRnlwLURhQ1lwRE94NWhhRzZqM1RIaTVjUVlqaUhxa2M5SXNmQTJXUWh3SFpkeGNJbVp0MWVHUS1HUzFQdWFWZlYtbHczaElsc1FGMEl2Y1I1S3I4ZGh1Z3RyajVQWGNhcGMtRlB2?oc=5",
+     "published_kst": "12-15 15:48",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "충격"
+      "주가 하락"
+     ]
+    },
+    {
+     "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lajdpUWhyckpsVjZCQ0NQMmxLZjRGNnRPN1RDVHNpb0pqNG1KcGlPaUg3SndhbkVwaWVCcXBQVWZ5UE1MZFFseUIxQnNUUU1uYkpJcjFvOWM5WG1s?oc=5",
+     "published_kst": "12-15 04:20",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "유럽 증시 약세"
+     ]
+    },
+    {
+     "title": "AP위성, 한국항공우주연구원과 210억원 규모 달 착륙선 핵심 전장 시스템 개발 계약 체결",
+     "source": "와이드경제",
+     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjZno4ZnpKNmhRUlk5aVlTU0hheGpLcFlxbnQxRHlEWHhZc2xtTXRuSncxbjJpM1ItWmxMQU9DcVhMaXAwc3RUYjdUeV81MEpTVXZwMTd2SHlqTk5jRktKYzlEU2dpcDAwSnh3Mg?oc=5",
+     "published_kst": "12-15 10:24",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "대규모 계약 체결"
+     ]
+    },
+    {
+     "title": "한국항공우주 주가 하락 중",
+     "source": "아시아뉴스통신",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBCQ091U0c0QklqeUwyeHVfd3paU3B2dk9BcGljbWtkclhSV3drcjFOX0oyVlpLX0NqaHFqV3psYVpaT3pQVHBmdnpMa0FoYmpGbmh2Y1oxZkd6WkxrMUpkekJadm1tQ05FMDJ0S08yUThaUFBD?oc=5",
+     "published_kst": "12-15 09:39",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "주가 하락 중"
      ]
     }
    ],
    "issue_summary": {
-    "count": 4,
-    "positive": 3,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "keyword"
+    "count": 5,
+    "positive": 1,
+    "negative": 3,
+    "neutral": 1,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
    }
   },
   {
    "ticker": "XBI",
    "name": "바이오",
-   "close": 156.33,
-   "r1": -0.1,
-   "r5": -4.96,
-   "r20": 3.39,
-   "rs": 10.24,
-   "mom": -1.48,
-   "rank": 3,
-   "signal": "strong",
-   "signal_label": "강한 상승",
+   "close": 155.45,
+   "r1": -0.29,
+   "r5": -1.35,
+   "r20": 6.56,
+   "rs": 12.66,
+   "mom": 1.24,
+   "rank": 2,
+   "signal": "weak",
+   "signal_label": "하락세",
    "issues": [
     {
-     "title": "아스타, SD바이오센서 인수 무산에 불성실공시법인 지정 예고",
-     "source": "팜이데일리",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4za0c3c0t4dTZueWdRNld5MG9JUkZOYUtJMHRjMk9pWHY0UmowLUtXX2s0SENmM0JhUk8xZzFDNGpOM1VRZmVoUEI5Uzlac1VkWWVxbnYzSGtVU25IVktIeEU0Z2w2ZTF1SG5SYmRn?oc=5",
-     "published_kst": "12-14 17:42",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "인수 무산 및 공시 위반"
-     ]
-    },
-    {
-     "title": "바이오시밀러 허가만 받으면 '상호교환 가능'…美 상원 규제완화법 만장일치 통과",
-     "source": "MEDI:GATE NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRUdzUVBfeVkyRXlqYU5mWFRCQ3o5bVhRSTUtZ2ZidXh5alhrQjFHQ1Azck9XUS1Eck4yTXY5SXk4NjJSWlQtU2xPTUJSNGxMTEZDSENrdw?oc=5",
-     "published_kst": "12-14 13:47",
+     "title": "M&A로 성장동력 찾는 제약·바이오…\"내년에도 거래 활발\"",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zcFdOVVJjN2dHRkRWMGtpVWxFZ2NWQ0JsRFZMZnY0Qi1VMEZIajdLNXNSSHZzTUxUdnpwQXo3RjFpWmdWcHIteGM4cmQwM3pOd2R4UUJOQ21vQQ?oc=5",
+     "published_kst": "12-15 18:05",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "바이오시밀러 규제 완화"
+      "M&A 통한 성장 동력"
      ]
     },
     {
-     "title": "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목",
-     "source": "오피니언뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tamRtN1lUZlo5di1WVHNxVm16UkZFdVZVbXlrb0JhWWw4VFF5azNCMVJDZ0ZIS3Ntc2RBNWFVWi1rb1NMV2kyQ1FKRmFTUkRtZURSNlFLSDZrcDU0QW9LbkliMmUwOFRvTWhfVHJFZVA5Zw?oc=5",
-     "published_kst": "12-14 14:29",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "미국 시밀러 규제완화…K-바이오, 개발부담 줄고 경쟁 심화",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxSjNYNnhWdHZkQkFpbmt5dllNcE4xaGRheW1SYUpnR01uTFhMRW9vYXBzYVpmaDEyZWJhWnpuUEJOWGpiNkZVUDdxMFR4TmNz?oc=5",
+     "published_kst": "12-16 00:00",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "제약·바이오 새 기회 전망"
+      "규제 완화, 경쟁 심화"
      ]
     },
     {
-     "title": "[특징주] 제약·바이오株 동반 반등…에이비엘바이오 24%↑",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAtLTZIendITEhKSVh1aVl2cUxYY1NzbDlUb1JHVnU1Zl9faVBnTlRfN25EYmRBdEJmbWdUUnRQUDIyU2g3cndRQTljNG9PUXNNYzdIS3JmZm11cVI0?oc=5",
-     "published_kst": "12-14 14:04",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "달라진 개미 눈높이…제약바이오 주주정책도 진화한다",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1aEd3X2J2V1pzSFNLUFJuNGF2Skc1TzRvZWtkaFlnekdSVHFic0VhaHRqWmd4RFRSWjY3OGsxWmxyS0V6NUxMMDVUWlFzSmNCbU42UE1n?oc=5",
+     "published_kst": "12-15 14:11",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "제약·바이오주 동반 반등"
+      "주주 정책 진화"
      ]
     },
     {
-     "title": "엔바이오셀, 프리A 투자 유치…먹는 비만치료제 개발 속도",
+     "title": "10대 제약사 중 8곳 주가 뒷걸음…제약·바이오 IPO 시장도 냉각",
      "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFB3TFlHZ2RGbTVVN0JnY3NGLUk0VjdST3N2VFJJU2pvNVJUbTd4YUp3bTM3anl5WTVmSDdVaDlmNVpLV2hsZVpBb3FxZHFGQQ?oc=5",
-     "published_kst": "12-14 13:32",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "먹는 비만치료제 개발 기대"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 5,
-    "positive": 4,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   }
-  },
-  {
-   "ticker": "XLP",
-   "name": "필수소비재",
-   "close": 89.28,
-   "r1": -0.7,
-   "r5": -3.61,
-   "r20": -1.95,
-   "rs": 4.89,
-   "mom": -2.53,
-   "rank": 4,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [],
-   "issue_summary": {
-    "count": 0,
-    "positive": 0,
-    "negative": 0,
-    "neutral": 0,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "keyword"
-   }
-  },
-  {
-   "ticker": "XLV",
-   "name": "헬스케어",
-   "close": 179.46,
-   "r1": -0.1,
-   "r5": -3.19,
-   "r20": -4.46,
-   "rs": 2.39,
-   "mom": -2.95,
-   "rank": 5,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [],
-   "issue_summary": {
-    "count": 0,
-    "positive": 0,
-    "negative": 0,
-    "neutral": 0,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "keyword"
-   }
-  },
-  {
-   "ticker": "XLI",
-   "name": "산업재",
-   "close": 163.53,
-   "r1": 0.66,
-   "r5": -4.17,
-   "r20": -3.49,
-   "rs": 3.36,
-   "mom": -3.0,
-   "rank": 6,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [
-    {
-     "title": "HD한국조선해양, 자회사보다 더 올랐다..조선주 6곳 중 코스피 웃돈 건 한 곳뿐",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETUVDc1JWSlJnYmZvR2JBXzR6R2JNLXgtcldNYzY2S28tZlFHWHFINmM2RWdLd254dV85d0tJMEpVT0tqUE4zSWpkSXlvV2JGbmU2bVVyajlNRGd2eFEtSXY3TWt4WUNp?oc=5",
-     "published_kst": "12-14 10:34",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE85Tk5fUXBuWEE4NFRvdUNCajE2N08yOE5UY09xSC1TenI4Z1pxWlRsWVVITlJNc0FUTElKYTZhYjZIc3R5dnAzZXFpdDNCQQ?oc=5",
+     "published_kst": "12-15 15:56",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "조선주 주가 부진 언급"
+      "주가 하락, IPO 냉각"
      ]
     },
     {
-     "title": "올해 수주 호황에도 목표가 줄하향…내년 조선주 반등할까",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbVJ3U0RFSzRXRDhjVVdnb1o1cmVRRGJKUkRQTHZWTmgzYVVTQ0kzU3RLLUpnZDhTVGFmOWtpWnZ1c1lsSFhUNVE5bDBFQ2RuWk1pajE2Z2poMXUyblRPRV84ZGw?oc=5",
-     "published_kst": "12-13 10:00",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "수주 호황에도 목표가 하향, 반등 불확실"
-     ]
-    },
-    {
-     "title": "대모, 장중 23%대 급등…건설기계주 강세 속 거래 집중",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bXFvQXdNbl9jWmszd19DYnhxN3ZkUENmbTRrQ0lZN1BtRWdNSGFtengtLVlKbnVjazFob3hwX1gyc2FjOGJKSUlRUjkxRGlhLUNIa21INVd6ZnpqWlBrNklsRVRMM0NO?oc=5",
-     "published_kst": "12-14 14:11",
+     "title": "[주식] 씨어스, 심전도 분석 기기 호주 진출...주가 14% '껑충'",
+     "source": "히트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE82UGU0SUxRbXNVZWkyd1UtaTlsUWpHb1MxYUtueG5fRDlzU09MMU1fYVBuSm9xdnh5ZjFHTk5VOXVhSFlJR25FWHd4dmpCY2RfakpUZDhtZnpyVUFJbURiZFktcUJDT1NITTc0?oc=5",
+     "published_kst": "12-15 17:33",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "건설기계주 강세 언급"
-     ]
-    },
-    {
-     "title": "[증시 프리즘] 연말 배당주·수주 기반 방산·조선주, 급락장 속 하방 방어력 과시",
-     "source": "더페어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUQjhPYTg1RXhNUk5jMnJvU1hiZnB4WG5BSTN2ZGNqa0JUZHpDN2Vlb2dIN0oxcXJSWHktTmJxM1JlSTRySVZiR0ttSVpiNERhOWdTT1hsOWJYZTVOT2xuc3dFWF9MLUFBSWlFNkF6VXbSAXRBVV95cUxNcXR6M21ZeFI2OWhHLVV2aTNwenB2SjI2WDZvUEhWSDU0VXRac21JTEFrVFEyd2E1ODFQU3lJa3ZIbDJKT25pU3ljd0dpRE5QMHJNelBzY00zdjhHS3FsNzdBWExoblVTNk1kUUtsbEpDX1d6aw?oc=5",
-     "published_kst": "12-13 00:00",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "방산·조선주 하방 방어력 과시"
-     ]
-    },
-    {
-     "title": "조선주 약세…한화오션·삼성중공업 등 새주 주가 향방은?",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GN05WWWJtckF0OElvdUVSTWxPVXhwRndKR0EzeXVWbmQ1Sm1vdXdUYkJjNTVodThEYjl1Z1VLWWNza1dEQVpJMi1hYWw4bjg5Nk5ON1ByWkNyM1FoQVVKTTNBRHNTMkxr?oc=5",
-     "published_kst": "12-13 08:29",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "조선주 약세 언급"
+      "해외 진출 성공"
      ]
     }
    ],
    "issue_summary": {
     "count": 5,
     "positive": 2,
-    "negative": 3,
-    "neutral": 0,
+    "negative": 1,
+    "neutral": 2,
     "tilt": "neutral",
     "tilt_label": "중립",
     "classifier": "gemini:gemini-2.5-flash-lite"
    }
   },
   {
+   "ticker": "XLC",
+   "name": "커뮤니케이션",
+   "close": 108.97,
+   "r1": 0.11,
+   "r5": -2.51,
+   "r20": 2.01,
+   "rs": 8.12,
+   "mom": -0.63,
+   "rank": 3,
+   "signal": "neutral",
+   "signal_label": "중립",
+   "issues": [],
+   "issue_summary": {
+    "count": 0,
+    "positive": 0,
+    "negative": 0,
+    "neutral": 0,
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "keyword"
+   }
+  },
+  {
    "ticker": "XLY",
    "name": "경기소비재",
-   "close": 115.27,
-   "r1": 0.8,
-   "r5": -3.9,
-   "r20": -4.31,
-   "rs": 2.54,
-   "mom": -3.08,
-   "rank": 7,
+   "close": 115.01,
+   "r1": -0.36,
+   "r5": -1.86,
+   "r20": -2.66,
+   "rs": 3.45,
+   "mom": -1.8,
+   "rank": 4,
    "signal": "weak",
    "signal_label": "하락세",
    "issues": [
     {
-     "title": "완성차주는 주춤한데 부품주는 강세…로봇이 바꾼 시장의 시선",
-     "source": "아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZG9KYkxxWVJsS0hXWGwwajZHQnpROVJlOWpRVGU5NjQ2SFRZYkY4RWY0amtYcTNzOENtUDhXak5tWk1DWGVVSmc5T2VTbFY1QUtvN3kwTnJtOHV1WjFqcQ?oc=5",
-     "published_kst": "12-14 13:32",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "중국 상무부의 GM 등 미국 완성차 소환, 커넥티드카 규제에 반발",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDl5MUZQQThIUWV0Q0VBdVRiOTJpT2RIemVOMFpxb3l6SFFpTE0zbV9WV3pqNDBwbklvdFFnbUduOXNMOV9hY0xoLUxyNEFhTjJDaENHUVVSanF4Vnd0ajc0NjBuLWtBaHZKTUMxQU5iRlpOcDZUSGxzMGkyOFI5NG9n?oc=5",
+     "published_kst": "12-13 07:43",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "부품주 강세, 로봇 기술 변화 주목"
+      "커넥티드카 규제 반발"
      ]
     },
     {
@@ -370,18 +233,7 @@
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "승용차 판매 부진, 완성차 업계 부담"
-     ]
-    },
-    {
-     "title": "중국 상무부의 GM 등 미국 완성차 소환, 커넥티드카 규제에 반발",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDl5MUZQQThIUWV0Q0VBdVRiOTJpT2RIemVOMFpxb3l6SFFpTE0zbV9WV3pqNDBwbklvdFFnbUduOXNMOV9hY0xoLUxyNEFhTjJDaENHUVVSanF4Vnd0ajc0NjBuLWtBaHZKTUMxQU5iRlpOcDZUSGxzMGkyOFI5NG9n?oc=5",
-     "published_kst": "12-13 07:43",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "커넥티드카 규제, 완성차 업계 반발"
+      "승용차 판매 부진"
      ]
     },
     {
@@ -392,86 +244,29 @@
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "미국 규제 반사이익 기대"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 4,
-    "positive": 2,
-    "negative": 2,
-    "neutral": 0,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   }
-  },
-  {
-   "ticker": "IGV",
-   "name": "소프트웨어",
-   "close": 97.09,
-   "r1": -0.65,
-   "r5": -3.8,
-   "r20": -4.3,
-   "rs": 2.55,
-   "mom": -3.32,
-   "rank": 8,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [
-    {
-     "title": "AI 투자 열기 식나…'매그니피센트7' 대신 '클라우드9' 부상",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1JWkVRQjFtQTA4N2I4Zm9oM0ZnbVgwVGlNQzZXNzBWZGNhQUVjZG1fZ2tWSkVfNHhDak1fR1NMdXNjZ2pfWHdtYTliNlVIQ3dtemJCN2hhbnhrN3hlOWpBOEFZdllxalg2UzBIQmkyRzM?oc=5",
-     "published_kst": "12-14 09:12",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "AI 투자 트렌드 변화 언급"
+      "미국, 중국차 봉쇄 추진"
      ]
     },
     {
-     "title": "[2026 우수 정보보호 기술 성과] 안랩클라우드메이트, 생성형 AI 보안 기술로 대기업 잇단 수주",
-     "source": "전자신문",
-     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBkR2tiY2VxYU5Zb3JBcHJNQzVjYjEta0lRalU1Q3JzYS1yN0FjN0d6VGp3V3RwQUU1S1lzTnh6RmZKMmVBcXA4ZzUtYlYzZw?oc=5",
-     "published_kst": "12-14 17:00",
+     "title": "은행ㆍ자동차주 강세에 상승",
+     "source": "TradingView",
+     "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE83M010dnJuOHptakVmakpTM21qTjNSZjMzVERsdGNaWll1bVJzSzl4M1NKUU9tc0V2TW9RMEs1WjQ2S0hpZTBUU29ZS2NGNzV1M1kwSWRoQ2pIcmJLdmJiandXSmJqQWROYXVuSmlSNzVZWVNRYy1j?oc=5",
+     "published_kst": "12-14 17:32",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "생성형 AI 보안 기술 수주"
+      "자동차주 강세"
      ]
     },
     {
-     "title": "\"언젠가 오르겠지\" 엔비디아 뚝심 매수…\"클라우드 매력 없다\" 아마존·MS 순매도[서학픽]",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5vdHM4eGMyMTdMWVpVZFduVmNjVEVtNXFCWHJJZUpvTTF6Z0N2eUFHbVdabFBMeU1pbnJ5dTNjUFV6TWNtZUN0aHN4bTh6SjNDaVJaTExiSDBOTmpLV2lMVVZIQ056SnJB0gFuQVVfeXFMUEktTXFqb3FTalptaWxlLTU4M19QNGdiUmtuYlF5MmpLOWp2eTlUZWJzTEFPM3pzMjcyeXktZlZzZzBsajRCM2hpT19FTWUzMlZaVmhMVjkycnNVTF9UZUxPTVQ5YU9MNjhGVTFlY3c?oc=5",
-     "published_kst": "12-14 11:48",
+     "title": "볼보 등 유럽 완성차, 전기차 판매 증가에도 적자 지속",
+     "source": "데일리바이트",
+     "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQZGZBU1F5SVNTbW15MmFQQ3QtMHIydkt4MXlhV19hWjdCVGJzREZ3RWVBSUUtS0JBcU5jNlZKX3E1U29sYVVEZWNYcWVJWXdKcW9TMWZycl9uTmxRNEhfV0ROMWpYc25XREFoMGQ5Q0tMazd4X3hSQko5cU9XVmxNTVQ5MTdBa21uaVRhODNxUUZyR0xuM0E?oc=5",
+     "published_kst": "12-15 06:04",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "클라우드 관련주 투자 매력 하락"
-     ]
-    },
-    {
-     "title": "소프트웨어 투자확대 기대감에 불뿜는 보안株",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE05SGxZRUpwVm55alh3ZTZOSTdaUmZ4U3FBcGpLQnFIM0ZXTElHTlkyeVk4ek1QSnFEUmljeGN6UjNodEJ0V1h0TjlYUUhJVDE1ZnFFaGNpc3dEZ0M3UmJiSnVNdEFjUE5y0gFuQVVfeXFMTk5BWk9KQkVEMDNyNnk2ckFKdXhha0dHS1pwVG1sMUgwb3drSmNuZXhkX29FQk9wd3d4NlNBUmNzNThLVlRRcjFBNDZfLWNROWF1a0RCd3R5YVU2bjZIWTFtLWtEbVdyWUphbnI5alE?oc=5",
-     "published_kst": "12-14 10:36",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "보안주 투자 확대 기대감"
-     ]
-    },
-    {
-     "title": "에버코어, 네오클라우드 자금 조달 위험에 Nvidia 목표주가 하향 By Investing.com",
-     "source": "Investing.com 한국어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBiTVp5Z3lMUEIzdEFrcW50cFN3cUlUU2FSdXh3SmdmbVQxaGpRa2hsbXI5NGtxWFZydEQ1cjQ5eUVkOXZxS1hpaXJsOFhIbFA0NURfRVg3NTRxN1J6Y01jU3Vvb2h1UHNXOFc5OUR6NXo?oc=5",
-     "published_kst": "12-14 14:36",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "네오클라우드 자금 조달 위험"
+      "유럽 완성차 적자 지속"
      ]
     }
    ],
@@ -488,69 +283,467 @@
   {
    "ticker": "LIT",
    "name": "2차전지",
-   "close": 54.34,
-   "r1": 0.67,
-   "r5": -2.51,
-   "r20": -8.56,
-   "rs": -1.72,
-   "mom": -3.69,
+   "close": 54.07,
+   "r1": 0.06,
+   "r5": -1.44,
+   "r20": -4.87,
+   "rs": 1.23,
+   "mom": -2.17,
+   "rank": 5,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "삼원계는 남고 LFP는 모자랄 유럽···K배터리 투자 고민 깊어져",
+     "source": "시사저널e",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53eG5jVnRBM284RXpqcVNHaXdfZ3k0RlpjUjZxa2o2VWhiME5CWDlhTG1HVnVnWEUwVUxlSEd6ek9HX0ZNekVvWjlmbzBRbEo0R2szR3BWSVk4N0pHS0RQVHgtNGYzdGNicVI0WWJUVlFRUdIBdkFVX3lxTE9rRmNSUkp3ckR4WXFJSHdLN2Z3ci1TQm85aXlabEl2dThrVDREcHRmbDZZcWlla0NObU9oaHlGb2NNWWdkYjRRbkVrdjNjTHpqU1lzRG1BeVFwd2dKWUE0SEQ0djBKUG1VaERaRktOVVFZWXFyWkE?oc=5",
+     "published_kst": "12-15 16:50",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "LFP 수요 불확실성"
+     ]
+    },
+    {
+     "title": "유럽 전기차 57%에 한국 배터리 탑재…EU 역내 생산 강화에도 韓 기업 우위 전망",
+     "source": "임팩트온",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zU29vU2NJNU9jNHR1elF0T3VOS1pDV1J0bk1wTnFodVpwWi1BYVQ1Z2NZWGx1ODhqOEI0aU9UQ3dGeHB3MGFDSUp0V0dPVUMydVBBdlBWZjJXbXpiZkZMVmFEcmwxa2RCQ2c?oc=5",
+     "published_kst": "12-15 15:25",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "K배터리 경쟁력 유지"
+     ]
+    },
+    {
+     "title": "생기원·한기대, 배터리 젤 전해질 '이온 이동성' 개선...리튬이온 확산 능력 28.4% 향상",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BMlRnWmNpQkdYNWN6YVRMOFVRczdiSkdDSlBfamNEZk43b3ZFWTVTU1lVYXdYdi10Z2tiNWE2VmtZQW1kYkhEZUk2MmZwdw?oc=5",
+     "published_kst": "12-15 09:35",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "기술력 향상 기대"
+     ]
+    },
+    {
+     "title": "배터리 소재사 투자 후폭풍…전기차 캐즘에 유동성 압박",
+     "source": "MTN 머니투데이방송",
+     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0zeG9BMmNhQzM4ZVYxeElOLUNDaWV0UFpsR05mUEZaNUtDbDBiQXlsc0I2VERJRl9YaUZyQXdJYUl4U0IzOFNhWVdZX3ljby15ZDViUXkwdVV0cEVDZ1dV?oc=5",
+     "published_kst": "12-15 17:52",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "캐즘으로 인한 압박"
+     ]
+    },
+    {
+     "title": "헝가리 정부, 배터리 공장 벌금·폐쇄 강행…새 통합 규제안은 안갯속",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPN3diU2h1MmpMZHVpZWdSdHNmd2piMHJZOERpVGZKbHhXd0NsYmtEOW5QdU1QVkM5a0N1aEZCbWZWdkRRck93RTdOVTk3N214d1gxd0oxSGVXZGVPN1hKRUY4eUVGbjhhVXBkZTBlOUEwa0tnX213bjVucHMwSmIyQnln?oc=5",
+     "published_kst": "12-15 22:18",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "규제 불확실성 증대"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 5,
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1,
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "ICLN",
+   "name": "신재생에너지",
+   "close": 14.46,
+   "r1": 0.19,
+   "r5": -1.85,
+   "r20": -5.45,
+   "rs": 0.66,
+   "mom": -2.53,
+   "rank": 6,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "에스이에이, 미국 태양광 기업서 300억 장비 수주",
+     "source": "더스탁(The Stock)",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9McXVWMm4zellkVDhTMVdMY25jYkx5OUJ0eEFza3NHWkhnSlcwbEZYbWdHSHhEQ1JwdnAybVdTMlhtZ1VhQ095OWRjUV9MT1RSODFIbDdUeXFhekk4b1lUVUVTcndfV3gta1E?oc=5",
+     "published_kst": "12-15 14:25",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "장비 수주"
+     ]
+    },
+    {
+     "title": "알리안츠, 재생에너지 보험손실 분석…태양광 피해액 79% 자연재해·해상풍력 대형 사고 건당 86억원",
+     "source": "임팩트온",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9seC14cVRFZWMwUENLMkozOVBsVWNway1LWTMxMUduNkQwTTVzYjNaQW54NTlMaXlaU0N4MUV1ckstR2Vfc1VmX2ZfWVhXaXpEXzZKY3pRWEJGR2xvdVN1OWZVUFFtSGxTX2c?oc=5",
+     "published_kst": "12-15 14:11",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "보험 손실 분석"
+     ]
+    },
+    {
+     "title": "태양광으로 마을 소득 올린다…양주시, 7개 기관 '햇빛소득마을' 지원단 꾸려",
+     "source": "베타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFQ2RxQzZnZk1Hc3BoellFUHhRZzdVQ2RxLXBvZV9tZzloZTNFWm5XZjlRZnQ0QVBHdERGT3g5aWJaWDV2OWNRTGluNXhDNHNId3g5X0VtczZpN1BKTUFsWjQ2S3Y?oc=5",
+     "published_kst": "12-15 23:11",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "마을 소득 증대"
+     ]
+    },
+    {
+     "title": "에스이에이, 美 태양광 기업에 300억원 규모 장비 수주",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1iZ2tWRVZiT05PZXdQUE5hWFoxRllRY19TQmoyaXc2cVVBNTB1SnVsRGt1WFdzYmdTRmpZemJaMFNKVVRmSXBwU1FwaUczX1FlWWxfZDlzOGRfMm5I?oc=5",
+     "published_kst": "12-15 09:03",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "장비 수주"
+     ]
+    },
+    {
+     "title": "에스이에이, 미국 박막 태양전지 공정장비 300억원 수주",
+     "source": "인더스트리뉴스",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9jc3J2c1k4Q3JIdS1uUm9WaFgwMkhYR0Z2VXc3bnEwVEhUS2RDUFdMNUdOSm14RkFtbzJCUDYyZzBsLWRvN0tzeUZ3SktzSDc1TGI0djNhMjlGRy1vSFc5b2RJUUtjZERfZkwyUTJlLXZzUQ?oc=5",
+     "published_kst": "12-15 16:28",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "장비 수주"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 5,
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0,
+    "tilt": "positive",
+    "tilt_label": "긍정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "XLI",
+   "name": "산업재",
+   "close": 161.31,
+   "r1": -0.52,
+   "r5": -3.27,
+   "r20": -2.63,
+   "rs": 3.48,
+   "mom": -2.53,
+   "rank": 7,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "올해 수주 호황에도 목표가 줄하향…내년 조선주 반등할까",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbVJ3U0RFSzRXRDhjVVdnb1o1cmVRRGJKUkRQTHZWTmgzYVVTQ0kzU3RLLUpnZDhTVGFmOWtpWnZ1c1lsSFhUNVE5bDBFQ2RuWk1pajE2Z2poMXUyblRPRV84ZGw?oc=5",
+     "published_kst": "12-13 10:00",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "수주 호황에도 목표가 하향"
+     ]
+    },
+    {
+     "title": "조선주 약세…한화오션·삼성중공업 등 새주 주가 향방은?",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GN05WWWJtckF0OElvdUVSTWxPVXhwRndKR0EzeXVWbmQ1Sm1vdXdUYkJjNTVodThEYjl1Z1VLWWNza1dEQVpJMi1hYWw4bjg5Nk5ON1ByWkNyM1FoQVVKTTNBRHNTMkxr?oc=5",
+     "published_kst": "12-13 08:29",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "조선주 약세"
+     ]
+    },
+    {
+     "title": "HD한국조선해양, 자회사보다 더 올랐다..조선주 6곳 중 코스피 웃돈 건 한 곳뿐",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETUVDc1JWSlJnYmZvR2JBXzR6R2JNLXgtcldNYzY2S28tZlFHWHFINmM2RWdLd254dV85d0tJMEpVT0tqUE4zSWpkSXlvV2JGbmU2bVVyajlNRGd2eFEtSXY3TWt4WUNp?oc=5",
+     "published_kst": "12-14 10:34",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "조선주 약세"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 3,
+    "positive": 0,
+    "negative": 2,
+    "neutral": 1,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "XLU",
+   "name": "유틸리티",
+   "close": 42.29,
+   "r1": 0.34,
+   "r5": -3.26,
+   "r20": -4.14,
+   "rs": 1.97,
+   "mom": -2.8,
+   "rank": 8,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "HD현대일렉트릭, 울산·미국에 5919억원 투자…\"글로벌 전력설비 시장 공략\"",
+     "source": "웹이코노미",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBYVXN1RjlFUHNRRThKLWZpUFFQNzlSZkI3cTZsdmRHYnhrNWloWjcyZmhCMW9pM25DUHAwYmc3Wk1QeDZUdS12aHFhTTU5bjdxUDh6QnJGMk9LdjlDd2dPaVl4RUlJUl9qS29WdUVlYktDQQ?oc=5",
+     "published_kst": "12-15 22:06",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "글로벌 전력설비 시장 공략"
+     ]
+    },
+    {
+     "title": "'이럴수가' 직장폐쇄 중인데, 김하성 경쟁자 늘었다…유틸리티 골드글러브 수상자, DET 마이너 계약",
+     "source": "mlbkor.com",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9MTTgtTi1PSnNwQ2JIM3BOT2tMUGVKek93MDJ5d2FOWWcyckJQZ3prcThWZ0FEVjFHX3JySzJtckVjWENpVGg3VHNJR3VXcUJKS2dzYUlFRElSdGZhLUxhcU5qWkhTQ3M?oc=5",
+     "published_kst": "12-13 11:52",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "스포츠 뉴스"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 2,
+    "positive": 1,
+    "negative": 0,
+    "neutral": 1,
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "SOXX",
+   "name": "반도체",
+   "close": 129.73,
+   "r1": 0.29,
+   "r5": -0.93,
+   "r20": -8.14,
+   "rs": -2.03,
+   "mom": -2.85,
    "rank": 9,
    "signal": "weak",
    "signal_label": "하락세",
    "issues": [
     {
-     "title": "“배터리 수명, 첫 충전 전에 결정된다”... KAIST, 구리 표면에서 차세대 전기차 배터리 수명 개선 열쇠 찾았다",
-     "source": "특허뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wU2U4YVF6R1FCRDdYaE9VVjN2NGZiaTZRV1ltYTdLYklBXzRrSko5TXVIU0w4Y0MzUWMwY0FBS3NZdUhwQ3pIYw?oc=5",
-     "published_kst": "12-14 11:01",
+     "title": "삼성, AI 팹리스에 지분 투자 검토…파운드리 경쟁력 보강 나서나",
+     "source": "쿠키뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51VnpFdzIteEdwSDNTTFloWC01MVp5Y2tqSXI1SkZNWGZybDhKWTdBeFFGY2pTRWQ0TzZfdGt0ZVNJMzJyTlpmX3h0eTNUdHRmdEF6NkZUVkdCY2ZsQ2xMRDB3MA?oc=5",
+     "published_kst": "12-15 06:00",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "차세대 배터리 수명 개선 기술 개발"
+      "AI 팹리스 투자"
      ]
     },
     {
-     "title": "[특징주] 美 수입 배터리 안보조사…이차전지株 동반 '강세'",
-     "source": "뉴스웍스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qVHh4NHhhcGVCRzRWODA3b0ZOX1FhYW85SEtLRHRlaUtKNEhiV3RveTR3Q0NEMUxpLVViRDJlUTNVb1gyRWgxQlRiWnhGaWtLSXRkSVI3OW5hdzVsd1ZXLTV6TGFuUTlWaGFfQV9Uc9IBc0FVX3lxTFA4UGtvelV5V1Y1a0hjUld5czR6Y0ZQb2Rzd1BCdmRTQlltYmNpMDFpcmxDUHZvUFlfUWYtQ2hNb2pVaTNIemlWRG1oOUlIOE13WXk1Ukt1R3YtUXdKTzJ6bTQ2U25WR0ZRUDRLS2ZuVldma2c?oc=5",
-     "published_kst": "12-14 14:50",
+     "title": "삼성, 리벨리온에 3000억 투자 검토…美 빅테크 수주·HBM 공급 확대 주목",
+     "source": "아이뉴스24",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CaGhsV2Nwb3lJdzZ5UTlpREJNejRlMHNRbjVVaFNDbXVhWHlMT2tWU2RnZUhTdkZVR3pqRFYwazZ1LUFLUUF3d216VQ?oc=5",
+     "published_kst": "12-15 07:00",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "미국 수입 배터리 안보 조사 호재"
+      "AI 팹리스 투자"
      ]
     },
     {
-     "title": "이번엔 유럽에서 호재 터졌다…K배터리 줄줄이 '불기둥'",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYmJ4eU80Qjg1UE5BV3VqYkk2bURHVjFvN2lUNjdDQVEtSWw0OTlYbVozV2doTnMzbDVzd0hjQ05OMFR2RFNhRUtKTl9OVnE4TWtMcFBzQTA4dw?oc=5",
-     "published_kst": "12-14 15:47",
+     "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+     "source": "디일렉",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENm9yazNpZDBYUUZSRTlhb0NrRkVDQ2RhWGFvZU1tbGVsVGpibG5GcEJSSnRTeWFqX3p2MlUyOUVlQlN5T1JKNTkwZTdjZFRCWFdkaXM1aW85QUFtNThnLXhfT3lEQQ?oc=5",
+     "published_kst": "12-15 21:31",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "유럽 시장 호재, K배터리 강세"
+      "장비 시장 성장 전망"
      ]
     },
     {
-     "title": "KAIST, 첫 충전 전 구리 표면에서 무음극 배터리 수명 개선 단서 찾았다",
-     "source": "인더스트리뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBvLThGM1J6bmd3YnJKZC1yUmp3LVg3VTBVT05sMVNEZnEydlE0ZGlyeEtGVzB6d2xDOUUtVEJpeDhtQjdveHN4LUt4Vmw2M3NJYlpPU0Nab3czeUFuekdpRWFIWW1Hd0RzU2FwTWxmN05uQQ?oc=5",
-     "published_kst": "12-14 15:42",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "배터리 수명 개선 기술 개발"
-     ]
-    },
-    {
-     "title": "ESS 투자 39% 늘었는데 배터리 공장 투자는 5년 만에 최저…LFP로 재편되는 시장",
-     "source": "임팩트온",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBmcnZMNFdjbGRoOUtBRXVEZ3RTa3gtU0FsTUxCNThDMk9wX1VzdmpKQy1lN2ZIUmk3TlBnUHZGVTgwQ2FQd2d4cUxCMjRyXzljU0xSbHFVbUZiT1RCT0Nnang2TXdjZjIzc1E?oc=5",
-     "published_kst": "12-14 14:50",
+     "title": "반도체 빈자리 못 채우는 테마주…증시 주도주 공백",
+     "source": "뉴스토마토",
+     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5IeHE1NG5CakFVT2JidlFwLS1SSFNFRmRzSS1yOEc3SlJLVlN5OFZnUUZkZG1CTElKbW9qZnZSdzZYLWlkdGlsUzEtWUR4a2ZvQi14eGF1c2toQ1VkNzJZQQ?oc=5",
+     "published_kst": "12-15 16:42",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "배터리 공장 투자 감소, 시장 재편 우려"
+      "주도주 공백"
+     ]
+    },
+    {
+     "title": "LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설 구축",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGtJQy0wRW5neWt0N3JkOHBnakVyM1Q3blcwWmZ2d1Q4N25Qc1VCczBWTTRBX1hXYk85bjh3dDg5Qk42MUhuUUdYald6a25TcFcxemF0QUpQZnNESGU4eUZXQ2xhUVliNF9DOHlaSDJ4MmthZ25DbDFTRWQ1elJqbXFGMA?oc=5",
+     "published_kst": "12-16 00:34",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 반도체 기판 투자"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 5,
+    "positive": 4,
+    "negative": 1,
+    "neutral": 0,
+    "tilt": "positive",
+    "tilt_label": "긍정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "XLP",
+   "name": "필수소비재",
+   "close": 88.81,
+   "r1": -0.28,
+   "r5": -3.45,
+   "r20": -4.1,
+   "rs": 2.01,
+   "mom": -3.01,
+   "rank": 10,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [],
+   "issue_summary": {
+    "count": 0,
+    "positive": 0,
+    "negative": 0,
+    "neutral": 0,
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "keyword"
+   }
+  },
+  {
+   "ticker": "URA",
+   "name": "원자력",
+   "close": 28.66,
+   "r1": -0.23,
+   "r5": -3.55,
+   "r20": -5.86,
+   "rs": 0.24,
+   "mom": -3.58,
+   "rank": 11,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "한수원, 포스코인터와 美 우라늄 농축시설 투자 검토…SPC 설립 구상도",
+     "source": "아시아투데이",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMEM0NWJmdGVObEkwc2UtdGg0NmVjTnBzZjhFX1dPSGkzWVhBeUJSMnRxb3N2aUlqY3Y1dnlDT3FybFVtNHIwa2ZHUlB2ZVcwVzgxRjYzUk5pTDlsRjloMEtFNG5TSE5QdmVhcUNn?oc=5",
+     "published_kst": "12-14 18:13",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "미국 투자 검토"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 1,
+    "positive": 1,
+    "negative": 0,
+    "neutral": 0,
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "IGV",
+   "name": "소프트웨어",
+   "close": 96.52,
+   "r1": 0.54,
+   "r5": -5.97,
+   "r20": -2.51,
+   "rs": 3.6,
+   "mom": -3.63,
+   "rank": 12,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "클라우드플레어, 11.5조 AI 컴퓨팅 계약...인터넷 인프라 기업까지 공급 확대",
+     "source": "AI타임스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9EUDhMWlZjS0FlU1FSZzZ1RzdFUEcyUFpITlBsa0J3Y1NWeExaNk9RTzZMZTZMRDEyQTJsQkk0UDJwczVMd19PUWZpcXJSeEFfdENnY1ctNHJmZW9ib3VlS3UwQ0Vzby1DYVE?oc=5",
+     "published_kst": "12-15 15:41",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 컴퓨팅 계약 확대"
+     ]
+    },
+    {
+     "title": "오라클 ‘깜짝 실적’… 클라우드 매출 1년새 2배로",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZldObklzLUJsUENuaHpGcDkzcUp3eFZFVDlQZU9weHhOb3liTWd2OTkxNU43ZDVfbm1qVEVvd3dEZGVoRHJlQng5M0ZqUWkwem9hb2FHazJueDZtLXNMRW50Q1RhS0hyNHNXaS1ZN0FCOGRQYzNBUmE3RmlYRFA5RW9jTQ?oc=5",
+     "published_kst": "12-16 00:34",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "클라우드 매출 증가"
+     ]
+    },
+    {
+     "title": "김용남 신임 KT클라우드 대표 \"AI 성장 기회, 산업 경쟁력으로 전환해야\"",
+     "source": "지디넷코리아",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0yTzJzdmJOQ1R4UXZvQUZHUXQ0b19HbEVTOV9XZmVJUDhLeFdqbnEwN2JkWWJiNmdWVXI3UUhsYnFubndodjV0cldJWkZsSmZ0MGhvczFR?oc=5",
+     "published_kst": "12-15 18:29",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 성장 기회"
+     ]
+    },
+    {
+     "title": "마이크로소프트 반등 시동…오라클 깜짝 실적에 AI 클라우드 기대감 회복",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5MdnhzRmZBUDNqbEY4SVZYLTlPUWJaZ3BGdVBhb3VQMUMxWjNURmpvczY0bmVXVzduS1VQX0RmSnlQQlpDV3FuU2hmbmFycUhadkxpQXZlS2x0RFo1TTl6UFEtbXZyTWM?oc=5",
+     "published_kst": "12-15 23:11",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 클라우드 기대감 회복"
+     ]
+    },
+    {
+     "title": "[KT클라우드 리스크] 고객사 292곳 데이터 소실… 김봉균, AIDC 확장 부담",
+     "source": "뉴스클레임",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5SS1ZVbGVETW1POE1ZT1djdmlpUVRVNG5QY0Etd0h6RVhkV2EwUGFBMHc1QUxOOUtING9XUHgxZ0UxejR5aXlheDlSeTNUYXBKWDZrTG9jRlR4bmpIdVNDWDBJZ0dqNVExbDQ4cDJjXzfSAXRBVV95cUxPcm5ZV2xVR05HWmV3RW93X1JxV2U5bFVOQ0k2LVQyMWZHT21NdDlSeWtVVG5aWWZQN2twTERobGEtdEhRUXI1dnBTalFIa3M2bmJlOHBPZzhDSzZIRnVtLUgyZjc4ZFZGNkZWRUl2d19RR2FWTg?oc=5",
+     "published_kst": "12-15 17:06",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "고객사 데이터 소실"
      ]
     }
    ],
@@ -567,452 +760,194 @@
   {
    "ticker": "XLB",
    "name": "소재",
-   "close": 49.86,
-   "r1": 0.22,
-   "r5": -5.19,
-   "r20": -4.74,
-   "rs": 2.11,
-   "mom": -3.97,
-   "rank": 10,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [],
-   "issue_summary": {
-    "count": 0,
-    "positive": 0,
-    "negative": 0,
-    "neutral": 0,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "keyword"
-   }
-  },
-  {
-   "ticker": "XLF",
-   "name": "금융",
-   "close": 54.31,
-   "r1": -0.66,
-   "r5": -3.79,
-   "r20": -6.7,
-   "rs": 0.15,
-   "mom": -4.04,
-   "rank": 11,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [
-    {
-     "title": "기준금리 인상에도 은행주 약세…",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LN0V3SWhZMm5zaU9tdUxmT3Fuel9EYzd3UG1RUG5tUVkzX09hbHN5RVBKaUp1RVBBY3hqamkxMW13VE1JZlZHenU3Y1dkT2EzUGc?oc=5",
-     "published_kst": "12-14 15:57",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "금리 인상에도 은행주 약세"
-     ]
-    },
-    {
-     "title": "금리 오르는데 주가 빠지는 은행주…\"수익성 개선 지연\" VS \"주주환원율 8%, 저평가 과도\"",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aDlPUXlyeG5VeUszdlRRQlRUVjZweUV3NmJRTjM1b1BzQlN1a19LSFpySzNsVno3cG1CMWtWS3VVVkVYbmFWbkZWN0Q1QzdvZzJqVjlHeEJHZw?oc=5",
-     "published_kst": "12-14 16:34",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "은행주 수익성 개선 지연 우려"
-     ]
-    },
-    {
-     "title": "한미 금리 인상에도 은행주 약세…경기 둔화·자본규제 부담",
-     "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MFlBcExaSUxIS1Fkcy03eVhpd2pTOHEwRm9QS0dUTXM4dDA4U1VjcDZndFdHMFkwOFNyVmpFcUJkVGh6X3V4WGZkcmNtVVRXdzJHOXByMkx3bUJ2MHlobFdSNkdRcWxkMXIxMHU1ckfSAXRBVV95cUxQZlc0RmU2SkUwa29jMGs3cWtmQXJ3aWI3WGJ1bWpKX0RBMFlKLUJ5aE1qUnJDUlo4TExUdTVGY3BCOWJTcVRPN0tDNHUyUElPOXhObnFGQV8yNzRCbk80S0RrMVZGRktoTm8yRFR6R3FNcm1saw?oc=5",
-     "published_kst": "12-14 12:19",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "은행주 약세, 경기 둔화 부담"
-     ]
-    },
-    {
-     "title": "[베트남 증시] '바닥권' 유동성에 강보합 마감...은행주엔 대규모 블록딜",
-     "source": "뉴스핌",
-     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5EUlY5ZUpEcU0xX3h1QWxrNUJTOFZqdWpXcC1saUoyb0lOdS04UVdKYXVncWg5OTg0ZWV5OWlWb3ZZMzJtWmQ3QjMxamN3TlE1VDI3aE1sb1NhVDJl?oc=5",
-     "published_kst": "12-14 18:40",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "베트남 증시 마감, 은행주 블록딜"
-     ]
-    },
-    {
-     "title": "한미 금리 올렸는데 은행주 9% 급락 … 예대마진의 공식이 깨졌다",
-     "source": "뉴데일리 경제",
-     "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBMdG5GeDRpS2gyWURGbTFESWJYY2RDbHBqYUFja1JTblV0ZUU2UHBKdW03eEhreU1QVTFKUzA1TnIzbm9fS0k2YUVqRXFOa1V2UlFmLWhGdUY3MTgyUS1GQXVYSVRfdGNRMXZKUjlEV2wxaXRfYTdlWHhWY9IBgAFBVV95cUxOMmpRVXhtakFGQ2llbzJfQkhDblIzamNuZjlOUFhkWmw2dzhseTBKNkhFbFpXTHJIb0UyZGdid0JfSTBfQmNxWGozOUsyclBnLVdKQmdqbmJMQ2p0eUpnYThUSURQcjBVTlphcXVrR0t4MG8ySUs4VXUzRV9XWTg5NA?oc=5",
-     "published_kst": "12-14 16:48",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "금리 인상에도 은행주 급락"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 5,
-    "positive": 0,
-    "negative": 4,
-    "neutral": 1,
-    "tilt": "negative",
-    "tilt_label": "부정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   }
-  },
-  {
-   "ticker": "XLK",
-   "name": "기술",
-   "close": 156.07,
-   "r1": 1.21,
-   "r5": -2.95,
-   "r20": -10.19,
-   "rs": -3.34,
-   "mom": -4.29,
-   "rank": 12,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [
-    {
-     "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5",
-     "published_kst": "12-14 17:42",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "미국 기술주 동향 단순 전달"
-     ]
-    },
-    {
-     "title": "BTIG \"美 증시에 불길한 신호…나스닥100, 추가 하락 위험\"",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBid21XamJ0YUtCRV9VU1NmZU1FZThVTm04TGJhd3hSR3pFQ3FqUEVkOUQ0Y2lENnFHVkNWeGhOaF91cW9Bc0o0SXZnME5yXy1EOFJuZHVOdHNSUUk4X3V2Y0x4Vmhsb2FSUzJ1MDAzcmI?oc=5",
-     "published_kst": "12-14 15:39",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "나스닥 추가 하락 위험 경고"
-     ]
-    },
-    {
-     "title": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편",
-     "source": "딜사이트",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrS2NzV1RPQjBnMHlCa054R1N3YnJiZk1mREdPeVo1Z283UVhIT2E1TF9DOVZGQjN0VUJpS2FUQldzdzJzeDF6NjZLU0dNNWs?oc=5",
-     "published_kst": "12-14 12:03",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 관련 기술주 편입 기대"
-     ]
-    },
-    {
-     "title": "반도체 저가 매수에 나스닥 상승",
-     "source": "KB Think",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjNTJ1LUZoV0NYVXJGOE82T2FVT1ZfbWVITlBKS0pUUmRkbEM3Zy0zM1NLa1pFQ0pPbEliMF85R1NfcG42UXJCWG5vSWpuVmZWT2VDVzZSX2U4Ri12S3lDNFJkRFpaZ3d6N1FfOQ?oc=5",
-     "published_kst": "12-14 07:50",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "반도체 저가 매수로 인한 상승"
-     ]
-    },
-    {
-     "title": "나스닥 거래 확대에 서학개미 순매수 2.3억달러 ↑",
-     "source": "매일신문",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE14YWhOU3phbGxWdlBxOWRNcjRlTXNXbTdNaVdzeXNQN3FIU18zRG5zQ1Fzb0t6NEhxTjRCSm90MDdBM0NfczAyS1VJaVlnUVRWTDdEWW5HcTlhTUFrQ2J3alpR?oc=5",
-     "published_kst": "12-14 15:44",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "나스닥 거래량 증가, 개인 투자 확대"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 5,
-    "positive": 3,
-    "negative": 1,
-    "neutral": 1,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   }
-  },
-  {
-   "ticker": "SOXX",
-   "name": "반도체",
-   "close": 133.75,
-   "r1": 3.89,
-   "r5": -2.8,
-   "r20": -13.7,
-   "rs": -6.86,
-   "mom": -4.73,
+   "close": 48.72,
+   "r1": -0.76,
+   "r5": -4.7,
+   "r20": -5.33,
+   "rs": 0.77,
+   "mom": -4.1,
    "rank": 13,
    "signal": "weak",
    "signal_label": "하락세",
    "issues": [
     {
-     "title": "인텔, 마이크로소프트 반도체 패키징 고객 확보…14A 수율 개선에 파운드리 탄력",
-     "source": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVS1aa1E0QVg0MXNzcUVhNTdTZWVvWVhZUmhIU2RSWUx6M0theUVPTDllckpxdktLb09YVWJyQnJLN2I5UTlzMWlVNmlaaEw4bTRLbGViX0NCdjMzakNQcGg3b0dpQTQ?oc=5",
-     "published_kst": "12-12 08:30",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "인텔 파운드리 사업 호재"
-     ]
-    },
-    {
-     "title": "매출 늘고 점유율은 하락…삼성 파운드리, 中 SMIC와 0.3%p 차",
-     "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcWp0cGxBWUpMQ1BSUG15ZlRQTWdjdmJHUTdUY3VJUlNyejFmZ1BwbDAwRW4yWXlKU29aMGpSVDgzcmQ3cU1EZFpMOA?oc=5",
-     "published_kst": "12-14 07:00",
+     "title": "국제유가 반등 제한에 석유화학주 부담…롯데케미칼·대한유화 매수세 몰리나",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE0wYU8tT0tBMmctTFRaU0Q0MlZQUk1QMmkzUHhLQlJEeURrSHNXWlBEUDlIWjdobVUzTlZ6TzVlT0RXa1JJVlBieDFvWEZLRVpJaW8zU3RqaDhTdm0tUzZNOHQxTUFIMUVLQXNub29rWlJaUWPSAXdBVV95cUxOWFVjVG5FdXNXQ1R3aUVCS09RQThtMXZXczlEbGphdHFQZUhLRFZHdDVMLW9mZEZuRnJBNGJ1OERwdnRfV1BmXzhGc3VBallKb29USW5BcG9YNlZYbzYwcFdMWG5vaGN4RkVYQ093c05sWjZHYnhDaw?oc=5",
+     "published_kst": "12-15 06:32",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "삼성 파운드리 점유율 하락"
+      "유가 반등 제한, 석유화학 부담"
      ]
     },
     {
-     "title": "삼성전자, 리벨리온 지분 투자 추진…설계·파운드리·HBM 'AI 원팀'",
-     "source": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TQkwxNlhrTEYxblJyUGVnZzhpVGNUZHc2eFRSTGJfRHVwUXN0enZXZkRpNWVXMEFLSjhHaVNqYzFXUFBDUWxqSVltMmNRWnFzVjJscWVzT28tS0IzUEpz?oc=5",
-     "published_kst": "12-13 15:29",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 반도체 생태계 강화"
-     ]
-    },
-    {
-     "title": "삼성전자, 리벨리온 투자 검토에 차세대 'R200' 칩 파운드리 향방 주목",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9TTXlwWFd0ZU9EX3dtQjhkRWVDeHVWdGdZeVBfamdoN2w5a3JJdmppSTdMQktyWjlDRHhhMmFGTzZhMVd1UGRTR3doZTVEWWdxTjJRcGFB?oc=5",
-     "published_kst": "12-14 17:52",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 칩 파운드리 사업 기대"
-     ]
-    },
-    {
-     "title": "[그래픽] ICT 수출 역대 최대…반도체 600억달러 첫 돌파",
-     "source": "뉴시스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFB5czVXNUxjWmVnZjdabFNCV0QxNVFWZzNtTjdKdEx6VW9sQ2hOYi1XQnVOVDZuMG52TXRZcERDeG9fVWIxMmYwc1dxZFNETGpJZmtoR2lEXzVhcmpmTUl4bg?oc=5",
-     "published_kst": "12-14 17:29",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "ICT 수출 호조, 반도체 최대 실적"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 5,
-    "positive": 4,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   }
-  },
-  {
-   "ticker": "XLU",
-   "name": "유틸리티",
-   "close": 41.81,
-   "r1": -2.5,
-   "r5": -5.85,
-   "r20": -4.57,
-   "rs": 2.28,
-   "mom": -4.8,
-   "rank": 14,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [
-    {
-     "title": "'이럴수가' 직장폐쇄 중인데, 김하성 경쟁자 늘었다…유틸리티 골드글러브 수상자, DET 마이너 계약",
-     "source": "SPOTV NEWS",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9CQUZMM2JGdkQ0UWRtQTNFZ0NCMF9DX3VJVVI1WU9GNVlKX0hvUFkxODUycXAxbnJfZGlScUdPbVEtUEI0T2RKY2JPckVlOG1teXVWRFJuQ2FJRW1hQjFSUU1QSmU0VkpmTUxIR3ViY0o?oc=5",
-     "published_kst": "12-13 11:56",
+     "title": "중국發 공급망 흔들리나…철강주 투자, 지금 확인할 지표는?",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5lZURoaUdaNHBtMFJfcGNoWGhSWVNSUWc2RGtPUVU4WE5Ia05lMVc3b2VYTDFiTk44R01vQ2lfaGxKRW9kWVpuaG82TlZwMU5wcjZKN2FJcG1CbUxjdUYzd3JWR2o4bnlYUkNINmg0dTVuYmvSAXdBVV95cUxPYlRsWDJLRk0yNm5rZFdmX0RkcFZrR1ZrWDFOb0ZvNnpBSzdRbXN4N3h6T3hNdWZScVVMZFRqOVBDNHRpd1pyMjZGdDlEbmNwWEF3c2dYZTNlNVBWZm4weEd5bXBQNlJJT1NkMmZ4TGhwVjlxR19SWQ?oc=5",
+     "published_kst": "12-14 19:06",
      "tone": "neutral",
      "tone_label": "중립",
      "keywords": [
-      "스포츠 뉴스, 주가 영향 불분명"
-     ]
-    },
-    {
-     "title": "알곤퀸 파워 앤 유틸리티(Algonquin Power & Utilities, TSX:AQN)의 미국 본사 이전 계획이 투자 전망을 어떻게 변화시켰는가",
-     "source": "Simply Wall St",
-     "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOLS1ETlphMUlIQ2JKRFZ4UHdtbERfNG8xRHpabW0xam0zd1hUbTZ4ZUUyWTFnRXRvX3FBa1F6ZXlQMlhHQ1BGNldvWHF2Q0lJSVNwejZLLWVKMWo5MHlzdHhOMWxqX0c4d3JsbHFUUnJUeVRJS29uOUxQRkR0cGxSdTdiV0cxeGhKdVhXLTdlOC1va0VYRmJUYXl2VXFMVlE1UDhBVVNCZGtXNWfSAbABQVVfeXFMTTR2eTJZMnJJUWlta2RGRWJlQ1A0LW9IT1podEJ5TkYzOWhBTi1mYlctaDlIaHJLV2gtb0tFMnZ5X1hPUDlrTF9lYzJZVWVua0dVVXE0WTBmWUhtLWVPX1hjN0ZQeURmdTlZVUpnVVVyTUJTc0hxUFp0VXlVOV95b1J1MERhWHBLMk5na0dhdGZMU0JvRDFOOHhULU9HNnM1eG9FcDk0Um5PUm1WbHRkRDE?oc=5",
-     "published_kst": "12-12 07:10",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "본사 이전 계획, 투자 전망 변화 언급"
+      "중국 공급망 이슈"
      ]
     }
    ],
    "issue_summary": {
     "count": 2,
     "positive": 0,
-    "negative": 0,
-    "neutral": 2,
+    "negative": 1,
+    "neutral": 1,
     "tilt": "neutral",
     "tilt_label": "중립",
     "classifier": "gemini:gemini-2.5-flash-lite"
    }
   },
   {
-   "ticker": "ICLN",
-   "name": "신재생에너지",
-   "close": 14.4,
-   "r1": 0.63,
-   "r5": -5.08,
-   "r20": -9.43,
-   "rs": -2.59,
-   "mom": -5.24,
-   "rank": 15,
+   "ticker": "SMH",
+   "name": "반도체(대형)",
+   "close": 414.05,
+   "r1": -0.2,
+   "r5": -2.1,
+   "r20": -10.36,
+   "rs": -4.25,
+   "mom": -4.2,
+   "rank": 14,
    "signal": "weak",
    "signal_label": "하락세",
    "issues": [
     {
-     "title": "브라질, 2050년 태양광 305GW·재생에너지 발전 비중 92% 전망",
-     "source": "AI타임스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00ZjgzM214NV9UN2tQU3JtWW5zUHZIeGVDd0p6MWd0Sm5nRnFpNUFZaUtNMVVIdy10ZC02TDdmaEw5emh2SnZxcjRKQjBjWGRiV25FcEhiS0tjXzJEczN5czI5NkhtMmV2aHc?oc=5",
-     "published_kst": "12-14 15:10",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
-    },
-    {
-     "title": "조달청 이어 중기부도 ‘태양광 구조물 직생 제재’ 철회…보증금 환수는 숙제",
-     "source": "전기신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUzQ0MUp4UE1ZdEtFc0VtTnN1Q2I2MFVqVFl6VFFOV1g2ajgwQlYzZVMtcG5ZS2R0ZGk1MXFHQ0J3bWVwZXg3T0Q4b18zeEdhYlI5MHpGZTFFSHhHQVNXd19LdWtkV25sNU5DbNIBcEFVX3lxTE9hWUZXNWl6SXNGYnJ5d1RUajNtT05UU09SZnhaVG9wLW9NSi1ZcWlzQ3RLdEdjV1FEMEhOQ1BmOWRRM1ZZUTJpVDQxZnN1bzQwMGpnUjk4YU0zUXVKbWtjQjk0X25zVlgtWnFKZzdJVnY?oc=5",
-     "published_kst": "12-14 08:41",
+     "title": "밀수의혹 발목잡힌 엔비디아, 중국용 '저성능' AI칩 출하도 멈췄다",
+     "source": "머니투데이",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yekJOUjRKOWcwNUtkOHhscmhiQ1JUb01BRzhHV0FNR2JYbDhFcDVTbmhsbXV3X0NFcDVuQUJqb3RyNXdYamdPaHJEWk93RlJ0NjlISlVQcS12RU1HYlhDYkpsUEt5cW5w0gFuQVVfeXFMUDZZTGxPWms1QXdaWmFIYmlmRjA3VDlRemNuR3BXb1RCemctdjBiMFl1WC1HYXJIRWg1VUhBN2M1aXMwTVA0cnU4T2VaRGhTenR0elVZX25HakxiaFdxU0xFMUVTNnhHWHVrZXhpT3c?oc=5",
+     "published_kst": "12-15 16:22",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "제재",
-      "철회"
+      "AI 칩 중국 수출 중단"
      ]
     },
     {
-     "title": "태양광으로 천연가스 만드는 리반, 1억 달러 시리즈B 투자유치",
-     "source": "와우테일",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44eHg0OVI3NFhCcmxoSHVxbi1JTV9hUGx3cGVMcGtfMzc4WVlSc2dZN3dBdkRzSW5tRGtMUXJQdEJTQWhQSTVWZUc2ckJVa1k?oc=5",
-     "published_kst": "12-14 17:50",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
-    },
-    {
-     "title": "한화솔루션, 단기 실적 부담에도 美 태양광 경쟁력 부각…이익 회복 기대",
-     "source": "프라임경제",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE51dnFZOFZoUDY3QXFock95UUFYLTJfX3RJTmFuU0thczB0dzBQNWZic2ZjZTFFcWNzdTZBSE9NeG1WaXhHLTBxbWxoelNiY0xpOTdGN015TUJHc2JSSTJsb0tMNHVpajZMTWtPWg?oc=5",
-     "published_kst": "12-14 09:04",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "美 상원 여야 의원들 \"엔비디아 AI 칩 중국 수출 허가 즉각 철회\" 요구",
+     "source": "MBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96dGVYX3lTOXNCV29rMGZMdlZ3dlVid3ltMEdVQkdaN2w2TWVCNkFLTE5uTmtpSS1MWFRFUXoxb1lZdy1LVk54WllJSktVNTJLOXE1ZEMwZnR4QjcyZ2hpc1dDY1B1Tnltc0pCSG4wdmx2T3ltREHSAXZBVV95cUxQelRsYzBxS0lpSkxxMVQzek9ybmNtMG41Wm9MMVVjc2dwVUtBakp1emhqZVhYV25jM3EyUzhzZXZMZkdVRmQzZ05CX09pTV9ZVnBwVGdKczdqZ3QyZUtZT1ZmcERGcUxpQUFrbEF1VHNNRW5EOGVn?oc=5",
+     "published_kst": "12-15 10:09",
+     "tone": "negative",
+     "tone_label": "부정",
      "keywords": [
-      "회복"
+      "AI 칩 중국 수출 중단"
      ]
     },
     {
-     "title": "미국 태양광, 가격 반등·수요 전망 상향-NH",
-     "source": "인포스탁데일리",
-     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBjU2lScUNDV01Pbzd3OThEVHNWbEE1VWxrNmQzUHRiS19Wc1pXVU12UEY5R3U2d2FIY0I0cGxOc05qRjJLYWotanVVS2szM1pwc1NMRzF4ZHhPSjF6c1E1Qll4eloxQmNlTHZ2RHhpcUJJZmtoN1E?oc=5",
-     "published_kst": "12-14 10:41",
+     "title": "LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설 구축",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGtJQy0wRW5neWt0N3JkOHBnakVyM1Q3blcwWmZ2d1Q4N25Qc1VCczBWTTRBX1hXYk85bjh3dDg5Qk42MUhuUUdYald6a25TcFcxemF0QUpQZnNESGU4eUZXQ2xhUVliNF9DOHlaSDJ4MmthZ25DbDFTRWQ1elJqbXFGMA?oc=5",
+     "published_kst": "12-16 00:34",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "반등",
-      "상향"
+      "AI 반도체 기판 투자"
+     ]
+    },
+    {
+     "title": "미 규제 압박에 엔비디아 ‘백기’…中 빅테크 주문 350억달러 물량 스톱",
+     "source": "더나은미래",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FSWtIM3dTaTdYY0tqNldIR1gxbjBreldqV3JHSXRjaHhCM3pnWUdPRkowUHhvMUFjZ1gwbUtsSDgyMENvRWRKMm9GOEVTaU1FcFE?oc=5",
+     "published_kst": "12-15 17:42",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "AI 칩 중국 수출 중단"
+     ]
+    },
+    {
+     "title": "퍼플렉시티, 기업가치 47조로 투자 유치...엔비디아 참여",
+     "source": "AI타임스",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBGNWJwQjFzZjdURlBGaG9jam1oQW83TktSWGlwMERzc011TXR0RmpZLTltYlJJdlhnbVE5OHVETnpLM3ljNlVuYXZRUnljMVp4QTlGQzg5YUVQTHNZTDNha19ZVG9oS0ZiUlE?oc=5",
+     "published_kst": "12-15 16:53",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 투자 유치"
      ]
     }
    ],
    "issue_summary": {
     "count": 5,
     "positive": 2,
-    "negative": 1,
-    "neutral": 2,
+    "negative": 3,
+    "neutral": 0,
     "tilt": "neutral",
     "tilt_label": "중립",
-    "classifier": "keyword"
+    "classifier": "gemini:gemini-2.5-flash-lite"
    }
   },
   {
-   "ticker": "SMH",
-   "name": "반도체(대형)",
-   "close": 427.03,
-   "r1": 3.27,
-   "r5": -3.12,
-   "r20": -14.89,
-   "rs": -8.04,
-   "mom": -5.37,
-   "rank": 16,
+   "ticker": "XLV",
+   "name": "헬스케어",
+   "close": 176.74,
+   "r1": -0.93,
+   "r5": -4.52,
+   "r20": -5.93,
+   "rs": 0.18,
+   "mom": -4.22,
+   "rank": 15,
    "signal": "weak",
    "signal_label": "하락세",
    "issues": [
     {
-     "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 `AI 반도체 임대` 전환 주목",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0M1o1MTZvUnNBYmlJRk5HZkFOT1NNQmIybmxGZVdKY05qZktmdUp2dEdQU0NzSTY1b0hIZEdQbU9ja1hyR3ROYm13VU43UHEwVlpnelAzYTl5Z1VQbVAxeWhB?oc=5",
-     "published_kst": "12-12 07:17",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 반도체 수요 증가"
-     ]
-    },
-    {
-     "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBObG5zU2xPZVB5YzBSR09VeEU5VU14M0lvMzc3MW1xcEhuMkNVN3IxM25TUWxkTXBZNUppRU40c3VSd1FKM1kwYnB5dnZqeW9STWJMbVZ3?oc=5",
-     "published_kst": "12-14 17:51",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 반도체 기업 투자 확대"
-     ]
-    },
-    {
-     "title": "수은, 피지컬 AI 반도체 기업 '딥엑스'에 200억 직접투자",
-     "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CZUhnS3N2QnF3OHNhVk5jTEN5ME5weXRaUU43TnRHQlZYek9Xdzc4LU5iV2pGR0pyaTFhQ190cWk2VFk3VlJackxfTHRJRC1CcWdnckk1VzI3RVZJd3FTczVMSlRWeDkwQUc00gFwQVVfeXFMTTJZdW52aWN0U0VwOFRnbVJaT2R1bHl3Z19QeWxyWmFkUUVsdjZUWWNfeGtFb1Q5OXA1OWxfUUI5ZzVOZzFZVnRhbWRGT0twb1FDS3dJUUxOR3Ztbk1jOUVWdUJQanN2Y290Zjd0VkQxXw?oc=5",
-     "published_kst": "12-14 14:32",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 반도체 기업 투자 확대"
-     ]
-    },
-    {
-     "title": "주가 급락에 인재 이탈할까...엔비디아 추가 주식 지급",
-     "source": "조선일보",
-     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMlJqSHJlbnZsNGxDVHVfUzFEOWRCcl9RWE5YdWxvRkxDdW0tcTFqWWtuSkhlWXVrZjVjZFRmaXBoSnR0aUtaSnp0TEZWdHJITm1zdTczdEJqSkpoVWVrYlZCUzlWWWpVX2tHaTZXZ01jdVRQaURHYWlaTWxUT08zSE1ZVQ?oc=5",
-     "published_kst": "12-13 13:12",
+     "title": "미즈호가 꼽은 2027년 주목할 헬스케어 서비스 종목 By Investing.com",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tVGhpbU1hNWt3d3hwXzRvZzFTd2JYbTNJZ0V2a1FJODJkZjJGcGo3Rno5d2tndHhOYXprVk5pYlA1eWFObm8xVDFwWDlzVHVsUFdNMms5OXFaUkE0RHRPYTN0NEtMUk1pS1d1V1RBcGw?oc=5",
+     "published_kst": "12-15 23:05",
      "tone": "neutral",
      "tone_label": "중립",
      "keywords": [
-      "주가 하락 관련 내부 이슈"
+      "종목 추천"
      ]
     },
     {
-     "title": "수은, 피지컬 AI 반도체 기업 '딥엑스'에 200억원 직접투자",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5oOEZvX3ZUUEVGQ1NwZko2NzNhbkxtQTR0dWQxOFRqV3gyWnVqVE1OLUw4Z0NxSHBNLTlta3NGbmE0RTVWRWF2d0w2YzlDaFJZTW11ZHJTSlF2SknSAWBBVV95cUxPc0ZFZUs5RGtKQzU2TTA4NFY2YllVZFc2eDJFWldFbFRyM1dfN003cWd1UVlENXRRNnFkVFdqeDljT3E3Zm53NEoyTDg1VU5UZmpvLW1qY1c2ZFUyNVBKNUw?oc=5",
-     "published_kst": "12-14 13:58",
+     "title": "강원 AI 헬스케어 글로벌 혁신 규제자유특구, 혁신규제 특구 운영평가 전국 유일 ‘우수’",
+     "source": "강원일보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cUw0a2FLOG10YWJ2THpCNEZQMEVmOTdUUGRrdEFKUzZBZTRFOGF2SUIzNDV0cS1Lb2lQV25qaHZHdUwyVTdKRGttN0pRamkya1BMX1lCZzRMS1k?oc=5",
+     "published_kst": "12-15 17:42",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "AI 반도체 기업 투자 확대"
+      "AI 헬스케어 혁신"
+     ]
+    },
+    {
+     "title": "코스피 빠질 때 10% 올랐다…ProPicks AI ’한국 제약주’ 전략, 12월 글로벌 2위",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51N2JCMHhaYllnRW5rWnNRcmFwVFlDWF9wUXFsaF91VGNaOU9ESUxsZGNtTTdwMkJfYy1DNGw4YTdvNk5EVW8xLWxyYWJVTlE0b0xsRmp3QTA4WjFJYi1vVTVINnFIWVpJeXM4bGR5TUg?oc=5",
+     "published_kst": "12-15 19:45",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 제약주 성과"
+     ]
+    },
+    {
+     "title": "삼성전자 '삼성 헬스', 의료 마이데이터 특수전문기관 지정…카카오헬스케어는 '파스타' 추가",
+     "source": "헬스경향",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9PZWIwNjJya1VTTExrTVhNNWhrUDNCN05hZ1d1Tm9ndUx2WFY0UlRFb2FtMFphbVg3M09RQU1YOHlUS2FzWEJHV3VKTEh4Mk5TbHR4MUY3dXM3d0xONHdheVZvV253SnA1UklB?oc=5",
+     "published_kst": "12-15 08:14",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "의료 마이데이터 지정"
+     ]
+    },
+    {
+     "title": "JDC, 중국 녹지그룹과 제주헬스케어타운 투자 협력 MOU 체결",
+     "source": "BBS",
+     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5pY2lidTA2WVNyUXhNWkx2RTRyVzIxT2QtVXQzUDN5Nldwd1NuUzBudnhNakM2dlF5UTloYkR6azVmelpobkJHXzJmbnpyOXpuUmtlU2tYZlI3T243SndEaUhBUmR5UlJ5RDNn?oc=5",
+     "published_kst": "12-14 16:12",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "투자 협력 MOU"
      ]
     }
    ],
@@ -1027,317 +962,323 @@
    }
   },
   {
-   "ticker": "URA",
-   "name": "원자력",
-   "close": 28.67,
-   "r1": 0.7,
-   "r5": -4.85,
-   "r20": -11.4,
-   "rs": -4.56,
-   "mom": -5.7,
-   "rank": 17,
+   "ticker": "XLK",
+   "name": "기술",
+   "close": 152.99,
+   "r1": -0.13,
+   "r5": -4.11,
+   "r20": -7.14,
+   "rs": -1.04,
+   "mom": -4.23,
+   "rank": 16,
    "signal": "weak",
    "signal_label": "하락세",
    "issues": [
     {
-     "title": "한수원, 포스코인터와 美 우라늄 농축시설 투자 검토…SPC 설립 구상도",
-     "source": "아시아투데이",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMEM0NWJmdGVObEkwc2UtdGg0NmVjTnBzZjhFX1dPSGkzWVhBeUJSMnRxb3N2aUlqY3Y1dnlDT3FybFVtNHIwa2ZHUlB2ZVcwVzgxRjYzUk5pTDlsRjloMEtFNG5TSE5QdmVhcUNn?oc=5",
-     "published_kst": "12-14 18:13",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
-    },
-    {
-     "title": "원자력 안전규제 바꾼다…OECD NEA, '책임·대응형' 논의",
-     "source": "에너지안전신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYWmg2bjlFaWVfMl9mb3QzU2VxalUwbUhKT2dObGZxdFJjSjU4eDJvLVQxRzhZRnU3SGZTWU1MR1dZd3kyUDE1S3JVMmVWQUMybGR1WXJaUmZaQ1lvOWFPTkxLUFU?oc=5",
-     "published_kst": "12-12 06:20",
+     "title": "[글로벌증시] 기술주 부진에 뉴욕증시 하락…나스닥 1.2%↓",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CVXJOS045Y0NqT05QUzVkRkpOczktV2k5ajJPOXdaU1VIUXpNZUUtRXJYaEdRdWRwYUJ0QTN1VFdGLXpCT2c0amkzVkc4MFdTOVMwZFVpVHFyRzFCYmxQZjdEckM4dzQ?oc=5",
+     "published_kst": "12-15 06:50",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "규제"
+      "기술주 부진"
      ]
     },
     {
-     "title": "[건설 Pick] 현대건설·대보그룹, 불가리아 원전 추가 설계 계약과 청년 인재 육성",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83enUxa2lhSENUVGhWZTF3TVFaeWtWX2hWdlVqZFFuTlpIeklZdnBkU0tXWk5ZaDhEVU5qalNmbUtfbk1qLTBNYWVVRnd4SDJ6ak1CdFVRT215NGFGSWk4U0ZGV1JWWkh0RzV3?oc=5",
-     "published_kst": "12-14 13:30",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "계약"
-     ]
-    },
-    {
-     "title": "사우디 원전 수주전 급변하나…美 발목 잡은 이스라엘",
-     "source": "에너지안전신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE52NlcxUWtWdVJLQUFwV0pZSmtuNUhiUk0yVzdxOTNuSDBsZ3BvNmFoaTR0elhTRHMzOE5KcXljM050TE1xWkNQU1RndWh0RTNZTXp1aUtlUndfRXR4NGFmSFRobkk?oc=5",
-     "published_kst": "12-13 10:17",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "수주",
-      "발목"
-     ]
-    }
-   ],
-   "issue_summary": {
-    "count": 4,
-    "positive": 1,
-    "negative": 1,
-    "neutral": 2,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "keyword"
-   }
-  },
-  {
-   "ticker": "XLE",
-   "name": "에너지",
-   "close": 58.82,
-   "r1": -4.81,
-   "r5": -6.5,
-   "r20": -8.57,
-   "rs": -1.72,
-   "mom": -6.78,
-   "rank": 18,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issues": [
-    {
-     "title": "[특징주] 항공주, 국제 유가 하락에 강세(종합)",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zMnFVakk0U29xTmRBSFd6RnR4SnRNdnlHeEVJYmVjVEVYNWZ2b0tCRF9KalhobExFX1NkTm5EM0dCNV9OY0x6WW8xc0pwTXo2YVo4SURDRzNfMFJmRGs3S9IBYEFVX3lxTE0zMnFVakk0U29xTmRBSFd6RnR4SnRNdnlHeEVJYmVjVEVYNWZ2b0tCRF9KalhobExFX1NkTm5EM0dCNV9OY0x6WW8xc0pwTXo2YVo4SURDRzNfMFJmRGs3Sw?oc=5",
-     "published_kst": "12-14 15:40",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "국제 유가 하락은 항공 연료비 절감"
-     ]
-    },
-    {
-     "title": "국제유가 급락 뒤 안정세...공급과잉이 중동 긴장 눌러",
-     "source": "YTN",
-     "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5OQlpxV0IyX1h2elcxUXQwQ181NkJ0b21zeHByZ2hiaXFsOXZBTjVNR1V4YXdXUmM3bUkyaEJCS0FGX0xEcUN0MHVLMTJWWDBVN2FyeUktVEZmSWdQQWc?oc=5",
-     "published_kst": "12-14 13:23",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "유가 안정세, 공급 과잉 이슈"
-     ]
-    },
-    {
-     "title": "국제유가 급락에…장 초반 항공주 오르고, 정유주 내려",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBQb0dkU2NTeDRSRlhUZUVuckJlRVJ3cWxfMVdfb0hzM2tGa29XbWRWRGlONGdVUWpXdnhPckNvRjBrZlN6N3Uyd1NFY2tGdW5NZDBJNnlJTm5CUQ?oc=5",
-     "published_kst": "12-14 09:22",
+     "title": "미 규제 압박에 엔비디아 ‘백기’…中 빅테크 주문 350억달러 물량 스톱",
+     "source": "더나은미래",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FSWtIM3dTaTdYY0tqNldIR1gxbjBreldqV3JHSXRjaHhCM3pnWUdPRkowUHhvMUFjZ1gwbUtsSDgyMENvRWRKMm9GOEVTaU1FcFE?oc=5",
+     "published_kst": "12-15 17:42",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "국제유가 급락은 정유주에 악재"
+      "AI 칩 중국 수출 중단"
      ]
     },
     {
-     "title": "[특징주] 네타냐후 실각에 해운·정유주는 약세(종합)",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5jM2hmUnZmZ1RDUXVVTVJMeWQ0eTJUVnpsV1Z4UVFQVHNUV1BPUXV3OFZwNzhSbk5yUnZISEJXTk1RcDJOZVRnWlRsOVhRRWxGS2c?oc=5",
-     "published_kst": "12-14 16:15",
+     "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5",
+     "published_kst": "12-15 07:37",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "국제유가 하락은 정유주에 악재"
+      "AI 투자·고금리 우려"
      ]
     },
     {
-     "title": "국제유가 급락, 미국 반도체주 급등에 5100선 회복한 코스피...이번 주 오라클, 마이크론 실적 발표가 분수령",
-     "source": "JTBC",
-     "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1BeGNSWXhVWl9KbFdRMmVwdldORUdUVk05V0l6Q0loUG1lUkJ4QkVvN05lOVhUcHk3aVlVaWx0VGpfZVhWTGNDdnhZSnBtanZIY1Ywbg?oc=5",
-     "published_kst": "12-14 16:25",
+     "title": "JP모건, AI 투자 질주 2027년 고비…엔비디아·빅테크 성장 공식 바뀌나",
+     "source": "제민일보",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1YQVJCd283Vm5JUEk0cU5OeHVHWkNKVm1iZklvdjBvNEVoNWt3NzN6eU9iM2RNZ0QyZGdCZjBad0N3TFRWQ0FtcU1GNm5FdlJJTkMzaDViaGh1SzBib2FhVTJOZmV4SkE?oc=5",
+     "published_kst": "12-15 21:21",
      "tone": "neutral",
      "tone_label": "중립",
      "keywords": [
-      "유가 급락과 반도체주 급등은 별개 이슈"
+      "AI 투자 전망"
+     ]
+    },
+    {
+     "title": "밤낮없이 열린 나스닥 일주일…서학개미 거래대금 되레 21% 줄어",
+     "source": "KB Think",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFAwYS00c3IwVUNmMEYtcHhKeGxEOW1kT2JGNUhDUHFuR1pYY3pKdXYwT1IyM1dNbC1seWdSSjhidDJwYXRESUtxX3lZTXNXcTZiS18tVUdhMGtqNDhpRkQyZkFWSFU3N1JmeHJwZmo4eE5UQQ?oc=5",
+     "published_kst": "12-15 10:00",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "거래대금 변화"
      ]
     }
    ],
    "issue_summary": {
     "count": 5,
-    "positive": 1,
-    "negative": 2,
+    "positive": 0,
+    "negative": 3,
     "neutral": 2,
-    "tilt": "neutral",
-    "tilt_label": "중립",
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "XLF",
+   "name": "금융",
+   "close": 53.1,
+   "r1": -1.04,
+   "r5": -5.8,
+   "r20": -8.73,
+   "rs": -2.63,
+   "mom": -5.73,
+   "rank": 17,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "美 은행주 줄줄이 급락…장단기 금리차 축소에 경기 둔화 경고음",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mZHp1Z3pmNjEyRlg1dDhoQkVBbXNvdDBYdFQ1RW9UMjJpSHZoalpFM0NwV3owd0NNMXV6NlY1WFNjVUVMUDNIQTh6WTlOb25rTHhtTHhpMjFUZnR5?oc=5",
+     "published_kst": "12-15 23:15",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "금리차 축소, 경기 둔화 경고"
+     ]
+    },
+    {
+     "title": "[도쿄증시-마감] AI·은행주 약세에 하루 만에 반락",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rSUsxOUFTWUlRV3JVY0JoY0VhLUhfSGxCSHJCc3V3LS1aaWNybVRTYlJselRaa0hiZjJEd1RGYWdYT2NVLXVEbEhDNmc3NmhqOTJaRllIVjRfU2dkamoyaGhIeGhMdTF4TTZGUU1VTFY?oc=5",
+     "published_kst": "12-15 15:48",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "AI, 은행주 약세"
+     ]
+    },
+    {
+     "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등”",
+     "source": "중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xWDM3ZGFlSHJIYndMdEpZci1nUDVSdXZuV0c1bWdXWFVIV05La2FRUzlHVDdKenFUYVJGSHk2TVZUdm16Yy01cUlBUUVoc3ZmdE8tTlVR?oc=5",
+     "published_kst": "12-13 15:56",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "금리 상승에도 은행주 하락"
+     ]
+    },
+    {
+     "title": "뉴욕증시, 기술주·은행주 약세에 반등 실패…3대지수 1%대↓",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE53OWdzY2tUUC14UDZYNzZENVltTzIzVVN0Y1hPenlIR2tNTTU4S24yMVhoUjNjMktLZTM2WXlUczluYmViWU9CM3BEVlZQR3hEV0VtMlNIakFuT2fSAWBBVV95cUxNTFZfUDdQemdFOU05ZnNkbXNKWU9BVi01SHpVOGJPc3lRZWg1b2ZKLU42U0dwTTM4OEtQMjZ3aDdjaDR4YTllNGtyaU4yUzlmdG1lamt4b29wckxoTi1Ob3g?oc=5",
+     "published_kst": "12-15 06:13",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "기술주, 은행주 약세"
+     ]
+    },
+    {
+     "title": "뉴욕증시, 기술주·은행주 약세에 1%대↓…엔비디아 19개월만에 최저",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1TM0VoT1FNdHlqOUx6d1dJYmM0Y3J1ZVpleHl4Zm02RFdZX1UwLWlET2EzVDAyMXJJTTJKZ1l4U3RSYktCcEVEUy11c3dmZnNJa0hnYlJhTUhaSGEyREZ2cGxzSGY2SFE?oc=5",
+     "published_kst": "12-15 06:37",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "기술주, 은행주 약세"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 5,
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   }
+  },
+  {
+   "ticker": "XLE",
+   "name": "에너지",
+   "close": 57.67,
+   "r1": -1.04,
+   "r5": -7.96,
+   "r20": -9.44,
+   "rs": -3.34,
+   "mom": -7.02,
+   "rank": 18,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issues": [
+    {
+     "title": "국제유가 급락에 수입물가 4.1% '뚝'",
+     "source": "울산신문",
+     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1iSVl4QzFCeXhBTzdCOGVPcExXVWlFb2hYOGt0WXRTRWNtdmtfa1N5WGkxU1JyVkJvTUpua25kMUF1N1V5QjVvLV9wbGh2dzlQVVNHWWVOMHNfVmtqdnFBWnRXNlFsc21hVTIyRDhn0gFyQVVfeXFMUHRBUHlKcjFaVlhKMGV1SUUzNENPbW12RlcwT1FHQklkblV0M01pcHZBT1gzb3RZZkdUMXY5d1ZoVWxOWTdNdU90aTRteDU2T1J1T3FxLTc2NGU2bVJIMU9UUVZOdEFHUGV5cVlXX3JMSTBB?oc=5",
+     "published_kst": "12-15 20:10",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "국제유가 급락"
+     ]
+    },
+    {
+     "title": "국제유가 급락, 수입물가 하락세 지속",
+     "source": "연합뉴스 한민족센터",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5mV2dwZE1nbXBGOHhjb1Y4Umhob2ZOUFlWOERMSHhHa0hfVURsanFmWHQtcE1GdnJIckdUaFlkbGZnNDA5UW00bm1KVXpNMWNoYkJZV1B4NW1Nb0pkREZjT3NvaWR1VkJUWTZmdDB6VXNRamxV?oc=5",
+     "published_kst": "12-15 15:22",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "국제유가 급락"
+     ]
+    },
+    {
+     "title": "국제유가 급락에 11월 수입물가 4.1%↓…두 달 연속 하락",
+     "source": "연합뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jVnloZXZUQzR2QmQzRFgwc3RlUm9UcmZFMjc5VmxxUmVvVnh3cWI2QWcyNURzS3ozWFAwMVNhNzE3S1EwQnR1bllBX1lBRjEzUURndERSa3JzQUnSAWBBVV95cUxNa3dNdjVja0xEWV9LTkpZYmJvcXNNVWJzN0ltU2NXdmcyendzR3pBVEV0U1hrR1g3bWtVNzZJTzhILU4yczVnOW9EVTNubTFzaDlnQkdqTngzYTEwU3I3akE?oc=5",
+     "published_kst": "12-15 06:00",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "국제유가 급락"
+     ]
+    },
+    {
+     "title": "국제유가 내리자 수입물가도 '뚝'…두 달 연속 하락세",
+     "source": "SBS Biz",
+     "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTFBVWG1ULW0zYTZEb280TDdvTS03T0xqYkRqQVpGLXVpbGp1R1ZBR2lYbmp4NlN4aWo4M3hQbjE2QWpBdWdrTlY3N19JdVpxaVBKRjBJ0gFYQVVfeXFMUDJfMWkwQ3NWdm9ucFBQMHhlRk1zNlNrSjE3NVMtUFJUbW1IakNXMkVuVTlUMmdzRzZxVHY2ZXVWMnRVMF9qYlIwaGlFdGZ5d29HTHVqS0VKcQ?oc=5",
+     "published_kst": "12-15 11:27",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "국제유가 하락"
+     ]
+    },
+    {
+     "title": "11월 수출입 물가, 국제유가 하락 영향에 소폭 하락",
+     "source": "MBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1wRWd3QmhOdFlFV0RVSWM5ZmpkYXNIMnoxdEx5MFp4SzlyWHpqamRicUNDMDY3U0dtVkpJclFDMTU2WWEtX2I0dW9NeDhjblV4akpxdG92ZDFqc1VQTnh2QmFsSzJfNHE5NUlROUxHMHJMYzRVeFHSAXZBVV95cUxNVDJwZU1UOXZKR1V4U0gtejltRUpROGJPMGdKNmoyR0E0Rk93ZnVpOGF0bkV3TGpYN3NaOU5wSUNaeXR2ZjBNZmlpSjMwalJlZUlfaHhvN0I4ZVNsT3B2MGpjTkExZWlXcHFZRWE2TGFDV1BGMGxn?oc=5",
+     "published_kst": "12-15 06:00",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "국제유가 하락 영향"
+     ]
+    }
+   ],
+   "issue_summary": {
+    "count": 5,
+    "positive": 0,
+    "negative": 5,
+    "neutral": 0,
+    "tilt": "negative",
+    "tilt_label": "부정",
     "classifier": "gemini:gemini-2.5-flash-lite"
    }
   }
  ],
  "picks": [
   {
-   "code": "244580",
-   "name": "KODEX 바이오",
-   "us_ticker": "XBI",
-   "us_name": "바이오",
-   "us_r20": 3.39,
-   "signal": "strong",
-   "signal_label": "강한 상승",
-   "issue_summary": {
-    "count": 5,
-    "positive": 4,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   },
-   "issues": [
-    {
-     "title": "아스타, SD바이오센서 인수 무산에 불성실공시법인 지정 예고",
-     "source": "팜이데일리",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4za0c3c0t4dTZueWdRNld5MG9JUkZOYUtJMHRjMk9pWHY0UmowLUtXX2s0SENmM0JhUk8xZzFDNGpOM1VRZmVoUEI5Uzlac1VkWWVxbnYzSGtVU25IVktIeEU0Z2w2ZTF1SG5SYmRn?oc=5",
-     "published_kst": "12-14 17:42",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "인수 무산 및 공시 위반"
-     ]
-    },
-    {
-     "title": "바이오시밀러 허가만 받으면 '상호교환 가능'…美 상원 규제완화법 만장일치 통과",
-     "source": "MEDI:GATE NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRUdzUVBfeVkyRXlqYU5mWFRCQ3o5bVhRSTUtZ2ZidXh5alhrQjFHQ1Azck9XUS1Eck4yTXY5SXk4NjJSWlQtU2xPTUJSNGxMTEZDSENrdw?oc=5",
-     "published_kst": "12-14 13:47",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "바이오시밀러 규제 완화"
-     ]
-    },
-    {
-     "title": "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목",
-     "source": "오피니언뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tamRtN1lUZlo5di1WVHNxVm16UkZFdVZVbXlrb0JhWWw4VFF5azNCMVJDZ0ZIS3Ntc2RBNWFVWi1rb1NMV2kyQ1FKRmFTUkRtZURSNlFLSDZrcDU0QW9LbkliMmUwOFRvTWhfVHJFZVA5Zw?oc=5",
-     "published_kst": "12-14 14:29",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "제약·바이오 새 기회 전망"
-     ]
-    }
-   ],
-   "source": "fdr",
-   "setup": "shallow",
-   "setup_label": "얕은눌림형",
-   "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
-   "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
-   "target_basis": "ATR 투영",
-   "last_close": 8140,
-   "entry": 7935,
-   "tp1": 8750,
-   "tp2": 9160,
-   "stop": 7660,
-   "tp1_pct": 10.27,
-   "tp2_pct": 15.44,
-   "stop_pct": -3.47,
-   "rr": 2.96,
-   "cancel_below": 7660,
-   "breakout_ref": 8445,
-   "entry_vs_last_pct": -2.52,
-   "ext_pct": 6.94,
-   "atr_pct": 5.03,
-   "ma20": 7610,
-   "ma60": 7610,
-   "swing_low": 6640,
-   "kr_above_ma20": true,
-   "kr_ma_stacked": true,
-   "kr_ma20_rising": true,
-   "turnover_eok": 51.2,
-   "links": {
-    "naver_m": "https://m.stock.naver.com/domestic/stock/244580/total",
-    "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
-    "toss": "https://tossinvest.com/stocks/A244580"
-   }
-  },
-  {
    "code": "463250",
    "name": "TIGER K방산&우주",
    "us_ticker": "ITA",
    "us_name": "방산·우주",
-   "us_r20": 2.24,
+   "us_r20": 4.11,
    "signal": "strong",
    "signal_label": "강한 상승",
    "issue_summary": {
-    "count": 4,
-    "positive": 3,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "keyword"
+    "count": 5,
+    "positive": 1,
+    "negative": 3,
+    "neutral": 1,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "한국항공우주, Link-K 계약 종료일 2026년 12월 14일로 정정…지급내역서 수령일 기준",
-     "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTWt4d3JtZW5YUGRCMjhCSjNtMUxGRWtJbHA3dmprc1Y1MGs5b1FITEtFUTdncFQyQXB1Ul9Vd3JOM29DWXEyYVg0Qzg1TGJ1b1ZOM2gxZFdheVZ5S2hvZ0hJQThMQkVSR3RzTA?oc=5",
-     "published_kst": "12-14 16:20",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "방산주 랠리 숨 고르기… 수주 잔고보다 실적 확인할 때",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qTGw3WEdSTUVBRlRrbjlvZWx1TjBGbzA0M09lNl9sSHVUMG9Fb213UVN1TnhJLXgwek5QSnBTMm1SdWJDNDZvbWRIR0dVTkprd0gxNUowNEJGQ3RsTTlBMUpOQ01tRlZDTy1nM3g2bEROZVHSAXdBVV95cUxPTXZULV9YaHlCRGI5QWttRFlHMlNpSUlad0ctTHdyNnVDWTZxd0RKZWdFbEFQYVR3VFpJa1dsaVZhdXE4MnpjMkRSejJXbnV0R1JsckxJRG1hMWFOaFVIX1hUa1RuRE1RYmRLbWx2SzRTUnpfVVhDOA?oc=5",
+     "published_kst": "12-15 15:38",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "계약"
+      "실적 기대감 반영"
      ]
     },
     {
-     "title": "中, 주하이 에어쇼서 59조원 규모 협력 계약…\"역대 최대\"",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wbWRJWlJGU01EX2hBTEJJd0NPYnhPRzVYaXgteW5IUXQ0ZmZOcXN1R3dJVk13T2wyWlJySElPRHN1eHVLVGNVU1pIWUlEYnhENGx0SEhkSWxaWWPSAWBBVV95cUxPTzdDamxEVU0xa1c1VE9xOEs4NUJsVElhS3NteWZxengtdTZuTkllbnlwcGVHdV9HdXRQUUNhamk0RDJWeFU4b2lwMTFUSnlaX2NIT2w3cnVweGtORC11MkU?oc=5",
-     "published_kst": "12-14 09:54",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "계약"
-     ]
-    },
-    {
-     "title": "한국항공우주 주가 상승 중",
+     "title": "한국항공우주 주가 1,900원 하락 후 마감",
      "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41U3lSMUk2dnhYNlFVNll1bDU2TXp0YWQ0VTVvVml1RU5zNDVDSk8xNlZEZHpFV19wV1VsUTRmeGRSZ2NZaFdjWlFpQlcwRW1mQmpYcjRQSjFsZjB5UlRMY09HWTg0MmZtNDBhTko3SksySTM4?oc=5",
-     "published_kst": "12-14 09:29",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMHlQWEFJRnlwLURhQ1lwRE94NWhhRzZqM1RIaTVjUVlqaUhxa2M5SXNmQTJXUWh3SFpkeGNJbVp0MWVHUS1HUzFQdWFWZlYtbHczaElsc1FGMEl2Y1I1S3I4ZGh1Z3RyajVQWGNhcGMtRlB2?oc=5",
+     "published_kst": "12-15 15:48",
+     "tone": "negative",
+     "tone_label": "부정",
      "keywords": [
-      "상승"
+      "주가 하락"
+     ]
+    },
+    {
+     "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lajdpUWhyckpsVjZCQ0NQMmxLZjRGNnRPN1RDVHNpb0pqNG1KcGlPaUg3SndhbkVwaWVCcXBQVWZ5UE1MZFFseUIxQnNUUU1uYkpJcjFvOWM5WG1s?oc=5",
+     "published_kst": "12-15 04:20",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "유럽 증시 약세"
      ]
     }
    ],
    "source": "fdr",
-   "setup": "shallow",
-   "setup_label": "얕은눌림형",
-   "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
+   "setup": "pullback",
+   "setup_label": "깊은눌림형",
+   "setup_howto": "20일선까지 내려오면 매수. 진입가에 지정가 예약을 걸고 기다립니다. 안 내려오면 안 사면 됩니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
-   "target_basis": "ATR 투영",
-   "last_close": 23570,
-   "entry": 23005,
-   "tp1": 25250,
-   "tp2": 26370,
-   "stop": 22205,
-   "tp1_pct": 9.76,
-   "tp2_pct": 14.63,
-   "stop_pct": -3.48,
-   "rr": 2.81,
-   "cancel_below": 22205,
+   "target_basis": "저항선",
+   "last_close": 23280,
+   "entry": 22600,
+   "tp1": 26000,
+   "tp2": 26010,
+   "stop": 21925,
+   "tp1_pct": 15.04,
+   "tp2_pct": 15.09,
+   "stop_pct": -2.99,
+   "rr": 5.04,
+   "cancel_below": 21925,
    "breakout_ref": 26000,
-   "entry_vs_last_pct": -2.4,
-   "ext_pct": 5.36,
-   "atr_pct": 4.76,
-   "ma20": 22370,
-   "ma60": 25815,
+   "entry_vs_last_pct": -2.92,
+   "ext_pct": 3.46,
+   "atr_pct": 4.81,
+   "ma20": 22500,
+   "ma60": 25665,
    "swing_low": 18810,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 55.5,
+   "turnover_eok": 51.7,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/463250/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
@@ -1351,50 +1292,50 @@
    "name": "PLUS 우주항공",
    "us_ticker": "ITA",
    "us_name": "방산·우주",
-   "us_r20": 2.24,
+   "us_r20": 4.11,
    "signal": "strong",
    "signal_label": "강한 상승",
    "issue_summary": {
-    "count": 4,
-    "positive": 3,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "keyword"
+    "count": 5,
+    "positive": 1,
+    "negative": 3,
+    "neutral": 1,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "한국항공우주, Link-K 계약 종료일 2026년 12월 14일로 정정…지급내역서 수령일 기준",
-     "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTWt4d3JtZW5YUGRCMjhCSjNtMUxGRWtJbHA3dmprc1Y1MGs5b1FITEtFUTdncFQyQXB1Ul9Vd3JOM29DWXEyYVg0Qzg1TGJ1b1ZOM2gxZFdheVZ5S2hvZ0hJQThMQkVSR3RzTA?oc=5",
-     "published_kst": "12-14 16:20",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "방산주 랠리 숨 고르기… 수주 잔고보다 실적 확인할 때",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qTGw3WEdSTUVBRlRrbjlvZWx1TjBGbzA0M09lNl9sSHVUMG9Fb213UVN1TnhJLXgwek5QSnBTMm1SdWJDNDZvbWRIR0dVTkprd0gxNUowNEJGQ3RsTTlBMUpOQ01tRlZDTy1nM3g2bEROZVHSAXdBVV95cUxPTXZULV9YaHlCRGI5QWttRFlHMlNpSUlad0ctTHdyNnVDWTZxd0RKZWdFbEFQYVR3VFpJa1dsaVZhdXE4MnpjMkRSejJXbnV0R1JsckxJRG1hMWFOaFVIX1hUa1RuRE1RYmRLbWx2SzRTUnpfVVhDOA?oc=5",
+     "published_kst": "12-15 15:38",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "계약"
+      "실적 기대감 반영"
      ]
     },
     {
-     "title": "中, 주하이 에어쇼서 59조원 규모 협력 계약…\"역대 최대\"",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wbWRJWlJGU01EX2hBTEJJd0NPYnhPRzVYaXgteW5IUXQ0ZmZOcXN1R3dJVk13T2wyWlJySElPRHN1eHVLVGNVU1pIWUlEYnhENGx0SEhkSWxaWWPSAWBBVV95cUxPTzdDamxEVU0xa1c1VE9xOEs4NUJsVElhS3NteWZxengtdTZuTkllbnlwcGVHdV9HdXRQUUNhamk0RDJWeFU4b2lwMTFUSnlaX2NIT2w3cnVweGtORC11MkU?oc=5",
-     "published_kst": "12-14 09:54",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "계약"
-     ]
-    },
-    {
-     "title": "한국항공우주 주가 상승 중",
+     "title": "한국항공우주 주가 1,900원 하락 후 마감",
      "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41U3lSMUk2dnhYNlFVNll1bDU2TXp0YWQ0VTVvVml1RU5zNDVDSk8xNlZEZHpFV19wV1VsUTRmeGRSZ2NZaFdjWlFpQlcwRW1mQmpYcjRQSjFsZjB5UlRMY09HWTg0MmZtNDBhTko3SksySTM4?oc=5",
-     "published_kst": "12-14 09:29",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMHlQWEFJRnlwLURhQ1lwRE94NWhhRzZqM1RIaTVjUVlqaUhxa2M5SXNmQTJXUWh3SFpkeGNJbVp0MWVHUS1HUzFQdWFWZlYtbHczaElsc1FGMEl2Y1I1S3I4ZGh1Z3RyajVQWGNhcGMtRlB2?oc=5",
+     "published_kst": "12-15 15:48",
+     "tone": "negative",
+     "tone_label": "부정",
      "keywords": [
-      "상승"
+      "주가 하락"
+     ]
+    },
+    {
+     "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lajdpUWhyckpsVjZCQ0NQMmxLZjRGNnRPN1RDVHNpb0pqNG1KcGlPaUg3SndhbkVwaWVCcXBQVWZ5UE1MZFFseUIxQnNUUU1uYkpJcjFvOWM5WG1s?oc=5",
+     "published_kst": "12-15 04:20",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "유럽 증시 약세"
      ]
     }
    ],
@@ -1404,34 +1345,34 @@
    "setup_howto": "20일선에서 너무 멀어졌습니다. 조정을 기다립니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 26565,
-   "entry": 25795,
-   "tp1": 28860,
-   "tp2": 30390,
-   "stop": 24900,
-   "tp1_pct": 11.88,
-   "tp2_pct": 17.81,
-   "stop_pct": -3.47,
-   "rr": 3.42,
-   "cancel_below": 24900,
+   "last_close": 27250,
+   "entry": 26470,
+   "tp1": 29575,
+   "tp2": 31130,
+   "stop": 25550,
+   "tp1_pct": 11.73,
+   "tp2_pct": 17.6,
+   "stop_pct": -3.48,
+   "rr": 3.38,
+   "cancel_below": 25550,
    "breakout_ref": 27760,
-   "entry_vs_last_pct": -2.9,
-   "ext_pct": 13.04,
-   "atr_pct": 5.77,
-   "ma20": 23500,
-   "ma60": 24140,
+   "entry_vs_last_pct": -2.86,
+   "ext_pct": 14.09,
+   "atr_pct": 5.7,
+   "ma20": 23885,
+   "ma60": 24150,
    "swing_low": 18745,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 26.2,
+   "turnover_eok": 27.2,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/421320/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=421320",
     "toss": "https://tossinvest.com/stocks/A421320"
    },
    "reasons": [
-    "20일선 이격 +13.04% 과열 (기준 12% 초과)"
+    "20일선 이격 +14.09% 과열 (기준 12% 초과)"
    ]
   },
   {
@@ -1439,80 +1380,80 @@
    "name": "PLUS K방산",
    "us_ticker": "ITA",
    "us_name": "방산·우주",
-   "us_r20": 2.24,
+   "us_r20": 4.11,
    "signal": "strong",
    "signal_label": "강한 상승",
    "issue_summary": {
-    "count": 4,
-    "positive": 3,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "keyword"
+    "count": 5,
+    "positive": 1,
+    "negative": 3,
+    "neutral": 1,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "한국항공우주, Link-K 계약 종료일 2026년 12월 14일로 정정…지급내역서 수령일 기준",
-     "source": "파이낸스투데이",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wTWt4d3JtZW5YUGRCMjhCSjNtMUxGRWtJbHA3dmprc1Y1MGs5b1FITEtFUTdncFQyQXB1Ul9Vd3JOM29DWXEyYVg0Qzg1TGJ1b1ZOM2gxZFdheVZ5S2hvZ0hJQThMQkVSR3RzTA?oc=5",
-     "published_kst": "12-14 16:20",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "방산주 랠리 숨 고르기… 수주 잔고보다 실적 확인할 때",
+     "source": "핀포인트뉴스",
+     "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9qTGw3WEdSTUVBRlRrbjlvZWx1TjBGbzA0M09lNl9sSHVUMG9Fb213UVN1TnhJLXgwek5QSnBTMm1SdWJDNDZvbWRIR0dVTkprd0gxNUowNEJGQ3RsTTlBMUpOQ01tRlZDTy1nM3g2bEROZVHSAXdBVV95cUxPTXZULV9YaHlCRGI5QWttRFlHMlNpSUlad0ctTHdyNnVDWTZxd0RKZWdFbEFQYVR3VFpJa1dsaVZhdXE4MnpjMkRSejJXbnV0R1JsckxJRG1hMWFOaFVIX1hUa1RuRE1RYmRLbWx2SzRTUnpfVVhDOA?oc=5",
+     "published_kst": "12-15 15:38",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "계약"
+      "실적 기대감 반영"
      ]
     },
     {
-     "title": "中, 주하이 에어쇼서 59조원 규모 협력 계약…\"역대 최대\"",
-     "source": "연합뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wbWRJWlJGU01EX2hBTEJJd0NPYnhPRzVYaXgteW5IUXQ0ZmZOcXN1R3dJVk13T2wyWlJySElPRHN1eHVLVGNVU1pIWUlEYnhENGx0SEhkSWxaWWPSAWBBVV95cUxPTzdDamxEVU0xa1c1VE9xOEs4NUJsVElhS3NteWZxengtdTZuTkllbnlwcGVHdV9HdXRQUUNhamk0RDJWeFU4b2lwMTFUSnlaX2NIT2w3cnVweGtORC11MkU?oc=5",
-     "published_kst": "12-14 09:54",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "계약"
-     ]
-    },
-    {
-     "title": "한국항공우주 주가 상승 중",
+     "title": "한국항공우주 주가 1,900원 하락 후 마감",
      "source": "아시아뉴스통신",
-     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE41U3lSMUk2dnhYNlFVNll1bDU2TXp0YWQ0VTVvVml1RU5zNDVDSk8xNlZEZHpFV19wV1VsUTRmeGRSZ2NZaFdjWlFpQlcwRW1mQmpYcjRQSjFsZjB5UlRMY09HWTg0MmZtNDBhTko3SksySTM4?oc=5",
-     "published_kst": "12-14 09:29",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9PMHlQWEFJRnlwLURhQ1lwRE94NWhhRzZqM1RIaTVjUVlqaUhxa2M5SXNmQTJXUWh3SFpkeGNJbVp0MWVHUS1HUzFQdWFWZlYtbHczaElsc1FGMEl2Y1I1S3I4ZGh1Z3RyajVQWGNhcGMtRlB2?oc=5",
+     "published_kst": "12-15 15:48",
+     "tone": "negative",
+     "tone_label": "부정",
      "keywords": [
-      "상승"
+      "주가 하락"
+     ]
+    },
+    {
+     "title": "유럽증시, 광산·방산주 약세 속 혼조…스톡스600 0.23%↓",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1lajdpUWhyckpsVjZCQ0NQMmxLZjRGNnRPN1RDVHNpb0pqNG1KcGlPaUg3SndhbkVwaWVCcXBQVWZ5UE1MZFFseUIxQnNUUU1uYkpJcjFvOWM5WG1s?oc=5",
+     "published_kst": "12-15 04:20",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "유럽 증시 약세"
      ]
     }
    ],
    "source": "fdr",
-   "setup": "shallow",
-   "setup_label": "얕은눌림형",
-   "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
+   "setup": "pullback",
+   "setup_label": "깊은눌림형",
+   "setup_howto": "20일선까지 내려오면 매수. 진입가에 지정가 예약을 걸고 기다립니다. 안 내려오면 안 사면 됩니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
-   "target_basis": "ATR 투영",
-   "last_close": 34890,
-   "entry": 34085,
-   "tp1": 37290,
-   "tp2": 38895,
-   "stop": 32900,
-   "tp1_pct": 9.4,
-   "tp2_pct": 14.11,
-   "stop_pct": -3.48,
-   "rr": 2.7,
-   "cancel_below": 32900,
+   "target_basis": "저항선",
+   "last_close": 34325,
+   "entry": 33345,
+   "tp1": 38165,
+   "tp2": 39690,
+   "stop": 32345,
+   "tp1_pct": 14.45,
+   "tp2_pct": 19.03,
+   "stop_pct": -3.0,
+   "rr": 4.82,
+   "cancel_below": 32345,
    "breakout_ref": 38165,
-   "entry_vs_last_pct": -2.31,
-   "ext_pct": 5.78,
-   "atr_pct": 4.6,
-   "ma20": 32985,
-   "ma60": 38785,
+   "entry_vs_last_pct": -2.86,
+   "ext_pct": 3.51,
+   "atr_pct": 4.66,
+   "ma20": 33160,
+   "ma60": 38525,
    "swing_low": 27850,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 131.5,
+   "turnover_eok": 125.0,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/449450/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=449450",
@@ -1523,168 +1464,57 @@
    ]
   },
   {
-   "code": "364970",
-   "name": "TIGER 바이오TOP10",
-   "us_ticker": "XBI",
-   "us_name": "바이오",
-   "us_r20": 3.39,
-   "signal": "strong",
-   "signal_label": "강한 상승",
-   "issue_summary": {
-    "count": 5,
-    "positive": 4,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   },
-   "issues": [
-    {
-     "title": "아스타, SD바이오센서 인수 무산에 불성실공시법인 지정 예고",
-     "source": "팜이데일리",
-     "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4za0c3c0t4dTZueWdRNld5MG9JUkZOYUtJMHRjMk9pWHY0UmowLUtXX2s0SENmM0JhUk8xZzFDNGpOM1VRZmVoUEI5Uzlac1VkWWVxbnYzSGtVU25IVktIeEU0Z2w2ZTF1SG5SYmRn?oc=5",
-     "published_kst": "12-14 17:42",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "인수 무산 및 공시 위반"
-     ]
-    },
-    {
-     "title": "바이오시밀러 허가만 받으면 '상호교환 가능'…美 상원 규제완화법 만장일치 통과",
-     "source": "MEDI:GATE NEWS",
-     "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5TRUdzUVBfeVkyRXlqYU5mWFRCQ3o5bVhRSTUtZ2ZidXh5alhrQjFHQ1Azck9XUS1Eck4yTXY5SXk4NjJSWlQtU2xPTUJSNGxMTEZDSENrdw?oc=5",
-     "published_kst": "12-14 13:47",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "바이오시밀러 규제 완화"
-     ]
-    },
-    {
-     "title": "[2027 업종별 전망] ⑥ 제약·바이오 새 기회 여나...'JPM HC·바이오시밀러·M&A' 주목",
-     "source": "오피니언뉴스",
-     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE4tamRtN1lUZlo5di1WVHNxVm16UkZFdVZVbXlrb0JhWWw4VFF5azNCMVJDZ0ZIS3Ntc2RBNWFVWi1rb1NMV2kyQ1FKRmFTUkRtZURSNlFLSDZrcDU0QW9LbkliMmUwOFRvTWhfVHJFZVA5Zw?oc=5",
-     "published_kst": "12-14 14:29",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "제약·바이오 새 기회 전망"
-     ]
-    }
-   ],
-   "source": "fdr",
-   "setup": "shallow",
-   "setup_label": "얕은눌림형",
-   "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
-   "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
-   "target_basis": "ATR 투영",
-   "last_close": 6895,
-   "entry": 6780,
-   "tp1": 7225,
-   "tp2": 7450,
-   "stop": 6565,
-   "tp1_pct": 6.56,
-   "tp2_pct": 9.88,
-   "stop_pct": -3.17,
-   "rr": 2.07,
-   "cancel_below": 6565,
-   "breakout_ref": 6900,
-   "entry_vs_last_pct": -1.67,
-   "ext_pct": 5.53,
-   "atr_pct": 3.24,
-   "ma20": 6535,
-   "ma60": 6615,
-   "swing_low": 5960,
-   "kr_above_ma20": true,
-   "kr_ma_stacked": false,
-   "kr_ma20_rising": true,
-   "turnover_eok": 52.0,
-   "links": {
-    "naver_m": "https://m.stock.naver.com/domestic/stock/364970/total",
-    "naver_pc": "https://finance.naver.com/item/main.naver?code=364970",
-    "toss": "https://tossinvest.com/stocks/A364970"
-   },
-   "reasons": [
-    "같은 섹터에서 KODEX 바이오 선택됨 (상관 0.9 이상, 분산 효과 없음)"
-   ]
-  },
-  {
    "code": "365000",
    "name": "TIGER 인터넷TOP10",
    "us_ticker": "XLC",
    "us_name": "커뮤니케이션",
-   "us_r20": 3.18,
+   "us_r20": 2.01,
    "signal": "neutral",
    "signal_label": "중립",
    "issue_summary": {
-    "count": 2,
-    "positive": 2,
+    "count": 0,
+    "positive": 0,
     "negative": 0,
     "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
-    "classifier": "gemini:gemini-2.5-flash-lite"
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "keyword"
    },
-   "issues": [
-    {
-     "title": "Piper Sandler, 인터넷주 투자의견 재편…2027년 에어비앤비·로블록스 주목",
-     "source": "Investing.com 한국어",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBaRkdSLUcycHZYQ0JSazU4b1dKMWJlelMtTTVJZmp6WjZodW53UnBQa0hIWG95Y0FLTUYtcG5VQkE3QWlnNVNQRThuZTlfU2VmODdsNFNmcEk0RWpPMHIwZUVldW84aTFjTW1ub3pGMGk?oc=5",
-     "published_kst": "12-11 22:30",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "인터넷주 투자의견 상향, 미래 성장 주목"
-     ]
-    },
-    {
-     "title": "Piper Sandler, 인터넷주 재편…에어비앤비 상향",
-     "source": "데일리바이트",
-     "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxONlMwM0pCVmwtZkwzSnIwbUM3RG1tOWl2ZmRHd1ZtaWRPQmFiVWdFbnVIdnZHZFM1SThiT2dOZnpaQXExZnFuZjhNcTJyRi1vZGNMQ0VKN2g3NzBoTDMtQmtXNTluTjFPVjNCcm9OOWZ2V2wtWVpEb24zSmFNM1BjeGdsUHp6VkluelRWUDlDTmcyLVU?oc=5",
-     "published_kst": "12-12 04:41",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "인터넷주 재편, 성장주 주목"
-     ]
-    }
-   ],
+   "issues": [],
    "source": "fdr",
-   "setup": "shallow",
-   "setup_label": "얕은눌림형",
-   "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
+   "setup": "pullback",
+   "setup_label": "깊은눌림형",
+   "setup_howto": "20일선까지 내려오면 매수. 진입가에 지정가 예약을 걸고 기다립니다. 안 내려오면 안 사면 됩니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
-   "target_basis": "ATR 투영",
-   "last_close": 3375,
-   "entry": 3300,
-   "tp1": 3595,
-   "tp2": 3740,
-   "stop": 3190,
-   "tp1_pct": 8.94,
-   "tp2_pct": 13.33,
-   "stop_pct": -3.33,
-   "rr": 2.68,
-   "cancel_below": 3190,
-   "breakout_ref": 3525,
-   "entry_vs_last_pct": -2.22,
-   "ext_pct": 4.25,
-   "atr_pct": 4.36,
-   "ma20": 3240,
-   "ma60": 3315,
+   "target_basis": "저항선",
+   "last_close": 3370,
+   "entry": 3250,
+   "tp1": 3475,
+   "tp2": 3535,
+   "stop": 3155,
+   "tp1_pct": 6.92,
+   "tp2_pct": 8.77,
+   "stop_pct": -2.92,
+   "rr": 2.37,
+   "cancel_below": 3155,
+   "breakout_ref": 3475,
+   "entry_vs_last_pct": -3.56,
+   "ext_pct": 3.68,
+   "atr_pct": 4.43,
+   "ma20": 3250,
+   "ma60": 3310,
    "swing_low": 2835,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 2.3,
+   "turnover_eok": 2.2,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/365000/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=365000",
     "toss": "https://tossinvest.com/stocks/A365000"
    },
    "reasons": [
-    "거래대금 2.3억 (최소 5.0억 미달)"
+    "거래대금 2.2억 (최소 5.0억 미달)"
    ]
   },
   {
@@ -1692,7 +1522,7 @@
    "name": "TIGER 반도체TOP10",
    "us_ticker": "SOXX",
    "us_name": "반도체",
-   "us_r20": -13.7,
+   "us_r20": -8.14,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
@@ -1706,36 +1536,36 @@
    },
    "issues": [
     {
-     "title": "인텔, 마이크로소프트 반도체 패키징 고객 확보…14A 수율 개선에 파운드리 탄력",
-     "source": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVS1aa1E0QVg0MXNzcUVhNTdTZWVvWVhZUmhIU2RSWUx6M0theUVPTDllckpxdktLb09YVWJyQnJLN2I5UTlzMWlVNmlaaEw4bTRLbGViX0NCdjMzakNQcGg3b0dpQTQ?oc=5",
-     "published_kst": "12-12 08:30",
+     "title": "삼성, AI 팹리스에 지분 투자 검토…파운드리 경쟁력 보강 나서나",
+     "source": "쿠키뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51VnpFdzIteEdwSDNTTFloWC01MVp5Y2tqSXI1SkZNWGZybDhKWTdBeFFGY2pTRWQ0TzZfdGt0ZVNJMzJyTlpmX3h0eTNUdHRmdEF6NkZUVkdCY2ZsQ2xMRDB3MA?oc=5",
+     "published_kst": "12-15 06:00",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "인텔 파운드리 사업 호재"
+      "AI 팹리스 투자"
      ]
     },
     {
-     "title": "매출 늘고 점유율은 하락…삼성 파운드리, 中 SMIC와 0.3%p 차",
+     "title": "삼성, 리벨리온에 3000억 투자 검토…美 빅테크 수주·HBM 공급 확대 주목",
      "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcWp0cGxBWUpMQ1BSUG15ZlRQTWdjdmJHUTdUY3VJUlNyejFmZ1BwbDAwRW4yWXlKU29aMGpSVDgzcmQ3cU1EZFpMOA?oc=5",
-     "published_kst": "12-14 07:00",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "삼성 파운드리 점유율 하락"
-     ]
-    },
-    {
-     "title": "삼성전자, 리벨리온 지분 투자 추진…설계·파운드리·HBM 'AI 원팀'",
-     "source": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TQkwxNlhrTEYxblJyUGVnZzhpVGNUZHc2eFRSTGJfRHVwUXN0enZXZkRpNWVXMEFLSjhHaVNqYzFXUFBDUWxqSVltMmNRWnFzVjJscWVzT28tS0IzUEpz?oc=5",
-     "published_kst": "12-13 15:29",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CaGhsV2Nwb3lJdzZ5UTlpREJNejRlMHNRbjVVaFNDbXVhWHlMT2tWU2RnZUhTdkZVR3pqRFYwazZ1LUFLUUF3d216VQ?oc=5",
+     "published_kst": "12-15 07:00",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "AI 반도체 생태계 강화"
+      "AI 팹리스 투자"
+     ]
+    },
+    {
+     "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+     "source": "디일렉",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENm9yazNpZDBYUUZSRTlhb0NrRkVDQ2RhWGFvZU1tbGVsVGpibG5GcEJSSnRTeWFqX3p2MlUyOUVlQlN5T1JKNTkwZTdjZFRCWFdkaXM1aW85QUFtNThnLXhfT3lEQQ?oc=5",
+     "published_kst": "12-15 21:31",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "장비 시장 성장 전망"
      ]
     }
    ],
@@ -1745,27 +1575,27 @@
    "setup_howto": "20일선 아래입니다. 추세가 돌아설 때까지 봅니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 24775,
-   "entry": 24410,
-   "tp1": 27875,
-   "tp2": 29610,
-   "stop": 23560,
-   "tp1_pct": 14.2,
-   "tp2_pct": 21.3,
+   "last_close": 24320,
+   "entry": 23680,
+   "tp1": 26915,
+   "tp2": 28535,
+   "stop": 22855,
+   "tp1_pct": 13.66,
+   "tp2_pct": 20.5,
    "stop_pct": -3.48,
-   "rr": 4.08,
-   "cancel_below": 23560,
+   "rr": 3.92,
+   "cancel_below": 22855,
    "breakout_ref": 30120,
-   "entry_vs_last_pct": -1.47,
-   "ext_pct": -2.96,
-   "atr_pct": 7.0,
-   "ma20": 25530,
-   "ma60": 30095,
+   "entry_vs_last_pct": -2.63,
+   "ext_pct": -4.68,
+   "atr_pct": 6.66,
+   "ma20": 25515,
+   "ma60": 29905,
    "swing_low": 22485,
    "kr_above_ma20": false,
    "kr_ma_stacked": false,
    "kr_ma20_rising": false,
-   "turnover_eok": 2919.0,
+   "turnover_eok": 2872.1,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/396500/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=396500",
@@ -1773,7 +1603,7 @@
    },
    "reasons": [
     "미국 매핑 섹터가 하락세",
-    "국내 종목이 20일선 아래 (종가 24,775 < MA20 25,530)"
+    "국내 종목이 20일선 아래 (종가 24,320 < MA20 25,515)"
    ]
   },
   {
@@ -1781,7 +1611,7 @@
    "name": "KODEX 반도체",
    "us_ticker": "SOXX",
    "us_name": "반도체",
-   "us_r20": -13.7,
+   "us_r20": -8.14,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
@@ -1795,36 +1625,36 @@
    },
    "issues": [
     {
-     "title": "인텔, 마이크로소프트 반도체 패키징 고객 확보…14A 수율 개선에 파운드리 탄력",
-     "source": "제민일보",
-     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFAzVS1aa1E0QVg0MXNzcUVhNTdTZWVvWVhZUmhIU2RSWUx6M0theUVPTDllckpxdktLb09YVWJyQnJLN2I5UTlzMWlVNmlaaEw4bTRLbGViX0NCdjMzakNQcGg3b0dpQTQ?oc=5",
-     "published_kst": "12-12 08:30",
+     "title": "삼성, AI 팹리스에 지분 투자 검토…파운드리 경쟁력 보강 나서나",
+     "source": "쿠키뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE51VnpFdzIteEdwSDNTTFloWC01MVp5Y2tqSXI1SkZNWGZybDhKWTdBeFFGY2pTRWQ0TzZfdGt0ZVNJMzJyTlpmX3h0eTNUdHRmdEF6NkZUVkdCY2ZsQ2xMRDB3MA?oc=5",
+     "published_kst": "12-15 06:00",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "인텔 파운드리 사업 호재"
+      "AI 팹리스 투자"
      ]
     },
     {
-     "title": "매출 늘고 점유율은 하락…삼성 파운드리, 中 SMIC와 0.3%p 차",
+     "title": "삼성, 리벨리온에 3000억 투자 검토…美 빅테크 수주·HBM 공급 확대 주목",
      "source": "아이뉴스24",
-     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBkcWp0cGxBWUpMQ1BSUG15ZlRQTWdjdmJHUTdUY3VJUlNyejFmZ1BwbDAwRW4yWXlKU29aMGpSVDgzcmQ3cU1EZFpMOA?oc=5",
-     "published_kst": "12-14 07:00",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "삼성 파운드리 점유율 하락"
-     ]
-    },
-    {
-     "title": "삼성전자, 리벨리온 지분 투자 추진…설계·파운드리·HBM 'AI 원팀'",
-     "source": "조세일보",
-     "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9TQkwxNlhrTEYxblJyUGVnZzhpVGNUZHc2eFRSTGJfRHVwUXN0enZXZkRpNWVXMEFLSjhHaVNqYzFXUFBDUWxqSVltMmNRWnFzVjJscWVzT28tS0IzUEpz?oc=5",
-     "published_kst": "12-13 15:29",
+     "link": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1CaGhsV2Nwb3lJdzZ5UTlpREJNejRlMHNRbjVVaFNDbXVhWHlMT2tWU2RnZUhTdkZVR3pqRFYwazZ1LUFLUUF3d216VQ?oc=5",
+     "published_kst": "12-15 07:00",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "AI 반도체 생태계 강화"
+      "AI 팹리스 투자"
+     ]
+    },
+    {
+     "title": "SEMI, 올해 반도체 장비 시장 35% 성장 전망…D램 장비 65%↑",
+     "source": "디일렉",
+     "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1ENm9yazNpZDBYUUZSRTlhb0NrRkVDQ2RhWGFvZU1tbGVsVGpibG5GcEJSSnRTeWFqX3p2MlUyOUVlQlN5T1JKNTkwZTdjZFRCWFdkaXM1aW85QUFtNThnLXhfT3lEQQ?oc=5",
+     "published_kst": "12-15 21:31",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "장비 시장 성장 전망"
      ]
     }
    ],
@@ -1834,27 +1664,27 @@
    "setup_howto": "20일선 아래입니다. 추세가 돌아설 때까지 봅니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 87025,
-   "entry": 85050,
-   "tp1": 96940,
-   "tp2": 102885,
-   "stop": 82075,
-   "tp1_pct": 13.98,
-   "tp2_pct": 20.97,
+   "last_close": 86400,
+   "entry": 83860,
+   "tp1": 95030,
+   "tp2": 100615,
+   "stop": 80925,
+   "tp1_pct": 13.32,
+   "tp2_pct": 19.98,
    "stop_pct": -3.5,
-   "rr": 4.0,
-   "cancel_below": 82075,
+   "rr": 3.81,
+   "cancel_below": 80925,
    "breakout_ref": 103425,
-   "entry_vs_last_pct": -2.27,
-   "ext_pct": -2.61,
-   "atr_pct": 6.83,
-   "ma20": 89355,
-   "ma60": 109060,
+   "entry_vs_last_pct": -2.94,
+   "ext_pct": -3.24,
+   "atr_pct": 6.46,
+   "ma20": 89295,
+   "ma60": 108375,
    "swing_low": 79770,
    "kr_above_ma20": false,
    "kr_ma_stacked": false,
    "kr_ma20_rising": false,
-   "turnover_eok": 1907.4,
+   "turnover_eok": 1810.8,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/091160/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=091160",
@@ -1862,7 +1692,7 @@
    },
    "reasons": [
     "미국 매핑 섹터가 하락세",
-    "국내 종목이 20일선 아래 (종가 87,025 < MA20 89,355)"
+    "국내 종목이 20일선 아래 (종가 86,400 < MA20 89,295)"
    ]
   },
   {
@@ -1870,50 +1700,50 @@
    "name": "KODEX AI반도체TOP2플러스",
    "us_ticker": "SMH",
    "us_name": "반도체(대형)",
-   "us_r20": -14.89,
+   "us_r20": -10.36,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
-    "positive": 4,
-    "negative": 0,
-    "neutral": 1,
-    "tilt": "positive",
-    "tilt_label": "긍정",
+    "positive": 2,
+    "negative": 3,
+    "neutral": 0,
+    "tilt": "neutral",
+    "tilt_label": "중립",
     "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "美 증시, 반도체주 반등에 나스닥 1.1%↑…엔비디아 `AI 반도체 임대` 전환 주목",
-     "source": "디지털데일리",
-     "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB0M1o1MTZvUnNBYmlJRk5HZkFOT1NNQmIybmxGZVdKY05qZktmdUp2dEdQU0NzSTY1b0hIZEdQbU9ja1hyR3ROYm13VU43UHEwVlpnelAzYTl5Z1VQbVAxeWhB?oc=5",
-     "published_kst": "12-12 07:17",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 반도체 수요 증가"
-     ]
-    },
-    {
-     "title": "수출입은행, 온디바이스 AI 반도체 기업 딥엑스에 200억원 투자",
-     "source": "지디넷코리아",
-     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBObG5zU2xPZVB5YzBSR09VeEU5VU14M0lvMzc3MW1xcEhuMkNVN3IxM25TUWxkTXBZNUppRU40c3VSd1FKM1kwYnB5dnZqeW9STWJMbVZ3?oc=5",
-     "published_kst": "12-14 17:51",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "AI 반도체 기업 투자 확대"
-     ]
-    },
-    {
-     "title": "수은, 피지컬 AI 반도체 기업 '딥엑스'에 200억 직접투자",
+     "title": "밀수의혹 발목잡힌 엔비디아, 중국용 '저성능' AI칩 출하도 멈췄다",
      "source": "머니투데이",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1CZUhnS3N2QnF3OHNhVk5jTEN5ME5weXRaUU43TnRHQlZYek9Xdzc4LU5iV2pGR0pyaTFhQ190cWk2VFk3VlJackxfTHRJRC1CcWdnckk1VzI3RVZJd3FTczVMSlRWeDkwQUc00gFwQVVfeXFMTTJZdW52aWN0U0VwOFRnbVJaT2R1bHl3Z19QeWxyWmFkUUVsdjZUWWNfeGtFb1Q5OXA1OWxfUUI5ZzVOZzFZVnRhbWRGT0twb1FDS3dJUUxOR3Ztbk1jOUVWdUJQanN2Y290Zjd0VkQxXw?oc=5",
-     "published_kst": "12-14 14:32",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE8yekJOUjRKOWcwNUtkOHhscmhiQ1JUb01BRzhHV0FNR2JYbDhFcDVTbmhsbXV3X0NFcDVuQUJqb3RyNXdYamdPaHJEWk93RlJ0NjlISlVQcS12RU1HYlhDYkpsUEt5cW5w0gFuQVVfeXFMUDZZTGxPWms1QXdaWmFIYmlmRjA3VDlRemNuR3BXb1RCemctdjBiMFl1WC1HYXJIRWg1VUhBN2M1aXMwTVA0cnU4T2VaRGhTenR0elVZX25HakxiaFdxU0xFMUVTNnhHWHVrZXhpT3c?oc=5",
+     "published_kst": "12-15 16:22",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "AI 칩 중국 수출 중단"
+     ]
+    },
+    {
+     "title": "美 상원 여야 의원들 \"엔비디아 AI 칩 중국 수출 허가 즉각 철회\" 요구",
+     "source": "MBC 뉴스",
+     "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE96dGVYX3lTOXNCV29rMGZMdlZ3dlVid3ltMEdVQkdaN2w2TWVCNkFLTE5uTmtpSS1MWFRFUXoxb1lZdy1LVk54WllJSktVNTJLOXE1ZEMwZnR4QjcyZ2hpc1dDY1B1Tnltc0pCSG4wdmx2T3ltREHSAXZBVV95cUxQelRsYzBxS0lpSkxxMVQzek9ybmNtMG41Wm9MMVVjc2dwVUtBakp1emhqZVhYV25jM3EyUzhzZXZMZkdVRmQzZ05CX09pTV9ZVnBwVGdKczdqZ3QyZUtZT1ZmcERGcUxpQUFrbEF1VHNNRW5EOGVn?oc=5",
+     "published_kst": "12-15 10:09",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "AI 칩 중국 수출 중단"
+     ]
+    },
+    {
+     "title": "LG이노텍, AI 반도체 기판에 3조 투자… 국내와 베트남에 신규 생산 시설 구축",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOOGtJQy0wRW5neWt0N3JkOHBnakVyM1Q3blcwWmZ2d1Q4N25Qc1VCczBWTTRBX1hXYk85bjh3dDg5Qk42MUhuUUdYald6a25TcFcxemF0QUpQZnNESGU4eUZXQ2xhUVliNF9DOHlaSDJ4MmthZ25DbDFTRWQ1elJqbXFGMA?oc=5",
+     "published_kst": "12-16 00:34",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "AI 반도체 기업 투자 확대"
+      "AI 반도체 기판 투자"
      ]
     }
    ],
@@ -1923,27 +1753,27 @@
    "setup_howto": "20일선 아래입니다. 추세가 돌아설 때까지 봅니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 26800,
-   "entry": 26395,
-   "tp1": 30285,
-   "tp2": 32235,
-   "stop": 25475,
-   "tp1_pct": 14.74,
-   "tp2_pct": 22.13,
+   "last_close": 26245,
+   "entry": 25515,
+   "tp1": 29170,
+   "tp2": 30995,
+   "stop": 24625,
+   "tp1_pct": 14.32,
+   "tp2_pct": 21.48,
    "stop_pct": -3.49,
-   "rr": 4.23,
-   "cancel_below": 25475,
+   "rr": 4.11,
+   "cancel_below": 24625,
    "breakout_ref": 32575,
-   "entry_vs_last_pct": -1.51,
-   "ext_pct": -1.98,
-   "atr_pct": 7.26,
-   "ma20": 27340,
-   "ma60": 32485,
+   "entry_vs_last_pct": -2.78,
+   "ext_pct": -4.08,
+   "atr_pct": 6.96,
+   "ma20": 27360,
+   "ma60": 32275,
    "swing_low": 23940,
    "kr_above_ma20": false,
    "kr_ma_stacked": false,
    "kr_ma20_rising": false,
-   "turnover_eok": 1312.0,
+   "turnover_eok": 1291.8,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/395160/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=395160",
@@ -1951,7 +1781,7 @@
    },
    "reasons": [
     "미국 매핑 섹터가 하락세",
-    "국내 종목이 20일선 아래 (종가 26,800 < MA20 27,340)"
+    "국내 종목이 20일선 아래 (종가 26,245 < MA20 27,360)"
    ]
   },
   {
@@ -1959,17 +1789,17 @@
    "name": "KODEX AI전력핵심설비",
    "us_ticker": "URA",
    "us_name": "원자력",
-   "us_r20": -11.4,
+   "us_r20": -5.86,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
-    "count": 4,
+    "count": 1,
     "positive": 1,
-    "negative": 1,
-    "neutral": 2,
+    "negative": 0,
+    "neutral": 0,
     "tilt": "neutral",
     "tilt_label": "중립",
-    "classifier": "keyword"
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
@@ -1977,30 +1807,10 @@
      "source": "아시아투데이",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMEM0NWJmdGVObEkwc2UtdGg0NmVjTnBzZjhFX1dPSGkzWVhBeUJSMnRxb3N2aUlqY3Y1dnlDT3FybFVtNHIwa2ZHUlB2ZVcwVzgxRjYzUk5pTDlsRjloMEtFNG5TSE5QdmVhcUNn?oc=5",
      "published_kst": "12-14 18:13",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
-    },
-    {
-     "title": "원자력 안전규제 바꾼다…OECD NEA, '책임·대응형' 논의",
-     "source": "에너지안전신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYWmg2bjlFaWVfMl9mb3QzU2VxalUwbUhKT2dObGZxdFJjSjU4eDJvLVQxRzhZRnU3SGZTWU1MR1dZd3kyUDE1S3JVMmVWQUMybGR1WXJaUmZaQ1lvOWFPTkxLUFU?oc=5",
-     "published_kst": "12-12 06:20",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "규제"
-     ]
-    },
-    {
-     "title": "[건설 Pick] 현대건설·대보그룹, 불가리아 원전 추가 설계 계약과 청년 인재 육성",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83enUxa2lhSENUVGhWZTF3TVFaeWtWX2hWdlVqZFFuTlpIeklZdnBkU0tXWk5ZaDhEVU5qalNmbUtfbk1qLTBNYWVVRnd4SDJ6ak1CdFVRT215NGFGSWk4U0ZGV1JWWkh0RzV3?oc=5",
-     "published_kst": "12-14 13:30",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "계약"
+      "미국 투자 검토"
      ]
     }
    ],
@@ -2010,27 +1820,27 @@
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 26100,
-   "entry": 25570,
-   "tp1": 29510,
-   "tp2": 31480,
-   "stop": 24680,
-   "tp1_pct": 15.41,
-   "tp2_pct": 23.11,
-   "stop_pct": -3.48,
-   "rr": 4.43,
-   "cancel_below": 24680,
+   "last_close": 26160,
+   "entry": 25360,
+   "tp1": 29170,
+   "tp2": 31075,
+   "stop": 24475,
+   "tp1_pct": 15.02,
+   "tp2_pct": 22.54,
+   "stop_pct": -3.49,
+   "rr": 4.31,
+   "cancel_below": 24475,
    "breakout_ref": 30830,
-   "entry_vs_last_pct": -2.03,
-   "ext_pct": 7.41,
-   "atr_pct": 7.55,
-   "ma20": 24300,
-   "ma60": 27720,
+   "entry_vs_last_pct": -3.06,
+   "ext_pct": 6.56,
+   "atr_pct": 7.28,
+   "ma20": 24550,
+   "ma60": 27570,
    "swing_low": 19840,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 907.9,
+   "turnover_eok": 886.0,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/487240/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=487240",
@@ -2045,50 +1855,50 @@
    "name": "KODEX 2차전지산업",
    "us_ticker": "LIT",
    "us_name": "2차전지",
-   "us_r20": -8.56,
+   "us_r20": -4.87,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
-    "positive": 4,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1,
+    "tilt": "neutral",
+    "tilt_label": "중립",
     "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "“배터리 수명, 첫 충전 전에 결정된다”... KAIST, 구리 표면에서 차세대 전기차 배터리 수명 개선 열쇠 찾았다",
-     "source": "특허뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wU2U4YVF6R1FCRDdYaE9VVjN2NGZiaTZRV1ltYTdLYklBXzRrSko5TXVIU0w4Y0MzUWMwY0FBS3NZdUhwQ3pIYw?oc=5",
-     "published_kst": "12-14 11:01",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "삼원계는 남고 LFP는 모자랄 유럽···K배터리 투자 고민 깊어져",
+     "source": "시사저널e",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53eG5jVnRBM284RXpqcVNHaXdfZ3k0RlpjUjZxa2o2VWhiME5CWDlhTG1HVnVnWEUwVUxlSEd6ek9HX0ZNekVvWjlmbzBRbEo0R2szR3BWSVk4N0pHS0RQVHgtNGYzdGNicVI0WWJUVlFRUdIBdkFVX3lxTE9rRmNSUkp3ckR4WXFJSHdLN2Z3ci1TQm85aXlabEl2dThrVDREcHRmbDZZcWlla0NObU9oaHlGb2NNWWdkYjRRbkVrdjNjTHpqU1lzRG1BeVFwd2dKWUE0SEQ0djBKUG1VaERaRktOVVFZWXFyWkE?oc=5",
+     "published_kst": "12-15 16:50",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "차세대 배터리 수명 개선 기술 개발"
+      "LFP 수요 불확실성"
      ]
     },
     {
-     "title": "[특징주] 美 수입 배터리 안보조사…이차전지株 동반 '강세'",
-     "source": "뉴스웍스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qVHh4NHhhcGVCRzRWODA3b0ZOX1FhYW85SEtLRHRlaUtKNEhiV3RveTR3Q0NEMUxpLVViRDJlUTNVb1gyRWgxQlRiWnhGaWtLSXRkSVI3OW5hdzVsd1ZXLTV6TGFuUTlWaGFfQV9Uc9IBc0FVX3lxTFA4UGtvelV5V1Y1a0hjUld5czR6Y0ZQb2Rzd1BCdmRTQlltYmNpMDFpcmxDUHZvUFlfUWYtQ2hNb2pVaTNIemlWRG1oOUlIOE13WXk1Ukt1R3YtUXdKTzJ6bTQ2U25WR0ZRUDRLS2ZuVldma2c?oc=5",
-     "published_kst": "12-14 14:50",
+     "title": "유럽 전기차 57%에 한국 배터리 탑재…EU 역내 생산 강화에도 韓 기업 우위 전망",
+     "source": "임팩트온",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zU29vU2NJNU9jNHR1elF0T3VOS1pDV1J0bk1wTnFodVpwWi1BYVQ1Z2NZWGx1ODhqOEI0aU9UQ3dGeHB3MGFDSUp0V0dPVUMydVBBdlBWZjJXbXpiZkZMVmFEcmwxa2RCQ2c?oc=5",
+     "published_kst": "12-15 15:25",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "미국 수입 배터리 안보 조사 호재"
+      "K배터리 경쟁력 유지"
      ]
     },
     {
-     "title": "이번엔 유럽에서 호재 터졌다…K배터리 줄줄이 '불기둥'",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYmJ4eU80Qjg1UE5BV3VqYkk2bURHVjFvN2lUNjdDQVEtSWw0OTlYbVozV2doTnMzbDVzd0hjQ05OMFR2RFNhRUtKTl9OVnE4TWtMcFBzQTA4dw?oc=5",
-     "published_kst": "12-14 15:47",
+     "title": "생기원·한기대, 배터리 젤 전해질 '이온 이동성' 개선...리튬이온 확산 능력 28.4% 향상",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BMlRnWmNpQkdYNWN6YVRMOFVRczdiSkdDSlBfamNEZk43b3ZFWTVTU1lVYXdYdi10Z2tiNWE2VmtZQW1kYkhEZUk2MmZwdw?oc=5",
+     "published_kst": "12-15 09:35",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "유럽 시장 호재, K배터리 강세"
+      "기술력 향상 기대"
      ]
     }
    ],
@@ -2098,27 +1908,27 @@
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 13310,
-   "entry": 12985,
-   "tp1": 14280,
-   "tp2": 14930,
-   "stop": 12535,
-   "tp1_pct": 9.97,
-   "tp2_pct": 14.98,
+   "last_close": 13155,
+   "entry": 12830,
+   "tp1": 14120,
+   "tp2": 14765,
+   "stop": 12385,
+   "tp1_pct": 10.05,
+   "tp2_pct": 15.08,
    "stop_pct": -3.47,
-   "rr": 2.88,
-   "cancel_below": 12535,
+   "rr": 2.9,
+   "cancel_below": 12385,
    "breakout_ref": 13585,
-   "entry_vs_last_pct": -2.44,
-   "ext_pct": 8.23,
-   "atr_pct": 4.87,
-   "ma20": 12300,
-   "ma60": 13540,
+   "entry_vs_last_pct": -2.47,
+   "ext_pct": 6.46,
+   "atr_pct": 4.9,
+   "ma20": 12355,
+   "ma60": 13515,
    "swing_low": 10765,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 435.2,
+   "turnover_eok": 442.4,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/305720/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=305720",
@@ -2133,50 +1943,50 @@
    "name": "TIGER 2차전지테마",
    "us_ticker": "LIT",
    "us_name": "2차전지",
-   "us_r20": -8.56,
+   "us_r20": -4.87,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
-    "positive": 4,
-    "negative": 1,
-    "neutral": 0,
-    "tilt": "positive",
-    "tilt_label": "긍정",
+    "positive": 2,
+    "negative": 2,
+    "neutral": 1,
+    "tilt": "neutral",
+    "tilt_label": "중립",
     "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "“배터리 수명, 첫 충전 전에 결정된다”... KAIST, 구리 표면에서 차세대 전기차 배터리 수명 개선 열쇠 찾았다",
-     "source": "특허뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9wU2U4YVF6R1FCRDdYaE9VVjN2NGZiaTZRV1ltYTdLYklBXzRrSko5TXVIU0w4Y0MzUWMwY0FBS3NZdUhwQ3pIYw?oc=5",
-     "published_kst": "12-14 11:01",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "삼원계는 남고 LFP는 모자랄 유럽···K배터리 투자 고민 깊어져",
+     "source": "시사저널e",
+     "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE53eG5jVnRBM284RXpqcVNHaXdfZ3k0RlpjUjZxa2o2VWhiME5CWDlhTG1HVnVnWEUwVUxlSEd6ek9HX0ZNekVvWjlmbzBRbEo0R2szR3BWSVk4N0pHS0RQVHgtNGYzdGNicVI0WWJUVlFRUdIBdkFVX3lxTE9rRmNSUkp3ckR4WXFJSHdLN2Z3ci1TQm85aXlabEl2dThrVDREcHRmbDZZcWlla0NObU9oaHlGb2NNWWdkYjRRbkVrdjNjTHpqU1lzRG1BeVFwd2dKWUE0SEQ0djBKUG1VaERaRktOVVFZWXFyWkE?oc=5",
+     "published_kst": "12-15 16:50",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "차세대 배터리 수명 개선 기술 개발"
+      "LFP 수요 불확실성"
      ]
     },
     {
-     "title": "[특징주] 美 수입 배터리 안보조사…이차전지株 동반 '강세'",
-     "source": "뉴스웍스",
-     "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5qVHh4NHhhcGVCRzRWODA3b0ZOX1FhYW85SEtLRHRlaUtKNEhiV3RveTR3Q0NEMUxpLVViRDJlUTNVb1gyRWgxQlRiWnhGaWtLSXRkSVI3OW5hdzVsd1ZXLTV6TGFuUTlWaGFfQV9Uc9IBc0FVX3lxTFA4UGtvelV5V1Y1a0hjUld5czR6Y0ZQb2Rzd1BCdmRTQlltYmNpMDFpcmxDUHZvUFlfUWYtQ2hNb2pVaTNIemlWRG1oOUlIOE13WXk1Ukt1R3YtUXdKTzJ6bTQ2U25WR0ZRUDRLS2ZuVldma2c?oc=5",
-     "published_kst": "12-14 14:50",
+     "title": "유럽 전기차 57%에 한국 배터리 탑재…EU 역내 생산 강화에도 韓 기업 우위 전망",
+     "source": "임팩트온",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1zU29vU2NJNU9jNHR1elF0T3VOS1pDV1J0bk1wTnFodVpwWi1BYVQ1Z2NZWGx1ODhqOEI0aU9UQ3dGeHB3MGFDSUp0V0dPVUMydVBBdlBWZjJXbXpiZkZMVmFEcmwxa2RCQ2c?oc=5",
+     "published_kst": "12-15 15:25",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "미국 수입 배터리 안보 조사 호재"
+      "K배터리 경쟁력 유지"
      ]
     },
     {
-     "title": "이번엔 유럽에서 호재 터졌다…K배터리 줄줄이 '불기둥'",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9WYmJ4eU80Qjg1UE5BV3VqYkk2bURHVjFvN2lUNjdDQVEtSWw0OTlYbVozV2doTnMzbDVzd0hjQ05OMFR2RFNhRUtKTl9OVnE4TWtMcFBzQTA4dw?oc=5",
-     "published_kst": "12-14 15:47",
+     "title": "생기원·한기대, 배터리 젤 전해질 '이온 이동성' 개선...리튬이온 확산 능력 28.4% 향상",
+     "source": "전자신문",
+     "link": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BMlRnWmNpQkdYNWN6YVRMOFVRczdiSkdDSlBfamNEZk43b3ZFWTVTU1lVYXdYdi10Z2tiNWE2VmtZQW1kYkhEZUk2MmZwdw?oc=5",
+     "published_kst": "12-15 09:35",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "유럽 시장 호재, K배터리 강세"
+      "기술력 향상 기대"
      ]
     }
    ],
@@ -2186,27 +1996,27 @@
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 16415,
-   "entry": 16030,
-   "tp1": 17555,
-   "tp2": 18315,
-   "stop": 15475,
-   "tp1_pct": 9.51,
-   "tp2_pct": 14.25,
-   "stop_pct": -3.46,
-   "rr": 2.75,
-   "cancel_below": 15475,
+   "last_close": 16245,
+   "entry": 15870,
+   "tp1": 17365,
+   "tp2": 18115,
+   "stop": 15320,
+   "tp1_pct": 9.42,
+   "tp2_pct": 14.15,
+   "stop_pct": -3.47,
+   "rr": 2.72,
+   "cancel_below": 15320,
    "breakout_ref": 16975,
-   "entry_vs_last_pct": -2.35,
-   "ext_pct": 6.58,
-   "atr_pct": 4.63,
-   "ma20": 15400,
-   "ma60": 17120,
+   "entry_vs_last_pct": -2.31,
+   "ext_pct": 5.1,
+   "atr_pct": 4.61,
+   "ma20": 15455,
+   "ma60": 17080,
    "swing_low": 13525,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 63.8,
+   "turnover_eok": 62.4,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/305540/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=305540",
@@ -2217,50 +2027,260 @@
    ]
   },
   {
-   "code": "143860",
-   "name": "TIGER 헬스케어",
-   "us_ticker": "XLV",
-   "us_name": "헬스케어",
-   "us_r20": -4.46,
+   "code": "244580",
+   "name": "KODEX 바이오",
+   "us_ticker": "XBI",
+   "us_name": "바이오",
+   "us_r20": 6.56,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
-    "count": 0,
-    "positive": 0,
-    "negative": 0,
-    "neutral": 0,
+    "count": 5,
+    "positive": 2,
+    "negative": 1,
+    "neutral": 2,
     "tilt": "neutral",
     "tilt_label": "중립",
-    "classifier": "keyword"
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
-   "issues": [],
+   "issues": [
+    {
+     "title": "M&A로 성장동력 찾는 제약·바이오…\"내년에도 거래 활발\"",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zcFdOVVJjN2dHRkRWMGtpVWxFZ2NWQ0JsRFZMZnY0Qi1VMEZIajdLNXNSSHZzTUxUdnpwQXo3RjFpWmdWcHIteGM4cmQwM3pOd2R4UUJOQ21vQQ?oc=5",
+     "published_kst": "12-15 18:05",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "M&A 통한 성장 동력"
+     ]
+    },
+    {
+     "title": "미국 시밀러 규제완화…K-바이오, 개발부담 줄고 경쟁 심화",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxSjNYNnhWdHZkQkFpbmt5dllNcE4xaGRheW1SYUpnR01uTFhMRW9vYXBzYVpmaDEyZWJhWnpuUEJOWGpiNkZVUDdxMFR4TmNz?oc=5",
+     "published_kst": "12-16 00:00",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "규제 완화, 경쟁 심화"
+     ]
+    },
+    {
+     "title": "달라진 개미 눈높이…제약바이오 주주정책도 진화한다",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1aEd3X2J2V1pzSFNLUFJuNGF2Skc1TzRvZWtkaFlnekdSVHFic0VhaHRqWmd4RFRSWjY3OGsxWmxyS0V6NUxMMDVUWlFzSmNCbU42UE1n?oc=5",
+     "published_kst": "12-15 14:11",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "주주 정책 진화"
+     ]
+    }
+   ],
    "source": "fdr",
    "setup": "shallow",
    "setup_label": "얕은눌림형",
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 35660,
-   "entry": 35025,
-   "tp1": 37550,
-   "tp2": 38810,
-   "stop": 33805,
-   "tp1_pct": 7.21,
-   "tp2_pct": 10.81,
-   "stop_pct": -3.48,
-   "rr": 2.07,
-   "cancel_below": 33805,
-   "breakout_ref": 36205,
-   "entry_vs_last_pct": -1.78,
-   "ext_pct": 5.69,
-   "atr_pct": 3.54,
-   "ma20": 33740,
-   "ma60": 33945,
+   "last_close": 8220,
+   "entry": 8015,
+   "tp1": 8825,
+   "tp2": 9230,
+   "stop": 7740,
+   "tp1_pct": 10.11,
+   "tp2_pct": 15.16,
+   "stop_pct": -3.43,
+   "rr": 2.95,
+   "cancel_below": 7740,
+   "breakout_ref": 8235,
+   "entry_vs_last_pct": -2.49,
+   "ext_pct": 7.11,
+   "atr_pct": 4.94,
+   "ma20": 7675,
+   "ma60": 7620,
+   "swing_low": 6640,
+   "kr_above_ma20": true,
+   "kr_ma_stacked": true,
+   "kr_ma20_rising": true,
+   "turnover_eok": 52.3,
+   "links": {
+    "naver_m": "https://m.stock.naver.com/domestic/stock/244580/total",
+    "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
+    "toss": "https://tossinvest.com/stocks/A244580"
+   },
+   "reasons": [
+    "미국 매핑 섹터가 하락세"
+   ]
+  },
+  {
+   "code": "364970",
+   "name": "TIGER 바이오TOP10",
+   "us_ticker": "XBI",
+   "us_name": "바이오",
+   "us_r20": 6.56,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issue_summary": {
+    "count": 5,
+    "positive": 2,
+    "negative": 1,
+    "neutral": 2,
+    "tilt": "neutral",
+    "tilt_label": "중립",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   },
+   "issues": [
+    {
+     "title": "M&A로 성장동력 찾는 제약·바이오…\"내년에도 거래 활발\"",
+     "source": "한국경제",
+     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8zcFdOVVJjN2dHRkRWMGtpVWxFZ2NWQ0JsRFZMZnY0Qi1VMEZIajdLNXNSSHZzTUxUdnpwQXo3RjFpWmdWcHIteGM4cmQwM3pOd2R4UUJOQ21vQQ?oc=5",
+     "published_kst": "12-15 18:05",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "M&A 통한 성장 동력"
+     ]
+    },
+    {
+     "title": "미국 시밀러 규제완화…K-바이오, 개발부담 줄고 경쟁 심화",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBxSjNYNnhWdHZkQkFpbmt5dllNcE4xaGRheW1SYUpnR01uTFhMRW9vYXBzYVpmaDEyZWJhWnpuUEJOWGpiNkZVUDdxMFR4TmNz?oc=5",
+     "published_kst": "12-16 00:00",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "규제 완화, 경쟁 심화"
+     ]
+    },
+    {
+     "title": "달라진 개미 눈높이…제약바이오 주주정책도 진화한다",
+     "source": "데일리팜",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1aEd3X2J2V1pzSFNLUFJuNGF2Skc1TzRvZWtkaFlnekdSVHFic0VhaHRqWmd4RFRSWjY3OGsxWmxyS0V6NUxMMDVUWlFzSmNCbU42UE1n?oc=5",
+     "published_kst": "12-15 14:11",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "주주 정책 진화"
+     ]
+    }
+   ],
+   "source": "fdr",
+   "setup": "pullback",
+   "setup_label": "깊은눌림형",
+   "setup_howto": "20일선까지 내려오면 매수. 진입가에 지정가 예약을 걸고 기다립니다. 안 내려오면 안 사면 됩니다.",
+   "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
+   "target_basis": "저항선",
+   "last_close": 6615,
+   "entry": 6535,
+   "tp1": 6920,
+   "tp2": 6960,
+   "stop": 6345,
+   "tp1_pct": 5.89,
+   "tp2_pct": 6.5,
+   "stop_pct": -2.91,
+   "rr": 2.03,
+   "cancel_below": 6345,
+   "breakout_ref": 6920,
+   "entry_vs_last_pct": -1.21,
+   "ext_pct": 1.16,
+   "atr_pct": 3.51,
+   "ma20": 6540,
+   "ma60": 6610,
+   "swing_low": 5960,
+   "kr_above_ma20": true,
+   "kr_ma_stacked": false,
+   "kr_ma20_rising": true,
+   "turnover_eok": 53.7,
+   "links": {
+    "naver_m": "https://m.stock.naver.com/domestic/stock/364970/total",
+    "naver_pc": "https://finance.naver.com/item/main.naver?code=364970",
+    "toss": "https://tossinvest.com/stocks/A364970"
+   },
+   "reasons": [
+    "미국 매핑 섹터가 하락세"
+   ]
+  },
+  {
+   "code": "143860",
+   "name": "TIGER 헬스케어",
+   "us_ticker": "XLV",
+   "us_name": "헬스케어",
+   "us_r20": -5.93,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issue_summary": {
+    "count": 5,
+    "positive": 4,
+    "negative": 0,
+    "neutral": 1,
+    "tilt": "positive",
+    "tilt_label": "긍정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   },
+   "issues": [
+    {
+     "title": "미즈호가 꼽은 2027년 주목할 헬스케어 서비스 종목 By Investing.com",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5tVGhpbU1hNWt3d3hwXzRvZzFTd2JYbTNJZ0V2a1FJODJkZjJGcGo3Rno5d2tndHhOYXprVk5pYlA1eWFObm8xVDFwWDlzVHVsUFdNMms5OXFaUkE0RHRPYTN0NEtMUk1pS1d1V1RBcGw?oc=5",
+     "published_kst": "12-15 23:05",
+     "tone": "neutral",
+     "tone_label": "중립",
+     "keywords": [
+      "종목 추천"
+     ]
+    },
+    {
+     "title": "강원 AI 헬스케어 글로벌 혁신 규제자유특구, 혁신규제 특구 운영평가 전국 유일 ‘우수’",
+     "source": "강원일보",
+     "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54cUw0a2FLOG10YWJ2THpCNEZQMEVmOTdUUGRrdEFKUzZBZTRFOGF2SUIzNDV0cS1Lb2lQV25qaHZHdUwyVTdKRGttN0pRamkya1BMX1lCZzRMS1k?oc=5",
+     "published_kst": "12-15 17:42",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 헬스케어 혁신"
+     ]
+    },
+    {
+     "title": "코스피 빠질 때 10% 올랐다…ProPicks AI ’한국 제약주’ 전략, 12월 글로벌 2위",
+     "source": "Investing.com 한국어",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE51N2JCMHhaYllnRW5rWnNRcmFwVFlDWF9wUXFsaF91VGNaOU9ESUxsZGNtTTdwMkJfYy1DNGw4YTdvNk5EVW8xLWxyYWJVTlE0b0xsRmp3QTA4WjFJYi1vVTVINnFIWVpJeXM4bGR5TUg?oc=5",
+     "published_kst": "12-15 19:45",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "AI 제약주 성과"
+     ]
+    }
+   ],
+   "source": "fdr",
+   "setup": "pullback",
+   "setup_label": "깊은눌림형",
+   "setup_howto": "20일선까지 내려오면 매수. 진입가에 지정가 예약을 걸고 기다립니다. 안 내려오면 안 사면 됩니다.",
+   "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
+   "target_basis": "저항선",
+   "last_close": 34880,
+   "entry": 33850,
+   "tp1": 35710,
+   "tp2": 36670,
+   "stop": 32840,
+   "tp1_pct": 5.49,
+   "tp2_pct": 8.33,
+   "stop_pct": -2.98,
+   "rr": 1.84,
+   "cancel_below": 32840,
+   "breakout_ref": 35710,
+   "entry_vs_last_pct": -2.95,
+   "ext_pct": 3.03,
+   "atr_pct": 3.67,
+   "ma20": 33855,
+   "ma60": 33950,
    "swing_low": 30395,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 5.5,
+   "turnover_eok": 5.6,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/143860/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=143860",
@@ -2275,50 +2295,50 @@
    "name": "KODEX 은행",
    "us_ticker": "XLF",
    "us_name": "금융",
-   "us_r20": -6.7,
+   "us_r20": -8.73,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
     "positive": 0,
-    "negative": 4,
-    "neutral": 1,
+    "negative": 5,
+    "neutral": 0,
     "tilt": "negative",
     "tilt_label": "부정",
     "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "기준금리 인상에도 은행주 약세…",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LN0V3SWhZMm5zaU9tdUxmT3Fuel9EYzd3UG1RUG5tUVkzX09hbHN5RVBKaUp1RVBBY3hqamkxMW13VE1JZlZHenU3Y1dkT2EzUGc?oc=5",
-     "published_kst": "12-14 15:57",
+     "title": "美 은행주 줄줄이 급락…장단기 금리차 축소에 경기 둔화 경고음",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mZHp1Z3pmNjEyRlg1dDhoQkVBbXNvdDBYdFQ1RW9UMjJpSHZoalpFM0NwV3owd0NNMXV6NlY1WFNjVUVMUDNIQTh6WTlOb25rTHhtTHhpMjFUZnR5?oc=5",
+     "published_kst": "12-15 23:15",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "금리 인상에도 은행주 약세"
+      "금리차 축소, 경기 둔화 경고"
      ]
     },
     {
-     "title": "금리 오르는데 주가 빠지는 은행주…\"수익성 개선 지연\" VS \"주주환원율 8%, 저평가 과도\"",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aDlPUXlyeG5VeUszdlRRQlRUVjZweUV3NmJRTjM1b1BzQlN1a19LSFpySzNsVno3cG1CMWtWS3VVVkVYbmFWbkZWN0Q1QzdvZzJqVjlHeEJHZw?oc=5",
-     "published_kst": "12-14 16:34",
+     "title": "[도쿄증시-마감] AI·은행주 약세에 하루 만에 반락",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rSUsxOUFTWUlRV3JVY0JoY0VhLUhfSGxCSHJCc3V3LS1aaWNybVRTYlJselRaa0hiZjJEd1RGYWdYT2NVLXVEbEhDNmc3NmhqOTJaRllIVjRfU2dkamoyaGhIeGhMdTF4TTZGUU1VTFY?oc=5",
+     "published_kst": "12-15 15:48",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "은행주 수익성 개선 지연 우려"
+      "AI, 은행주 약세"
      ]
     },
     {
-     "title": "한미 금리 인상에도 은행주 약세…경기 둔화·자본규제 부담",
-     "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MFlBcExaSUxIS1Fkcy03eVhpd2pTOHEwRm9QS0dUTXM4dDA4U1VjcDZndFdHMFkwOFNyVmpFcUJkVGh6X3V4WGZkcmNtVVRXdzJHOXByMkx3bUJ2MHlobFdSNkdRcWxkMXIxMHU1ckfSAXRBVV95cUxQZlc0RmU2SkUwa29jMGs3cWtmQXJ3aWI3WGJ1bWpKX0RBMFlKLUJ5aE1qUnJDUlo4TExUdTVGY3BCOWJTcVRPN0tDNHUyUElPOXhObnFGQV8yNzRCbk80S0RrMVZGRktoTm8yRFR6R3FNcm1saw?oc=5",
-     "published_kst": "12-14 12:19",
+     "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등”",
+     "source": "중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xWDM3ZGFlSHJIYndMdEpZci1nUDVSdXZuV0c1bWdXWFVIV05La2FRUzlHVDdKenFUYVJGSHk2TVZUdm16Yy01cUlBUUVoc3ZmdE8tTlVR?oc=5",
+     "published_kst": "12-13 15:56",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "은행주 약세, 경기 둔화 부담"
+      "금리 상승에도 은행주 하락"
      ]
     }
    ],
@@ -2328,27 +2348,27 @@
    "setup_howto": "20일선 아래입니다. 추세가 돌아설 때까지 봅니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 13960,
-   "entry": 13770,
-   "tp1": 14570,
-   "tp2": 14970,
-   "stop": 13370,
-   "tp1_pct": 5.81,
-   "tp2_pct": 8.71,
-   "stop_pct": -2.9,
-   "rr": 2.0,
-   "cancel_below": 13370,
+   "last_close": 12995,
+   "entry": 12760,
+   "tp1": 13690,
+   "tp2": 14155,
+   "stop": 12320,
+   "tp1_pct": 7.29,
+   "tp2_pct": 10.93,
+   "stop_pct": -3.45,
+   "rr": 2.11,
+   "cancel_below": 12320,
    "breakout_ref": 15170,
-   "entry_vs_last_pct": -1.36,
-   "ext_pct": -3.0,
-   "atr_pct": 2.87,
-   "ma20": 14390,
-   "ma60": 14790,
-   "swing_low": 13770,
+   "entry_vs_last_pct": -1.81,
+   "ext_pct": -9.15,
+   "atr_pct": 3.58,
+   "ma20": 14305,
+   "ma60": 14730,
+   "swing_low": 12690,
    "kr_above_ma20": false,
    "kr_ma_stacked": false,
-   "kr_ma20_rising": true,
-   "turnover_eok": 55.2,
+   "kr_ma20_rising": false,
+   "turnover_eok": 59.8,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/091170/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=091170",
@@ -2356,7 +2376,7 @@
    },
    "reasons": [
     "미국 매핑 섹터가 하락세",
-    "국내 종목이 20일선 아래 (종가 13,960 < MA20 14,390)"
+    "국내 종목이 20일선 아래 (종가 12,995 < MA20 14,305)"
    ]
   },
   {
@@ -2364,13 +2384,102 @@
    "name": "KODEX 증권",
    "us_ticker": "XLF",
    "us_name": "금융",
-   "us_r20": -6.7,
+   "us_r20": -8.73,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
     "positive": 0,
-    "negative": 4,
+    "negative": 5,
+    "neutral": 0,
+    "tilt": "negative",
+    "tilt_label": "부정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
+   },
+   "issues": [
+    {
+     "title": "美 은행주 줄줄이 급락…장단기 금리차 축소에 경기 둔화 경고음",
+     "source": "뉴스핌",
+     "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5mZHp1Z3pmNjEyRlg1dDhoQkVBbXNvdDBYdFQ1RW9UMjJpSHZoalpFM0NwV3owd0NNMXV6NlY1WFNjVUVMUDNIQTh6WTlOb25rTHhtTHhpMjFUZnR5?oc=5",
+     "published_kst": "12-15 23:15",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "금리차 축소, 경기 둔화 경고"
+     ]
+    },
+    {
+     "title": "[도쿄증시-마감] AI·은행주 약세에 하루 만에 반락",
+     "source": "연합인포맥스",
+     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1rSUsxOUFTWUlRV3JVY0JoY0VhLUhfSGxCSHJCc3V3LS1aaWNybVRTYlJselRaa0hiZjJEd1RGYWdYT2NVLXVEbEhDNmc3NmhqOTJaRllIVjRfU2dkamoyaGhIeGhMdTF4TTZGUU1VTFY?oc=5",
+     "published_kst": "12-15 15:48",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "AI, 은행주 약세"
+     ]
+    },
+    {
+     "title": "금리 오르는데 은행주 20% 추락…“경기 침체·증시 하락 경고등”",
+     "source": "중앙일보",
+     "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE0xWDM3ZGFlSHJIYndMdEpZci1nUDVSdXZuV0c1bWdXWFVIV05La2FRUzlHVDdKenFUYVJGSHk2TVZUdm16Yy01cUlBUUVoc3ZmdE8tTlVR?oc=5",
+     "published_kst": "12-13 15:56",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "금리 상승에도 은행주 하락"
+     ]
+    }
+   ],
+   "source": "fdr",
+   "setup": "downtrend",
+   "setup_label": "하락추세",
+   "setup_howto": "20일선 아래입니다. 추세가 돌아설 때까지 봅니다.",
+   "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
+   "target_basis": "ATR 투영",
+   "last_close": 14500,
+   "entry": 14120,
+   "tp1": 15650,
+   "tp2": 16415,
+   "stop": 13630,
+   "tp1_pct": 10.84,
+   "tp2_pct": 16.25,
+   "stop_pct": -3.47,
+   "rr": 3.12,
+   "cancel_below": 13630,
+   "breakout_ref": 16115,
+   "entry_vs_last_pct": -2.62,
+   "ext_pct": -0.17,
+   "atr_pct": 5.28,
+   "ma20": 14525,
+   "ma60": 15155,
+   "swing_low": 12265,
+   "kr_above_ma20": false,
+   "kr_ma_stacked": false,
+   "kr_ma20_rising": true,
+   "turnover_eok": 95.0,
+   "links": {
+    "naver_m": "https://m.stock.naver.com/domestic/stock/102970/total",
+    "naver_pc": "https://finance.naver.com/item/main.naver?code=102970",
+    "toss": "https://tossinvest.com/stocks/A102970"
+   },
+   "reasons": [
+    "미국 매핑 섹터가 하락세",
+    "국내 종목이 20일선 아래 (종가 14,500 < MA20 14,525)"
+   ]
+  },
+  {
+   "code": "117700",
+   "name": "KODEX 건설",
+   "us_ticker": "XLI",
+   "us_name": "산업재",
+   "us_r20": -2.63,
+   "signal": "weak",
+   "signal_label": "하락세",
+   "issue_summary": {
+    "count": 3,
+    "positive": 0,
+    "negative": 2,
     "neutral": 1,
     "tilt": "negative",
     "tilt_label": "부정",
@@ -2378,36 +2487,36 @@
    },
    "issues": [
     {
-     "title": "기준금리 인상에도 은행주 약세…",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5LN0V3SWhZMm5zaU9tdUxmT3Fuel9EYzd3UG1RUG5tUVkzX09hbHN5RVBKaUp1RVBBY3hqamkxMW13VE1JZlZHenU3Y1dkT2EzUGc?oc=5",
-     "published_kst": "12-14 15:57",
-     "tone": "negative",
-     "tone_label": "부정",
+     "title": "올해 수주 호황에도 목표가 줄하향…내년 조선주 반등할까",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbVJ3U0RFSzRXRDhjVVdnb1o1cmVRRGJKUkRQTHZWTmgzYVVTQ0kzU3RLLUpnZDhTVGFmOWtpWnZ1c1lsSFhUNVE5bDBFQ2RuWk1pajE2Z2poMXUyblRPRV84ZGw?oc=5",
+     "published_kst": "12-13 10:00",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "금리 인상에도 은행주 약세"
+      "수주 호황에도 목표가 하향"
      ]
     },
     {
-     "title": "금리 오르는데 주가 빠지는 은행주…\"수익성 개선 지연\" VS \"주주환원율 8%, 저평가 과도\"",
-     "source": "한국경제",
-     "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE51aDlPUXlyeG5VeUszdlRRQlRUVjZweUV3NmJRTjM1b1BzQlN1a19LSFpySzNsVno3cG1CMWtWS3VVVkVYbmFWbkZWN0Q1QzdvZzJqVjlHeEJHZw?oc=5",
-     "published_kst": "12-14 16:34",
+     "title": "조선주 약세…한화오션·삼성중공업 등 새주 주가 향방은?",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9GN05WWWJtckF0OElvdUVSTWxPVXhwRndKR0EzeXVWbmQ1Sm1vdXdUYkJjNTVodThEYjl1Z1VLWWNza1dEQVpJMi1hYWw4bjg5Nk5ON1ByWkNyM1FoQVVKTTNBRHNTMkxr?oc=5",
+     "published_kst": "12-13 08:29",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "은행주 수익성 개선 지연 우려"
+      "조선주 약세"
      ]
     },
     {
-     "title": "한미 금리 인상에도 은행주 약세…경기 둔화·자본규제 부담",
-     "source": "산경투데이",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFA4MFlBcExaSUxIS1Fkcy03eVhpd2pTOHEwRm9QS0dUTXM4dDA4U1VjcDZndFdHMFkwOFNyVmpFcUJkVGh6X3V4WGZkcmNtVVRXdzJHOXByMkx3bUJ2MHlobFdSNkdRcWxkMXIxMHU1ckfSAXRBVV95cUxQZlc0RmU2SkUwa29jMGs3cWtmQXJ3aWI3WGJ1bWpKX0RBMFlKLUJ5aE1qUnJDUlo4TExUdTVGY3BCOWJTcVRPN0tDNHUyUElPOXhObnFGQV8yNzRCbk80S0RrMVZGRktoTm8yRFR6R3FNcm1saw?oc=5",
-     "published_kst": "12-14 12:19",
+     "title": "HD한국조선해양, 자회사보다 더 올랐다..조선주 6곳 중 코스피 웃돈 건 한 곳뿐",
+     "source": "CBC뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETUVDc1JWSlJnYmZvR2JBXzR6R2JNLXgtcldNYzY2S28tZlFHWHFINmM2RWdLd254dV85d0tJMEpVT0tqUE4zSWpkSXlvV2JGbmU2bVVyajlNRGd2eFEtSXY3TWt4WUNp?oc=5",
+     "published_kst": "12-14 10:34",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "은행주 약세, 경기 둔화 부담"
+      "조선주 약세"
      ]
     }
    ],
@@ -2417,115 +2526,27 @@
    "setup_howto": "20일선까지 내려오면 매수. 진입가에 지정가 예약을 걸고 기다립니다. 안 내려오면 안 사면 됩니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "저항선",
-   "last_close": 15020,
-   "entry": 14860,
-   "tp1": 16190,
-   "tp2": 16925,
-   "stop": 14415,
-   "tp1_pct": 8.95,
-   "tp2_pct": 13.9,
-   "stop_pct": -2.99,
-   "rr": 2.99,
-   "cancel_below": 14415,
-   "breakout_ref": 16190,
-   "entry_vs_last_pct": -1.07,
-   "ext_pct": 3.91,
-   "atr_pct": 4.86,
-   "ma20": 14455,
-   "ma60": 15205,
-   "swing_low": 12265,
-   "kr_above_ma20": true,
-   "kr_ma_stacked": false,
-   "kr_ma20_rising": true,
-   "turnover_eok": 94.7,
-   "links": {
-    "naver_m": "https://m.stock.naver.com/domestic/stock/102970/total",
-    "naver_pc": "https://finance.naver.com/item/main.naver?code=102970",
-    "toss": "https://tossinvest.com/stocks/A102970"
-   },
-   "reasons": [
-    "미국 매핑 섹터가 하락세"
-   ]
-  },
-  {
-   "code": "117700",
-   "name": "KODEX 건설",
-   "us_ticker": "XLI",
-   "us_name": "산업재",
-   "us_r20": -3.49,
-   "signal": "weak",
-   "signal_label": "하락세",
-   "issue_summary": {
-    "count": 5,
-    "positive": 2,
-    "negative": 3,
-    "neutral": 0,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "gemini:gemini-2.5-flash-lite"
-   },
-   "issues": [
-    {
-     "title": "HD한국조선해양, 자회사보다 더 올랐다..조선주 6곳 중 코스피 웃돈 건 한 곳뿐",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBETUVDc1JWSlJnYmZvR2JBXzR6R2JNLXgtcldNYzY2S28tZlFHWHFINmM2RWdLd254dV85d0tJMEpVT0tqUE4zSWpkSXlvV2JGbmU2bVVyajlNRGd2eFEtSXY3TWt4WUNp?oc=5",
-     "published_kst": "12-14 10:34",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "조선주 주가 부진 언급"
-     ]
-    },
-    {
-     "title": "올해 수주 호황에도 목표가 줄하향…내년 조선주 반등할까",
-     "source": "매일일보",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5HbVJ3U0RFSzRXRDhjVVdnb1o1cmVRRGJKUkRQTHZWTmgzYVVTQ0kzU3RLLUpnZDhTVGFmOWtpWnZ1c1lsSFhUNVE5bDBFQ2RuWk1pajE2Z2poMXUyblRPRV84ZGw?oc=5",
-     "published_kst": "12-13 10:00",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "수주 호황에도 목표가 하향, 반등 불확실"
-     ]
-    },
-    {
-     "title": "대모, 장중 23%대 급등…건설기계주 강세 속 거래 집중",
-     "source": "CBC뉴스",
-     "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15bXFvQXdNbl9jWmszd19DYnhxN3ZkUENmbTRrQ0lZN1BtRWdNSGFtengtLVlKbnVjazFob3hwX1gyc2FjOGJKSUlRUjkxRGlhLUNIa21INVd6ZnpqWlBrNklsRVRMM0NO?oc=5",
-     "published_kst": "12-14 14:11",
-     "tone": "positive",
-     "tone_label": "긍정",
-     "keywords": [
-      "건설기계주 강세 언급"
-     ]
-    }
-   ],
-   "source": "fdr",
-   "setup": "shallow",
-   "setup_label": "얕은눌림형",
-   "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
-   "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
-   "target_basis": "ATR 투영",
-   "last_close": 5875,
-   "entry": 5770,
-   "tp1": 6245,
-   "tp2": 6485,
-   "stop": 5570,
-   "tp1_pct": 8.23,
-   "tp2_pct": 12.39,
-   "stop_pct": -3.47,
-   "rr": 2.38,
-   "cancel_below": 5570,
+   "last_close": 5780,
+   "entry": 5640,
+   "tp1": 6175,
+   "tp2": 6300,
+   "stop": 5475,
+   "tp1_pct": 9.49,
+   "tp2_pct": 11.7,
+   "stop_pct": -2.93,
+   "rr": 3.24,
+   "cancel_below": 5475,
    "breakout_ref": 6175,
-   "entry_vs_last_pct": -1.79,
-   "ext_pct": 4.66,
-   "atr_pct": 4.07,
-   "ma20": 5615,
-   "ma60": 6045,
+   "entry_vs_last_pct": -2.42,
+   "ext_pct": 2.88,
+   "atr_pct": 4.25,
+   "ma20": 5620,
+   "ma60": 6020,
    "swing_low": 4820,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 74.4,
+   "turnover_eok": 75.6,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/117700/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=117700",
@@ -2540,17 +2561,17 @@
    "name": "HANARO 원자력iSelect",
    "us_ticker": "URA",
    "us_name": "원자력",
-   "us_r20": -11.4,
+   "us_r20": -5.86,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
-    "count": 4,
+    "count": 1,
     "positive": 1,
-    "negative": 1,
-    "neutral": 2,
+    "negative": 0,
+    "neutral": 0,
     "tilt": "neutral",
     "tilt_label": "중립",
-    "classifier": "keyword"
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
@@ -2558,30 +2579,10 @@
      "source": "아시아투데이",
      "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBkMEM0NWJmdGVObEkwc2UtdGg0NmVjTnBzZjhFX1dPSGkzWVhBeUJSMnRxb3N2aUlqY3Y1dnlDT3FybFVtNHIwa2ZHUlB2ZVcwVzgxRjYzUk5pTDlsRjloMEtFNG5TSE5QdmVhcUNn?oc=5",
      "published_kst": "12-14 18:13",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
-    },
-    {
-     "title": "원자력 안전규제 바꾼다…OECD NEA, '책임·대응형' 논의",
-     "source": "에너지안전신문",
-     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBYWmg2bjlFaWVfMl9mb3QzU2VxalUwbUhKT2dObGZxdFJjSjU4eDJvLVQxRzhZRnU3SGZTWU1MR1dZd3kyUDE1S3JVMmVWQUMybGR1WXJaUmZaQ1lvOWFPTkxLUFU?oc=5",
-     "published_kst": "12-12 06:20",
-     "tone": "negative",
-     "tone_label": "부정",
-     "keywords": [
-      "규제"
-     ]
-    },
-    {
-     "title": "[건설 Pick] 현대건설·대보그룹, 불가리아 원전 추가 설계 계약과 청년 인재 육성",
-     "source": "라이센스뉴스",
-     "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE83enUxa2lhSENUVGhWZTF3TVFaeWtWX2hWdlVqZFFuTlpIeklZdnBkU0tXWk5ZaDhEVU5qalNmbUtfbk1qLTBNYWVVRnd4SDJ6ak1CdFVRT215NGFGSWk4U0ZGV1JWWkh0RzV3?oc=5",
-     "published_kst": "12-14 13:30",
      "tone": "positive",
      "tone_label": "긍정",
      "keywords": [
-      "계약"
+      "미국 투자 검토"
      ]
     }
    ],
@@ -2591,27 +2592,27 @@
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 40215,
-   "entry": 39235,
-   "tp1": 43940,
-   "tp2": 46295,
-   "stop": 37865,
-   "tp1_pct": 11.99,
-   "tp2_pct": 17.99,
+   "last_close": 39930,
+   "entry": 38780,
+   "tp1": 43375,
+   "tp2": 45670,
+   "stop": 37425,
+   "tp1_pct": 11.85,
+   "tp2_pct": 17.77,
    "stop_pct": -3.49,
-   "rr": 3.43,
-   "cancel_below": 37865,
+   "rr": 3.39,
+   "cancel_below": 37425,
    "breakout_ref": 45690,
-   "entry_vs_last_pct": -2.44,
-   "ext_pct": 6.94,
-   "atr_pct": 5.85,
-   "ma20": 37605,
-   "ma60": 44200,
+   "entry_vs_last_pct": -2.88,
+   "ext_pct": 5.34,
+   "atr_pct": 5.75,
+   "ma20": 37905,
+   "ma60": 43895,
    "swing_low": 31500,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 48.0,
+   "turnover_eok": 44.8,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/434730/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=434730",
@@ -2626,48 +2627,51 @@
    "name": "KODEX 신재생에너지액티브",
    "us_ticker": "ICLN",
    "us_name": "신재생에너지",
-   "us_r20": -9.43,
+   "us_r20": -5.45,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
-    "positive": 2,
+    "positive": 4,
     "negative": 1,
-    "neutral": 2,
-    "tilt": "neutral",
-    "tilt_label": "중립",
-    "classifier": "keyword"
+    "neutral": 0,
+    "tilt": "positive",
+    "tilt_label": "긍정",
+    "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "브라질, 2050년 태양광 305GW·재생에너지 발전 비중 92% 전망",
-     "source": "AI타임스",
-     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE00ZjgzM214NV9UN2tQU3JtWW5zUHZIeGVDd0p6MWd0Sm5nRnFpNUFZaUtNMVVIdy10ZC02TDdmaEw5emh2SnZxcjRKQjBjWGRiV25FcEhiS0tjXzJEczN5czI5NkhtMmV2aHc?oc=5",
-     "published_kst": "12-14 15:10",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
-    },
-    {
-     "title": "조달청 이어 중기부도 ‘태양광 구조물 직생 제재’ 철회…보증금 환수는 숙제",
-     "source": "전기신문",
-     "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1lUzQ0MUp4UE1ZdEtFc0VtTnN1Q2I2MFVqVFl6VFFOV1g2ajgwQlYzZVMtcG5ZS2R0ZGk1MXFHQ0J3bWVwZXg3T0Q4b18zeEdhYlI5MHpGZTFFSHhHQVNXd19LdWtkV25sNU5DbNIBcEFVX3lxTE9hWUZXNWl6SXNGYnJ5d1RUajNtT05UU09SZnhaVG9wLW9NSi1ZcWlzQ3RLdEdjV1FEMEhOQ1BmOWRRM1ZZUTJpVDQxZnN1bzQwMGpnUjk4YU0zUXVKbWtjQjk0X25zVlgtWnFKZzdJVnY?oc=5",
-     "published_kst": "12-14 08:41",
-     "tone": "negative",
-     "tone_label": "부정",
+     "title": "에스이에이, 미국 태양광 기업서 300억 장비 수주",
+     "source": "더스탁(The Stock)",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9McXVWMm4zellkVDhTMVdMY25jYkx5OUJ0eEFza3NHWkhnSlcwbEZYbWdHSHhEQ1JwdnAybVdTMlhtZ1VhQ095OWRjUV9MT1RSODFIbDdUeXFhekk4b1lUVUVTcndfV3gta1E?oc=5",
+     "published_kst": "12-15 14:25",
+     "tone": "positive",
+     "tone_label": "긍정",
      "keywords": [
-      "제재",
-      "철회"
+      "장비 수주"
      ]
     },
     {
-     "title": "태양광으로 천연가스 만드는 리반, 1억 달러 시리즈B 투자유치",
-     "source": "와우테일",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE44eHg0OVI3NFhCcmxoSHVxbi1JTV9hUGx3cGVMcGtfMzc4WVlSc2dZN3dBdkRzSW5tRGtMUXJQdEJTQWhQSTVWZUc2ckJVa1k?oc=5",
-     "published_kst": "12-14 17:50",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": []
+     "title": "알리안츠, 재생에너지 보험손실 분석…태양광 피해액 79% 자연재해·해상풍력 대형 사고 건당 86억원",
+     "source": "임팩트온",
+     "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9seC14cVRFZWMwUENLMkozOVBsVWNway1LWTMxMUduNkQwTTVzYjNaQW54NTlMaXlaU0N4MUV1ckstR2Vfc1VmX2ZfWVhXaXpEXzZKY3pRWEJGR2xvdVN1OWZVUFFtSGxTX2c?oc=5",
+     "published_kst": "12-15 14:11",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "보험 손실 분석"
+     ]
+    },
+    {
+     "title": "태양광으로 마을 소득 올린다…양주시, 7개 기관 '햇빛소득마을' 지원단 꾸려",
+     "source": "베타뉴스",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBFQ2RxQzZnZk1Hc3BoellFUHhRZzdVQ2RxLXBvZV9tZzloZTNFWm5XZjlRZnQ0QVBHdERGT3g5aWJaWDV2OWNRTGluNXhDNHNId3g5X0VtczZpN1BKTUFsWjQ2S3Y?oc=5",
+     "published_kst": "12-15 23:11",
+     "tone": "positive",
+     "tone_label": "긍정",
+     "keywords": [
+      "마을 소득 증대"
+     ]
     }
    ],
    "source": "fdr",
@@ -2676,27 +2680,27 @@
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 31695,
-   "entry": 30820,
-   "tp1": 34310,
-   "tp2": 36050,
-   "stop": 29745,
-   "tp1_pct": 11.32,
-   "tp2_pct": 16.97,
+   "last_close": 31650,
+   "entry": 30805,
+   "tp1": 34175,
+   "tp2": 35865,
+   "stop": 29730,
+   "tp1_pct": 10.94,
+   "tp2_pct": 16.43,
    "stop_pct": -3.49,
-   "rr": 3.25,
-   "cancel_below": 29745,
+   "rr": 3.13,
+   "cancel_below": 29730,
    "breakout_ref": 33995,
-   "entry_vs_last_pct": -2.76,
-   "ext_pct": 6.02,
-   "atr_pct": 5.5,
-   "ma20": 29895,
-   "ma60": 33785,
+   "entry_vs_last_pct": -2.67,
+   "ext_pct": 5.27,
+   "atr_pct": 5.33,
+   "ma20": 30065,
+   "ma60": 33680,
    "swing_low": 25475,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 23.2,
+   "turnover_eok": 22.6,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/385510/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=385510",
@@ -2711,50 +2715,50 @@
    "name": "TIGER 200 IT",
    "us_ticker": "XLK",
    "us_name": "기술",
-   "us_r20": -10.19,
+   "us_r20": -7.14,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
     "count": 5,
-    "positive": 3,
-    "negative": 1,
-    "neutral": 1,
-    "tilt": "positive",
-    "tilt_label": "긍정",
+    "positive": 0,
+    "negative": 3,
+    "neutral": 2,
+    "tilt": "negative",
+    "tilt_label": "부정",
     "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "[미국 주식 돋보기] 나스닥100 입성 호텔체인 힐튼…건물 소유 대신 수수료 수익",
-     "source": "매일경제 마켓",
-     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1aSjgzSHpyVlJBRHVEYnBJM3dObDJQMkxxY0QxeVEwZ0JzbnF4ZnlfZVBYWnlKS0l2eUl2RmdFYWVrV1YxZEdHbEVYZFZybm9YZFE?oc=5",
-     "published_kst": "12-14 17:42",
-     "tone": "neutral",
-     "tone_label": "중립",
-     "keywords": [
-      "미국 기술주 동향 단순 전달"
-     ]
-    },
-    {
-     "title": "BTIG \"美 증시에 불길한 신호…나스닥100, 추가 하락 위험\"",
-     "source": "연합인포맥스",
-     "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBid21XamJ0YUtCRV9VU1NmZU1FZThVTm04TGJhd3hSR3pFQ3FqUEVkOUQ0Y2lENnFHVkNWeGhOaF91cW9Bc0o0SXZnME5yXy1EOFJuZHVOdHNSUUk4X3V2Y0x4Vmhsb2FSUzJ1MDAzcmI?oc=5",
-     "published_kst": "12-14 15:39",
+     "title": "[글로벌증시] 기술주 부진에 뉴욕증시 하락…나스닥 1.2%↓",
+     "source": "연합뉴스TV",
+     "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5CVXJOS045Y0NqT05QUzVkRkpOczktV2k5ajJPOXdaU1VIUXpNZUUtRXJYaEdRdWRwYUJ0QTN1VFdGLXpCT2c0amkzVkc4MFdTOVMwZFVpVHFyRzFCYmxQZjdEckM4dzQ?oc=5",
+     "published_kst": "12-15 06:50",
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "나스닥 추가 하락 위험 경고"
+      "기술주 부진"
      ]
     },
     {
-     "title": "앤트로픽 나스닥100 입성…국내 ETF 25조원도 재편",
-     "source": "딜사이트",
-     "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBrS2NzV1RPQjBnMHlCa054R1N3YnJiZk1mREdPeVo1Z283UVhIT2E1TF9DOVZGQjN0VUJpS2FUQldzdzJzeDF6NjZLU0dNNWs?oc=5",
-     "published_kst": "12-14 12:03",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "미 규제 압박에 엔비디아 ‘백기’…中 빅테크 주문 350억달러 물량 스톱",
+     "source": "더나은미래",
+     "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5FSWtIM3dTaTdYY0tqNldIR1gxbjBreldqV3JHSXRjaHhCM3pnWUdPRkowUHhvMUFjZ1gwbUtsSDgyMENvRWRKMm9GOEVTaU1FcFE?oc=5",
+     "published_kst": "12-15 17:42",
+     "tone": "negative",
+     "tone_label": "부정",
      "keywords": [
-      "AI 관련 기술주 편입 기대"
+      "AI 칩 중국 수출 중단"
+     ]
+    },
+    {
+     "title": "나스닥 1.4% 오르다 하락 마감… AI 투자·고금리 우려에 뉴욕증시 3대 지수 1%대 하락",
+     "source": "조선일보",
+     "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUVE4NHNvNDdzSXo5S0F3R0xqalVTS3RfTmp0ekNQODAxNkV0cTctTk9TSU1LS3FxRVo5eGFPcWFScmxBaV9tOTIxWjlmVjJGN25DbW1GVGZTanpfbFcwS1B1QmhXVERVM1h6OTRuWkx2VWxxempQdHgyTzdHNVZRV3hzZlpGbjVq?oc=5",
+     "published_kst": "12-15 07:37",
+     "tone": "negative",
+     "tone_label": "부정",
+     "keywords": [
+      "AI 투자·고금리 우려"
      ]
     }
    ],
@@ -2764,27 +2768,27 @@
    "setup_howto": "20일선 아래입니다. 추세가 돌아설 때까지 봅니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 95890,
-   "entry": 94790,
-   "tp1": 107380,
-   "tp2": 113675,
-   "stop": 91475,
-   "tp1_pct": 13.28,
-   "tp2_pct": 19.92,
+   "last_close": 94530,
+   "entry": 91800,
+   "tp1": 103640,
+   "tp2": 109565,
+   "stop": 88590,
+   "tp1_pct": 12.9,
+   "tp2_pct": 19.35,
    "stop_pct": -3.5,
-   "rr": 3.8,
-   "cancel_below": 91475,
+   "rr": 3.69,
+   "cancel_below": 88590,
    "breakout_ref": 112890,
-   "entry_vs_last_pct": -1.15,
-   "ext_pct": -0.34,
-   "atr_pct": 6.56,
-   "ma20": 96215,
-   "ma60": 112275,
+   "entry_vs_last_pct": -2.89,
+   "ext_pct": -1.96,
+   "atr_pct": 6.26,
+   "ma20": 96420,
+   "ma60": 111615,
    "swing_low": 83870,
    "kr_above_ma20": false,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 260.3,
+   "turnover_eok": 254.6,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/139260/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=139260",
@@ -2792,7 +2796,7 @@
    },
    "reasons": [
     "미국 매핑 섹터가 하락세",
-    "국내 종목이 20일선 아래 (종가 95,890 < MA20 96,215)"
+    "국내 종목이 20일선 아래 (종가 94,530 < MA20 96,420)"
    ]
   },
   {
@@ -2800,28 +2804,28 @@
    "name": "KODEX 자동차",
    "us_ticker": "XLY",
    "us_name": "경기소비재",
-   "us_r20": -4.31,
+   "us_r20": -2.66,
    "signal": "weak",
    "signal_label": "하락세",
    "issue_summary": {
-    "count": 4,
+    "count": 5,
     "positive": 2,
     "negative": 2,
-    "neutral": 0,
+    "neutral": 1,
     "tilt": "neutral",
     "tilt_label": "중립",
     "classifier": "gemini:gemini-2.5-flash-lite"
    },
    "issues": [
     {
-     "title": "완성차주는 주춤한데 부품주는 강세…로봇이 바꾼 시장의 시선",
-     "source": "아시아경제",
-     "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBoZG9KYkxxWVJsS0hXWGwwajZHQnpROVJlOWpRVGU5NjQ2SFRZYkY4RWY0amtYcTNzOENtUDhXak5tWk1DWGVVSmc5T2VTbFY1QUtvN3kwTnJtOHV1WjFqcQ?oc=5",
-     "published_kst": "12-14 13:32",
-     "tone": "positive",
-     "tone_label": "긍정",
+     "title": "중국 상무부의 GM 등 미국 완성차 소환, 커넥티드카 규제에 반발",
+     "source": "글로벌이코노믹",
+     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDl5MUZQQThIUWV0Q0VBdVRiOTJpT2RIemVOMFpxb3l6SFFpTE0zbV9WV3pqNDBwbklvdFFnbUduOXNMOV9hY0xoLUxyNEFhTjJDaENHUVVSanF4Vnd0ajc0NjBuLWtBaHZKTUMxQU5iRlpOcDZUSGxzMGkyOFI5NG9n?oc=5",
+     "published_kst": "12-13 07:43",
+     "tone": "neutral",
+     "tone_label": "중립",
      "keywords": [
-      "부품주 강세, 로봇 기술 변화 주목"
+      "커넥티드카 규제 반발"
      ]
     },
     {
@@ -2832,18 +2836,18 @@
      "tone": "negative",
      "tone_label": "부정",
      "keywords": [
-      "승용차 판매 부진, 완성차 업계 부담"
+      "승용차 판매 부진"
      ]
     },
     {
-     "title": "중국 상무부의 GM 등 미국 완성차 소환, 커넥티드카 규제에 반발",
-     "source": "글로벌이코노믹",
-     "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVDl5MUZQQThIUWV0Q0VBdVRiOTJpT2RIemVOMFpxb3l6SFFpTE0zbV9WV3pqNDBwbklvdFFnbUduOXNMOV9hY0xoLUxyNEFhTjJDaENHUVVSanF4Vnd0ajc0NjBuLWtBaHZKTUMxQU5iRlpOcDZUSGxzMGkyOFI5NG9n?oc=5",
-     "published_kst": "12-13 07:43",
-     "tone": "negative",
-     "tone_label": "부정",
+     "title": "美 중국차 봉쇄 추진, 韓 완성차 한숨 돌리나…‘풍선효과’ 우려도",
+     "source": "매일일보",
+     "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9SRDktTktxeThaTWl4bEFsc3BZRXdrMFdVdGJEWnF2QXNkaTFEVVZSeVNjTWptUmkzX2MtdHpXZGJrWFJNU0oxenJPellsRlpJeW5EX2lWUWNOTU5IX2dIdERwUzA?oc=5",
+     "published_kst": "12-13 13:00",
+     "tone": "positive",
+     "tone_label": "긍정",
      "keywords": [
-      "커넥티드카 규제, 완성차 업계 반발"
+      "미국, 중국차 봉쇄 추진"
      ]
     }
    ],
@@ -2853,27 +2857,27 @@
    "setup_howto": "추세가 진행 중이라 20일선은 멉니다. 장중 얕은 눌림에 지정가 예약을 걸어 담습니다.",
    "order_note": "지정가 매수 (장 시작 전 예약주문 가능)",
    "target_basis": "ATR 투영",
-   "last_close": 23690,
-   "entry": 23290,
-   "tp1": 24880,
-   "tp2": 25675,
-   "stop": 22500,
-   "tp1_pct": 6.83,
-   "tp2_pct": 10.24,
-   "stop_pct": -3.39,
+   "last_close": 23525,
+   "entry": 23130,
+   "tp1": 24700,
+   "tp2": 25485,
+   "stop": 22350,
+   "tp1_pct": 6.79,
+   "tp2_pct": 10.18,
+   "stop_pct": -3.37,
    "rr": 2.01,
-   "cancel_below": 22500,
+   "cancel_below": 22350,
    "breakout_ref": 23875,
-   "entry_vs_last_pct": -1.69,
-   "ext_pct": 7.07,
-   "atr_pct": 3.35,
-   "ma20": 22125,
-   "ma60": 23245,
+   "entry_vs_last_pct": -1.68,
+   "ext_pct": 5.84,
+   "atr_pct": 3.34,
+   "ma20": 22225,
+   "ma60": 23210,
    "swing_low": 19850,
    "kr_above_ma20": true,
    "kr_ma_stacked": false,
    "kr_ma20_rising": true,
-   "turnover_eok": 19.6,
+   "turnover_eok": 19.0,
    "links": {
     "naver_m": "https://m.stock.naver.com/domestic/stock/091180/total",
     "naver_pc": "https://finance.naver.com/item/main.naver?code=091180",
@@ -2892,8 +2896,8 @@
  },
  "issue_disclaimer": "섹터 이슈의 긍정/부정 표시는 헤드라인 키워드 자동 분류이며 문맥을 읽지 못합니다. 읽을거리 우선순위 참고용이고, 매매 판단 근거로 쓰지 마세요.",
  "counts": {
-  "picks": 2,
-  "watch": 18,
+  "picks": 1,
+  "watch": 19,
   "sectors": 18
  }
 }
