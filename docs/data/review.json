@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_kst": "2026-12-16T00:46:47+09:00",
+ "generated_at_kst": "2026-12-17T10:56:29+09:00",
  "live": {
   "trades": [
    {
@@ -20,11 +20,18 @@
      "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
      "toss": "https://tossinvest.com/stocks/A463250"
     },
-    "fill": "waiting",
-    "fill_label": "대기 중 (아직 장이 열리지 않음)",
-    "status": null,
-    "ret_pct": null,
-    "days": 0,
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 22600,
+    "last_px": 22560,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": -0.18,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 1,
+    "legs": [],
+    "exit_date": null,
     "pending": true,
     "source": "live"
    },
@@ -48,13 +55,13 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 7935,
-    "last_px": 8220,
+    "last_px": 8060,
     "status": "open",
     "status_label": "보유 중",
-    "ret_pct": 3.59,
+    "ret_pct": 1.58,
     "realized_pct": 0.0,
     "remain": 1.0,
-    "days": 1,
+    "days": 3,
     "legs": [],
     "exit_date": null,
     "pending": true,
@@ -80,16 +87,23 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 23005,
-    "last_px": 23280,
-    "status": "open",
-    "status_label": "보유 중",
-    "ret_pct": 1.2,
-    "realized_pct": 0.0,
-    "remain": 1.0,
-    "days": 1,
-    "legs": [],
-    "exit_date": null,
-    "pending": true,
+    "last_px": 22760,
+    "status": "stopped",
+    "status_label": "손절",
+    "ret_pct": -3.48,
+    "realized_pct": -3.48,
+    "remain": 0.0,
+    "days": 2,
+    "legs": [
+     {
+      "day": 2,
+      "what": "손절",
+      "qty": 1.0,
+      "px": 22205
+     }
+    ],
+    "exit_date": "2026-12-16",
+    "pending": false,
     "source": "live"
    },
    {
@@ -203,16 +217,23 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 7730,
-    "last_px": 8220,
-    "status": "open",
-    "status_label": "보유 중",
-    "ret_pct": 6.34,
-    "realized_pct": 0.0,
-    "remain": 1.0,
-    "days": 3,
-    "legs": [],
-    "exit_date": null,
-    "pending": true,
+    "last_px": 8060,
+    "status": "timed",
+    "status_label": "시간 청산",
+    "ret_pct": 4.27,
+    "realized_pct": 4.27,
+    "remain": 0.0,
+    "days": 5,
+    "legs": [
+     {
+      "day": 5,
+      "what": "시간 청산",
+      "qty": 1.0,
+      "px": 8060.0
+     }
+    ],
+    "exit_date": "2026-12-17",
+    "pending": false,
     "source": "live"
    },
    {
@@ -1960,22 +1981,54 @@
   ],
   "stats": {
    "n": 61,
-   "waiting": 1,
-   "tested": 60,
-   "filled": 30,
-   "fill_rate": 50.0,
+   "waiting": 0,
+   "tested": 61,
+   "filled": 31,
+   "fill_rate": 50.8,
    "cancelled": 6,
-   "open": 3,
-   "closed": 27,
-   "win_rate": 25.9,
-   "avg_ret": -0.785,
-   "avg_win": 3.73,
-   "avg_loss": -2.37,
+   "open": 2,
+   "closed": 29,
+   "win_rate": 27.6,
+   "avg_ret": -0.703,
+   "avg_win": 3.8,
+   "avg_loss": -2.42,
    "best": 6.24,
    "worst": -3.81,
-   "stopped": 20
+   "stopped": 21
   },
   "open": [
+   {
+    "code": "463250",
+    "name": "TIGER K방산&우주",
+    "report_date": "2026-12-16",
+    "setup_label": "깊은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "ITA",
+    "us_name": "방산·우주",
+    "entry": 22600,
+    "stop": 21925,
+    "tp1": 26000,
+    "tp2": 26010,
+    "links": {
+     "naver_m": "https://m.stock.naver.com/domestic/stock/463250/total",
+     "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
+     "toss": "https://tossinvest.com/stocks/A463250"
+    },
+    "fill": "filled",
+    "fill_label": "체결",
+    "fill_px": 22600,
+    "last_px": 22560,
+    "status": "open",
+    "status_label": "보유 중",
+    "ret_pct": -0.18,
+    "realized_pct": 0.0,
+    "remain": 1.0,
+    "days": 1,
+    "legs": [],
+    "exit_date": null,
+    "pending": true,
+    "source": "live"
+   },
    {
     "code": "244580",
     "name": "KODEX 바이오",
@@ -1996,74 +2049,10 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 7935,
-    "last_px": 8220,
+    "last_px": 8060,
     "status": "open",
     "status_label": "보유 중",
-    "ret_pct": 3.59,
-    "realized_pct": 0.0,
-    "remain": 1.0,
-    "days": 1,
-    "legs": [],
-    "exit_date": null,
-    "pending": true,
-    "source": "live"
-   },
-   {
-    "code": "463250",
-    "name": "TIGER K방산&우주",
-    "report_date": "2026-12-14",
-    "setup_label": "얕은눌림형",
-    "signal_label": "강한 상승",
-    "us_ticker": "ITA",
-    "us_name": "방산·우주",
-    "entry": 23005,
-    "stop": 22205,
-    "tp1": 25250,
-    "tp2": 26370,
-    "links": {
-     "naver_m": "https://m.stock.naver.com/domestic/stock/463250/total",
-     "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
-     "toss": "https://tossinvest.com/stocks/A463250"
-    },
-    "fill": "filled",
-    "fill_label": "체결",
-    "fill_px": 23005,
-    "last_px": 23280,
-    "status": "open",
-    "status_label": "보유 중",
-    "ret_pct": 1.2,
-    "realized_pct": 0.0,
-    "remain": 1.0,
-    "days": 1,
-    "legs": [],
-    "exit_date": null,
-    "pending": true,
-    "source": "live"
-   },
-   {
-    "code": "244580",
-    "name": "KODEX 바이오",
-    "report_date": "2026-12-10",
-    "setup_label": "얕은눌림형",
-    "signal_label": "강한 상승",
-    "us_ticker": "XBI",
-    "us_name": "바이오",
-    "entry": 7805,
-    "stop": 7535,
-    "tp1": 8560,
-    "tp2": 8935,
-    "links": {
-     "naver_m": "https://m.stock.naver.com/domestic/stock/244580/total",
-     "naver_pc": "https://finance.naver.com/item/main.naver?code=244580",
-     "toss": "https://tossinvest.com/stocks/A244580"
-    },
-    "fill": "filled",
-    "fill_label": "체결",
-    "fill_px": 7730,
-    "last_px": 8220,
-    "status": "open",
-    "status_label": "보유 중",
-    "ret_pct": 6.34,
+    "ret_pct": 1.58,
     "realized_pct": 0.0,
     "remain": 1.0,
     "days": 3,
@@ -2073,34 +2062,8 @@
     "source": "live"
    }
   ],
-  "waiting": [
-   {
-    "code": "463250",
-    "name": "TIGER K방산&우주",
-    "report_date": "2026-12-16",
-    "setup_label": "깊은눌림형",
-    "signal_label": "강한 상승",
-    "us_ticker": "ITA",
-    "us_name": "방산·우주",
-    "entry": 22600,
-    "stop": 21925,
-    "tp1": 26000,
-    "tp2": 26010,
-    "links": {
-     "naver_m": "https://m.stock.naver.com/domestic/stock/463250/total",
-     "naver_pc": "https://finance.naver.com/item/main.naver?code=463250",
-     "toss": "https://tossinvest.com/stocks/A463250"
-    },
-    "fill": "waiting",
-    "fill_label": "대기 중 (아직 장이 열리지 않음)",
-    "status": null,
-    "ret_pct": null,
-    "days": 0,
-    "pending": true,
-    "source": "live"
-   }
-  ],
-  "reports": 66,
+  "waiting": [],
+  "reports": 67,
   "since": "2026-09-08"
  },
  "backtest": {
@@ -8643,16 +8606,23 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 34085,
-    "last_px": 34325,
-    "status": "open",
-    "status_label": "보유 중",
-    "ret_pct": 0.7,
-    "realized_pct": 0.0,
-    "remain": 1.0,
-    "days": 1,
-    "legs": [],
-    "exit_date": null,
-    "pending": true,
+    "last_px": 33980,
+    "status": "stopped",
+    "status_label": "손절",
+    "ret_pct": -3.48,
+    "realized_pct": -3.48,
+    "remain": 0.0,
+    "days": 2,
+    "legs": [
+     {
+      "day": 2,
+      "what": "손절",
+      "qty": 1.0,
+      "px": 32900
+     }
+    ],
+    "exit_date": "2026-12-16",
+    "pending": false,
     "source": "backtest"
    },
    {
@@ -8671,37 +8641,66 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 23005,
-    "last_px": 23280,
-    "status": "open",
-    "status_label": "보유 중",
-    "ret_pct": 1.2,
-    "realized_pct": 0.0,
-    "remain": 1.0,
-    "days": 1,
-    "legs": [],
-    "exit_date": null,
-    "pending": true,
+    "last_px": 22760,
+    "status": "stopped",
+    "status_label": "손절",
+    "ret_pct": -3.48,
+    "realized_pct": -3.48,
+    "remain": 0.0,
+    "days": 2,
+    "legs": [
+     {
+      "day": 2,
+      "what": "손절",
+      "qty": 1.0,
+      "px": 22205
+     }
+    ],
+    "exit_date": "2026-12-16",
+    "pending": false,
+    "source": "backtest"
+   },
+   {
+    "code": "421320",
+    "name": "PLUS 우주항공",
+    "report_date": "2026-12-16 00:00:00",
+    "setup_label": "얕은눌림형",
+    "signal_label": "강한 상승",
+    "us_ticker": "ITA",
+    "us_name": null,
+    "entry": 25870,
+    "stop": 24970,
+    "tp1": 28785,
+    "tp2": 30245,
+    "links": {},
+    "fill": "not_filled",
+    "fill_label": "미체결 (진입가까지 안 내려옴)",
+    "status": null,
+    "ret_pct": null,
+    "days": 0,
+    "low_px": 26155.0,
+    "pending": false,
     "source": "backtest"
    }
   ],
   "stats": {
-   "n": 239,
+   "n": 240,
    "waiting": 0,
-   "tested": 239,
+   "tested": 240,
    "filled": 98,
-   "fill_rate": 41.0,
+   "fill_rate": 40.8,
    "cancelled": 1,
-   "open": 2,
-   "closed": 96,
-   "win_rate": 29.2,
-   "avg_ret": -0.143,
+   "open": 0,
+   "closed": 98,
+   "win_rate": 28.6,
+   "avg_ret": -0.211,
    "avg_win": 6.04,
-   "avg_loss": -2.69,
+   "avg_loss": -2.71,
    "best": 19.3,
    "worst": -5.12,
-   "stopped": 61
+   "stopped": 63
   },
-  "since": "2025-12-16",
+  "since": "2025-12-17",
   "note": "실제 추천 기록이 아니라 같은 로직으로 과거를 재현한 결과입니다."
  },
  "premise": {
@@ -8710,10 +8709,10 @@
    {
     "signal": "strong",
     "label": "강한 상승",
-    "n": 679,
-    "avg": 0.019,
-    "win_rate": 49.5,
-    "t": 0.07
+    "n": 689,
+    "avg": 0.008,
+    "win_rate": 49.2,
+    "t": 0.03
    },
    {
     "signal": "turning",
@@ -8726,21 +8725,21 @@
    {
     "signal": "neutral",
     "label": "중립",
-    "n": 481,
-    "avg": -0.098,
-    "win_rate": 45.9,
-    "t": -0.37
+    "n": 483,
+    "avg": -0.106,
+    "win_rate": 45.8,
+    "t": -0.4
    },
    {
     "signal": "weak",
     "label": "하락세",
-    "n": 1967,
-    "avg": -0.71,
+    "n": 1955,
+    "avg": -0.731,
     "win_rate": 42.4,
-    "t": -4.35
+    "t": -4.46
    }
   ],
-  "strong_minus_weak": 0.729,
+  "strong_minus_weak": 0.739,
   "holds": true
  },
  "watch": {
@@ -8748,9 +8747,9 @@
   "by_reason": [
    {
     "reason": "미국 섹터가 하락세",
-    "n": 2889,
-    "avg": -0.7,
-    "up_rate": 41.2
+    "n": 2902,
+    "avg": -0.72,
+    "up_rate": 41.3
    },
    {
     "reason": "국내 20일선 아래",
@@ -8766,43 +8765,43 @@
    },
    {
     "reason": "20일선 이격 과열",
-    "n": 208,
-    "avg": 1.66,
-    "up_rate": 58.7
+    "n": 210,
+    "avg": 1.65,
+    "up_rate": 58.6
+   },
+   {
+    "reason": "같은 섹터 중복",
+    "n": 23,
+    "avg": -1.33,
+    "up_rate": 30.4
+   },
+   {
+    "reason": "거래대금 부족",
+    "n": 22,
+    "avg": -0.28,
+    "up_rate": 45.5
    },
    {
     "reason": "손익비 미달",
     "n": 19,
     "avg": 0.89,
     "up_rate": 73.7
-   },
-   {
-    "reason": "거래대금 부족",
-    "n": 18,
-    "avg": 0.05,
-    "up_rate": 55.6
-   },
-   {
-    "reason": "같은 섹터 중복",
-    "n": 18,
-    "avg": -1.56,
-    "up_rate": 33.3
    }
   ]
  },
  "milestone": {
-  "report_days": 66,
+  "report_days": 67,
   "closed": {
-   "current": 27,
+   "current": 29,
    "target": 100,
-   "pct": 27.0,
-   "eta_trading_days": 178
+   "pct": 29.0,
+   "eta_trading_days": 164
   },
   "overheat_watch": {
    "current": 32,
    "target": 100,
    "pct": 32.0,
-   "eta_trading_days": 140
+   "eta_trading_days": 142
   },
   "reached": false,
   "note": "표본이 모이기 전에는 백테스트 결과를 근거로 파라미터를 바꾸지 않습니다."
