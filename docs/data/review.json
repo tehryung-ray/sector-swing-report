@@ -1,6 +1,6 @@
 {
  "schema_version": 1,
- "generated_at_kst": "2026-12-17T10:56:29+09:00",
+ "generated_at_kst": "2026-12-18T10:01:19+09:00",
  "live": {
   "trades": [
    {
@@ -23,13 +23,13 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 22600,
-    "last_px": 22560,
+    "last_px": 22820,
     "status": "open",
     "status_label": "보유 중",
-    "ret_pct": -0.18,
+    "ret_pct": 0.97,
     "realized_pct": 0.0,
     "remain": 1.0,
-    "days": 1,
+    "days": 2,
     "legs": [],
     "exit_date": null,
     "pending": true,
@@ -55,13 +55,13 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 7935,
-    "last_px": 8060,
+    "last_px": 8200,
     "status": "open",
     "status_label": "보유 중",
-    "ret_pct": 1.58,
+    "ret_pct": 3.34,
     "realized_pct": 0.0,
     "remain": 1.0,
-    "days": 3,
+    "days": 4,
     "legs": [],
     "exit_date": null,
     "pending": true,
@@ -217,11 +217,11 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 7730,
-    "last_px": 8060,
+    "last_px": 7970,
     "status": "timed",
     "status_label": "시간 청산",
-    "ret_pct": 4.27,
-    "realized_pct": 4.27,
+    "ret_pct": 3.1,
+    "realized_pct": 3.1,
     "remain": 0.0,
     "days": 5,
     "legs": [
@@ -229,7 +229,7 @@
       "day": 5,
       "what": "시간 청산",
       "qty": 1.0,
-      "px": 8060.0
+      "px": 7970.0
      }
     ],
     "exit_date": "2026-12-17",
@@ -1989,8 +1989,8 @@
    "open": 2,
    "closed": 29,
    "win_rate": 27.6,
-   "avg_ret": -0.703,
-   "avg_win": 3.8,
+   "avg_ret": -0.744,
+   "avg_win": 3.65,
    "avg_loss": -2.42,
    "best": 6.24,
    "worst": -3.81,
@@ -2017,13 +2017,13 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 22600,
-    "last_px": 22560,
+    "last_px": 22820,
     "status": "open",
     "status_label": "보유 중",
-    "ret_pct": -0.18,
+    "ret_pct": 0.97,
     "realized_pct": 0.0,
     "remain": 1.0,
-    "days": 1,
+    "days": 2,
     "legs": [],
     "exit_date": null,
     "pending": true,
@@ -2049,13 +2049,13 @@
     "fill": "filled",
     "fill_label": "체결",
     "fill_px": 7935,
-    "last_px": 8060,
+    "last_px": 8200,
     "status": "open",
     "status_label": "보유 중",
-    "ret_pct": 1.58,
+    "ret_pct": 3.34,
     "realized_pct": 0.0,
     "remain": 1.0,
-    "days": 3,
+    "days": 4,
     "legs": [],
     "exit_date": null,
     "pending": true,
@@ -2063,7 +2063,7 @@
    }
   ],
   "waiting": [],
-  "reports": 67,
+  "reports": 68,
   "since": "2026-09-08"
  },
  "backtest": {
@@ -2071,22 +2071,22 @@
    {
     "code": "385510",
     "name": "KODEX 신재생에너지액티브",
-    "report_date": "2026-03-16 00:00:00",
-    "setup_label": "깊은눌림형",
+    "report_date": "2026-03-17 00:00:00",
+    "setup_label": "얕은눌림형",
     "signal_label": "강한 상승",
     "us_ticker": "ICLN",
     "us_name": null,
-    "entry": 39345,
-    "stop": 38170,
-    "tp1": 42525,
-    "tp2": 43540,
+    "entry": 39845,
+    "stop": 38455,
+    "tp1": 45050,
+    "tp2": 47655,
     "links": {},
     "fill": "not_filled",
     "fill_label": "미체결 (진입가까지 안 내려옴)",
     "status": null,
     "ret_pct": null,
     "days": 0,
-    "low_px": 40825.0,
+    "low_px": 41765.0,
     "pending": false,
     "source": "backtest"
    },
@@ -8661,24 +8661,24 @@
     "source": "backtest"
    },
    {
-    "code": "421320",
-    "name": "PLUS 우주항공",
+    "code": "244580",
+    "name": "KODEX 바이오",
     "report_date": "2026-12-16 00:00:00",
-    "setup_label": "얕은눌림형",
+    "setup_label": "깊은눌림형",
     "signal_label": "강한 상승",
-    "us_ticker": "ITA",
+    "us_ticker": "XBI",
     "us_name": null,
-    "entry": 25870,
-    "stop": 24970,
-    "tp1": 28785,
-    "tp2": 30245,
+    "entry": 7725,
+    "stop": 7500,
+    "tp1": 8235,
+    "tp2": 8610,
     "links": {},
     "fill": "not_filled",
     "fill_label": "미체결 (진입가까지 안 내려옴)",
     "status": null,
     "ret_pct": null,
     "days": 0,
-    "low_px": 26155.0,
+    "low_px": 7905.0,
     "pending": false,
     "source": "backtest"
    }
@@ -8700,7 +8700,7 @@
    "worst": -5.12,
    "stopped": 63
   },
-  "since": "2025-12-17",
+  "since": "2025-12-18",
   "note": "실제 추천 기록이 아니라 같은 로직으로 과거를 재현한 결과입니다."
  },
  "premise": {
@@ -8709,10 +8709,10 @@
    {
     "signal": "strong",
     "label": "강한 상승",
-    "n": 689,
-    "avg": 0.008,
-    "win_rate": 49.2,
-    "t": 0.03
+    "n": 691,
+    "avg": -0.012,
+    "win_rate": 48.8,
+    "t": -0.05
    },
    {
     "signal": "turning",
@@ -8725,21 +8725,21 @@
    {
     "signal": "neutral",
     "label": "중립",
-    "n": 483,
-    "avg": -0.106,
-    "win_rate": 45.8,
-    "t": -0.4
+    "n": 484,
+    "avg": -0.108,
+    "win_rate": 45.7,
+    "t": -0.41
    },
    {
     "signal": "weak",
     "label": "하락세",
-    "n": 1955,
-    "avg": -0.731,
-    "win_rate": 42.4,
-    "t": -4.46
+    "n": 1952,
+    "avg": -0.726,
+    "win_rate": 42.3,
+    "t": -4.43
    }
   ],
-  "strong_minus_weak": 0.739,
+  "strong_minus_weak": 0.714,
   "holds": true
  },
  "watch": {
@@ -8747,8 +8747,8 @@
   "by_reason": [
    {
     "reason": "미국 섹터가 하락세",
-    "n": 2902,
-    "avg": -0.72,
+    "n": 2910,
+    "avg": -0.71,
     "up_rate": 41.3
    },
    {
@@ -8765,21 +8765,21 @@
    },
    {
     "reason": "20일선 이격 과열",
-    "n": 210,
-    "avg": 1.65,
-    "up_rate": 58.6
+    "n": 212,
+    "avg": 1.63,
+    "up_rate": 58.0
    },
    {
     "reason": "같은 섹터 중복",
-    "n": 23,
-    "avg": -1.33,
-    "up_rate": 30.4
+    "n": 25,
+    "avg": -1.61,
+    "up_rate": 28.0
    },
    {
     "reason": "거래대금 부족",
-    "n": 22,
-    "avg": -0.28,
-    "up_rate": 45.5
+    "n": 24,
+    "avg": -0.43,
+    "up_rate": 41.7
    },
    {
     "reason": "손익비 미달",
@@ -8790,18 +8790,18 @@
   ]
  },
  "milestone": {
-  "report_days": 67,
+  "report_days": 68,
   "closed": {
    "current": 29,
    "target": 100,
    "pct": 29.0,
-   "eta_trading_days": 164
+   "eta_trading_days": 166
   },
   "overheat_watch": {
    "current": 32,
    "target": 100,
    "pct": 32.0,
-   "eta_trading_days": 142
+   "eta_trading_days": 144
   },
   "reached": false,
   "note": "표본이 모이기 전에는 백테스트 결과를 근거로 파라미터를 바꾸지 않습니다."
