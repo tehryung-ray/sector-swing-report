@@ -1,17 +1,15 @@
 {
- "date": "2026-12-21",
- "digest": "1b65079b234499ed",
+ "date": "2026-12-22",
+ "digest": "283feddfeda75e5f",
  "sent": true,
  "states": {
   "487240": "waiting",
   "421320": "waiting",
-  "385510": "waiting",
-  "244580": "waiting",
-  "305720": "waiting",
-  "139260": "waiting",
   "117700": "waiting",
-  "395160": "filled",
-  "091180": "filled",
-  "091160": "waiting"
+  "305540": "filled",
+  "139260": "filled",
+  "091180": "waiting",
+  "091160": "filled",
+  "385510": "waiting"
  }
 }
